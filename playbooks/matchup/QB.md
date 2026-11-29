@@ -11,8 +11,13 @@ Read this for any QB in a matchup question (the player or an alternative). It is
 - Every offensive line starter's status, who replaces anyone out, and how the
   replacement has played. A backup tackle against a top edge rusher is the
   most common way a good QB matchup turns bad.
-- Weather in detail: wind (15+ mph sustained hurts passing, especially deep),
-  rain or snow, temperature. Final weather is part of the lineup-lock news.
+- Weather in detail, sized with the QB weather study
+  (`claude/v1_QB_Weather_Study.md`) as in step 0 of the instructions: −0.10
+  points per mph of sustained wind and −2.6 for rain at kickoff, added together,
+  against his opponent-adjusted baseline. Above 20 mph it may be worse, but there
+  aren't enough games to size it. Cold below 40°F and snow are described, not
+  sized, and can't carry the call. Any other weather effect is "unmeasured."
+  Final weather is part of the lineup-lock news.
 - Pass rate over expected from the team doc, and what the implied total means
   for his TD chances.
 - If I haven't said my league format (1QB vs superflex, passing TD points),
