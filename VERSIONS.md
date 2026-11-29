@@ -4,6 +4,7 @@ Projects pin a commit from this list. Newest first. A pinned commit never change
 
 | Date | Commit | What changed |
 |---|---|---|
+| 2026-11-29 | `61e9dfd` | Matchup `QB.md`: weather line from the QB weather study (`claude/v1_QB_Weather_Study.md`): −0.10 points per mph of sustained wind, −2.6 for rain at kickoff; cold and snow described, not sized. Pinned by Matchup v2.18. No script changed. |
 | 2026-11-28 | `0af4823` | Small samples shown with a † and a count under the table instead of hidden (owner, Nov 28): `shared/bench/v1_witch_bench.py` (three-column table, "value (percentile)"), Matchup `data_sources.md`, Dynasty `stash.md`. Pinned by Matchup v2.16 and Dynasty v4.7. |
 | 2026-11-28 | `0295100` | `v1_witch_bench.py` finds its reference tables when copied out of the clone. Superseded as a pin by `0af4823`. |
 | 2026-11-28 | `41981f8` | New `shared/bench/`: benchmark table (stat, value, percentile among 8+ game seasons at the position, adjusted for games played) replacing bands and carry-forward fits for Matchup; `build_ref.py` and its two reference CSVs; Matchup playbooks point to it. See CHECKS.md. |
