@@ -27,7 +27,6 @@ log <- if (file.exists(log_path)) readLines(log_path, warn = FALSE) else charact
 grab <- function(pattern) { x <- grep(pattern, log, value = TRUE); if (length(x)) trimws(x[length(x)]) else NA_character_ }
 
 p    <- rd("data/weekly_projections_latest.csv")
-prev <- rd("data/weekly_projections_previous_model.csv")
 nxt  <- rd("data/weekly_projections_next.csv")
 acc  <- rd("data/accuracy_report_latest.csv")
 sc   <- rd("data/scorecard_summary.csv")
@@ -44,25 +43,19 @@ add(sprintf("**Kicker projections: %d week %d** (regular season)", season, week)
     sprintf("- %d kicker-games · play-by-play through week %s · betting lines downloaded %s",
             nrow(p), p$pbp_through_week[1], p$lines_as_of[1]), "")
 
-# Top 12 (new model), with the previous model's projection for the same team
-pm <- if (!is.null(prev)) select(prev, team, prev_proj = projected_points) else tibble(team = character(), prev_proj = numeric())
-ranked <- p |> arrange(desc(projected_points)) |> mutate(rank = row_number()) |> left_join(pm, by = "team")
+# Top 12 (new model; the previous model was retired after 2026 week 12, #52)
+ranked <- p |> arrange(desc(projected_points)) |> mutate(rank = row_number())
 show <- function(d) transmute(d,
   Rank = rank, Team = team, Opp = opponent, Kicker = kicker_player_name,
   `Pre-game top 16 (PPG rank)` = paste0(ifelse(top16pre, "yes", "no"), " (", ppg_rank, ")"),
   Proj = f1(projected_points), `90% CI` = paste0(f1(ci_low), "–", f1(ci_high)),
   `Middle 80%` = paste0(f1(outcome_low), "–", f1(outcome_high)),
-  `Prev model` = f1(prev_proj),
   Played = ifelse(played, paste0("played: ", f1(actual_points)), ""))
 add("**Top 12 by projected points (new model)**", tbl(show(head(ranked, 12))), "")
 pl <- filter(ranked, played, rank > 12)
 if (nrow(pl)) add("**Already played, outside the top 12**",
                   tbl(transmute(pl, Rank = rank, Kicker = kicker_player_name, Proj = f1(projected_points), Actual = f1(actual_points))), "")
 add("PPG = fantasy points per game going into the week. 90% CI = confidence interval on the projection; middle 80% = where 80% of single-game scores should land.", "")
-
-# The two models
-md <- grab("New model vs previous: mean absolute difference")
-if (!is.na(md)) add(paste0("**New vs previous model:** ", sub(".*New model vs previous: ", "", md)), "")
 
 # Flags
 fl <- character()
@@ -115,14 +108,14 @@ if (tuesday) {
                       filter(foc, week == "all") |> mutate(Period = "season to date")) |>
         mutate(Model = ifelse(source == "new_model_season", "new", "previous")) |> arrange(match(Period, c(paste("week", wk), "season to date")), Model)
       pa <- if (!is.null(pv)) filter(pv, week == "all") else NULL
-      add("**Scorecard: new model vs previous model, same games** (weeks 1–4 rebuilt with both models using the final betting lines; weeks 5+ the projections actually made each week)",
+      add("**Scorecard: new model vs previous model, same games** (weeks 1–4 rebuilt with both models using the final betting lines; weeks 5–12 the projections actually made each week; the previous model was retired after week 12, so this comparison is final)",
           scol(fr),
           if (!is.null(pa) && nrow(pa)) sprintf("Season to date, paired by game (%d games): squared error new minus previous = %s (standard error %s, z = %s; negative = new is better). The new model had the lower squared error in %d of %d weeks.",
                 pa$games, f3(pa$mean_diff), f3(pa$se_diff), f1(pa$z), pa$weeks_new_better, nrow(filter(pv, week != "all"))) else "", "")
     }
     rows <- bind_rows(filter(sc, week == as.character(wk), source %in% c("live", "prev_model")) |> mutate(Period = paste("week", wk)),
                       filter(sc, week == "all", source %in% c("live", "prev_model")) |> mutate(Period = "season to date")) |> mutate(Model = source)
-    add("**Scorecard as it ran** (live = the projection that was live: previous model through week 4, new model from week 5; prev_model = previous model graded alone from week 5)",
+    add("**Scorecard as it ran** (live = the projection that was live: previous model through week 4, new model from week 5; prev_model = previous model graded alone, weeks 5–12)",
         scol(rows), "")
     if (!is.null(dome) && nrow(dome))
       add(paste0("**Accurate kickers in domes, 40–49 yd attempts per game:** ",

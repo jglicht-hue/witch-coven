@@ -4,9 +4,10 @@
 # NEW model (09n_new_model.R: attempts from count models and kick-or-go models
 # fit on 2016-2025, dome shifts on the make chances, a closed-roof share for
 # unannounced retractable roofs). The previous model (the four volume models
-# from 07, with the 0.32 dome placeholder for unknown roofs) is still run and
-# written to data/weekly_projections_previous_model.csv, so the two can be
-# compared every week.
+# from 07) ran alongside it through 2026 week 12 and was retired after that
+# (to-do #52, user decision 2026-11-25): its graded history stays in
+# projection_history.csv (source = "prev_model", weeks 5-12). 07 still runs,
+# because its points_gamma (the XP/FG dependence) is used by the new model too.
 #
 # Run it after run_all.R (it needs the fitted models in models/). It:
 #   1. downloads this season's play-by-play and the schedule (refreshed if the
@@ -15,8 +16,7 @@
 #      season with a game not yet played;
 #   3. builds every team's inputs going into that week (09_weekly_inputs.R);
 #   4. projects every game of that week with the new model (09n) and the points
-#      distribution functions (08), and again with the previous model (07's four
-#      volume models). Games already played that week
+#      distribution functions (08). Games already played that week
 #      (e.g. Thursday night, on a Friday run) are kept, flagged played = TRUE,
 #      with the projection the model would have made before kickoff (same
 #      pre-game kicker rule) and actual_points (added 2026-09-26).
@@ -52,13 +52,12 @@
 #   data/weekly_roof_scenarios_latest.csv (added 2026-10-06) - for roof-unknown
 #     rows only: one full row per roof state (roof_assumed = closed / open), same
 #     columns. Removed when no roof is unknown.
-#   data/weekly_projections_previous_model.csv (added 2026-10-06) - the previous
-#     model's projections for the same week and inputs (the main file's columns
-#     as they were before 2026-10-06).
+#   (data/weekly_projections_previous_model.csv was written 2026-10-06 to week 12;
+#     no longer written since the previous model was retired, #52.)
 #   data/projection_history.csv - every run's projections appended (for the
 #     scorecard, 13_scorecard.R; added 2026-09-28). Since 2026-10-06 the new
-#     model's rows have source = "live" and the previous model's rows are
-#     appended with source = "prev_model".
+#     model's rows have source = "live"; the previous model's rows
+#     (source = "prev_model") were appended through week 12 only.
 #   data/weekly_distributions_<season>_wk<week>.csv - the full distribution:
 #     one row per kicker-game per point total (team, kicker, points, prob).
 #   data/weekly_projections_next.csv / data/weekly_distributions_next.csv (added
@@ -79,10 +78,6 @@ nm <- load_new_model()
 new_model_selftest(nm)
 
 N_DRAWS <- 2000
-MODEL_NAMES <- c("xp_attempts", "att_039", "att_4049", "att_50")
-model_paths <- file.path("models", paste0("volume_", MODEL_NAMES, "_model.rds"))
-if (any(!file.exists(model_paths))) stop("Fitted models missing - run run_all.R first.")
-fits <- setNames(lapply(model_paths, readRDS), MODEL_NAMES)
 gamma_path <- "models/points_gamma.csv"   # XP/FG dependence (2026-09-28), written by 07
 if (!file.exists(gamma_path)) stop("Missing ", gamma_path, " - run 07_fit_volume_models.R first.")
 points_gamma <- read_csv(gamma_path, show_col_types = FALSE)$gamma
@@ -106,7 +101,6 @@ message("Projecting ", season, " week ", week, " (play-by-play through week ", l
 
 res <- project_week_new(pbp, sched, season, week, nm, points_gamma, lines_as_of, last_played_week, N_DRAWS)
 out <- res$out; dist_long <- res$dist_long
-prev <- project_week(pbp, sched, season, week, fits, points_gamma, lines_as_of, last_played_week, N_DRAWS)$out   # the previous model
 
 stem <- sprintf("data/weekly_projections_%d_wk%02d.csv", season, week)
 dstem <- sprintf("data/weekly_distributions_%d_wk%02d.csv", season, week)
@@ -121,16 +115,11 @@ if (!is.null(res$scenarios)) {
   write_csv(res$scenarios |> mutate(across(where(is.double), ~ round(.x, 4))), SCEN)
   message("Wrote ", SCEN, " (", nrow(res$scenarios) / 2, " roof-unknown kicker-games)")
 } else if (file.exists(SCEN)) invisible(file.remove(SCEN))
-# the previous model, same week and inputs
-pstem <- sprintf("data/weekly_projections_previous_model_%d_wk%02d.csv", season, week)
-write_csv(prev |> mutate(across(where(is.double), ~ round(.x, 4)), model = "previous model (07 volume models)"), pstem)
-invisible(file.copy(pstem, "data/weekly_projections_previous_model.csv", overwrite = TRUE))
-both <- out |> left_join(prev |> select(team, previous_model = projected_points), by = "team") |> mutate(new_minus_previous = projected_points - previous_model)
-message("Wrote ", pstem, ". New model vs previous: mean absolute difference ", round(mean(abs(both$new_minus_previous)), 2),
-        ", largest ", round(max(abs(both$new_minus_previous)), 2), " (", both$kicker_player_name[which.max(abs(both$new_minus_previous))], ")")
-print(as.data.frame(both |> select(team, opponent, kicker_player_name, top16pre, played, projected_points, ci_low, ci_high,
-                                   outcome_low, outcome_high, previous_model, roof_unknown, roof_closed_share, actual_points) |>
-                      mutate(across(where(is.double), ~ round(.x, 1)), roof_closed_share = ifelse(roof_unknown, both$roof_closed_share, NA))))
+# the previous model was retired after 2026 week 12 (#52); remove any stale copy of its file
+if (file.exists("data/weekly_projections_previous_model.csv")) invisible(file.remove("data/weekly_projections_previous_model.csv"))
+print(as.data.frame(out |> select(team, opponent, kicker_player_name, top16pre, played, projected_points, ci_low, ci_high,
+                                  outcome_low, outcome_high, roof_unknown, roof_closed_share, actual_points) |>
+                      mutate(across(where(is.double), ~ round(.x, 1)), roof_closed_share = ifelse(roof_unknown, out$roof_closed_share, NA))))
 
 # --- Projection history for the scorecard (added 2026-09-28) ---------------------------
 # Every run appends its projections to data/projection_history.csv (the scheduled
@@ -139,8 +128,8 @@ print(as.data.frame(both |> select(team, opponent, kicker_player_name, top16pre,
 # day replaces that day's rows.
 HISTORY_PATH <- "data/projection_history.csv"
 # Since 2026-10-06: the new model's rows are source = "live" (graded as the live
-# projection); the previous model's rows are source = "prev_model" (graded on their
-# own, so the two can be compared). The expected attempts, dome value and kicker
+# projection); the previous model's rows (source = "prev_model", graded on their
+# own) were appended through 2026 week 12 and are kept. The expected attempts, dome value and kicker
 # 40-49 accuracy are kept too, for the scorecard's check on accurate dome kickers.
 hist_rows <- function(o, src) o |> transmute(season, week, game_id, gameday, team, opponent, kicker_player_id, kicker_player_name,
                              played_at_run = played, top16pre, ppg_rank, kicker_ppg_pre, league_ppg,
@@ -148,13 +137,13 @@ hist_rows <- function(o, src) o |> transmute(season, week, game_id, gameday, tea
                              run_date = as.character(Sys.Date()), run_day = weekdays(Sys.Date()), source = src,
                              lines_as_of, exp_xp_attempts, exp_att_039, exp_att_4049, exp_att_50, is_enclosed)
 k4049 <- out |> select(team, krate_4049)
-run_rows <- bind_rows(hist_rows(out, "live"), hist_rows(prev, "prev_model")) |> left_join(k4049, by = "team")
+run_rows <- hist_rows(out, "live") |> left_join(k4049, by = "team")
 old <- if (file.exists(HISTORY_PATH)) read_csv(HISTORY_PATH, show_col_types = FALSE,
                                                col_types = cols(run_date = col_character(), gameday = col_character())) else NULL
 if (!is.null(old)) old <- old |> filter(!(source %in% c("live", "prev_model") & run_date == run_rows$run_date[1] & season == !!season & week == !!week))
 write_csv(bind_rows(old, run_rows |> mutate(gameday = as.character(gameday))) |>
             arrange(season, week, run_date, source, desc(projected_points)), HISTORY_PATH)
-message("Appended ", nrow(run_rows), " rows to ", HISTORY_PATH, " (", sum(run_rows$source == "live"), " new model, ", sum(run_rows$source == "prev_model"), " previous model)")
+message("Appended ", nrow(run_rows), " rows to ", HISTORY_PATH, " (new model)")
 
 # --- Next week too, for add/drop (added 2026-09-29, to-do #17) --------------------------
 # Projects the week after the target week with the same data (games played so far), if

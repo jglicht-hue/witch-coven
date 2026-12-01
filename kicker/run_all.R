@@ -14,7 +14,9 @@
 #   05_pull_kicker_accuracy      kicker accuracy by range, slump flag, XP accuracy
 #   06_join_training_data        volume table (regular season) and accuracy table
 #   06b_build_volume_features    per-range outcomes, kicker features, pre-game top 16
-#   07_fit_volume_models         the four volume models -> models/
+#   07_fit_volume_models         the four volume models -> models/ (the previous model). Its projections were
+#                                retired after 2026 week 12 (#52); 07 still runs because its points_gamma
+#                                (XP/FG dependence) is used by the new model, and 08a still checks the fits
 #   08_points_distribution       fantasy-point distribution, projection and intervals
 #                                (functions only; sourced by 08a and 09b)
 #   08a_backtest_points_distribution  checks the projections on past games (added 2026-09-26)
@@ -25,7 +27,7 @@
 #   09b_weekly_projections       projections for the upcoming week -> data/weekly_*_latest.csv
 #                                (added 2026-09-26; needs this season's data, so run in-season).
 #                                Since 2026-10-06 the main files come from the new model; the previous
-#                                model (07) goes to data/weekly_projections_previous_model.csv
+#                                model's file was written through 2026 week 12 only (#52)
 #   15_accuracy_report           most accurate active kickers (distance-adjusted make rate) -> data/accuracy_report_latest.csv
 #                                (added 2026-09-29; runs after 09b, which defines the active kickers)
 #   13_scorecard                 grades past weeks' projections against actual scores (added 2026-09-28)

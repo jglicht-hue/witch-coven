@@ -17,10 +17,11 @@
 #     previous_model_season (rebuilt weeks 1-4 + the live projections from week 5), on identical
 #     games, with the paired difference in data/scorecard_new_vs_previous.csv.
 #   - Since 2026-10-06 (week 5) the live projection comes from the new model
-#     (09n_new_model.R). The previous model is still run every week; its rows
-#     (source = "prev_model") are graded the same way, on their own, so the
-#     summary shows the two side by side from week 5 on. Live weeks before week 5
-#     were the previous model.
+#     (09n_new_model.R). The previous model ran alongside through week 12; its rows
+#     (source = "prev_model") are graded the same way, on their own. It was retired
+#     after week 12 (#52), so the new-vs-previous comparison covers weeks 1-12 only
+#     (the pairing below drops weeks without previous-model rows). Live weeks before
+#     week 5 were the previous model.
 #   - Also since 2026-10-06: data/scorecard_dome_accurate.csv tracks one group the
 #     new model may run low on (test #38): games played indoors (dome, or roof
 #     recorded as closed) by kickers whose 40-49 accuracy going in was 82.2% or
@@ -49,6 +50,8 @@ suppressMessages({library(dplyr); library(readr)})
 source("00_nflverse_data.R")
 
 HISTORY_PATH <- "data/projection_history.csv"
+PREV_MODEL_LAST_WEEK <- 12   # 2026: the previous model was retired after week 12 (#52). Its week-13 rows from the
+                             # 2026-12-01 run (made before the switch) are ignored, so every comparison stops at week 12.
 if (!file.exists(HISTORY_PATH)) stop("No ", HISTORY_PATH, " yet - run 09b first.")
 hist <- read_csv(HISTORY_PATH, show_col_types = FALSE, col_types = cols(run_date = col_character(), gameday = col_character()))
 seasons <- sort(unique(hist$season))
@@ -74,7 +77,8 @@ graded_proj <- bind_rows(
     group_by(game_id, team) |> filter(src_rank == min(src_rank)) |>
     slice_max(run_date, n = 1, with_ties = FALSE) |> ungroup() |> select(-src_rank),
   hist |> filter(game_id %in% done, !played_at_run, source %in% c("prev_model", "rebuilt_new", "rebuilt_prev")) |>
-    group_by(game_id, team, source) |> slice_max(run_date, n = 1, with_ties = FALSE) |> ungroup())
+    group_by(game_id, team, source) |> slice_max(run_date, n = 1, with_ties = FALSE) |> ungroup()) |>
+  filter(!(source == "prev_model" & week > PREV_MODEL_LAST_WEEK))
 
 games <- graded_proj |>
   left_join(kicked |> select(game_id, team = posteam, kicker_player_id, actual), by = c("game_id", "team", "kicker_player_id")) |>
@@ -103,8 +107,8 @@ grade <- function(d) {
 # from week 5 both are the projections actually made each week. NEW_MODEL_FIRST_LIVE_WEEK = 5.
 NEW_MODEL_FIRST_LIVE_WEEK <- 5
 cmp <- bind_rows(
-  games |> filter(source == "rebuilt_new" | (source == "live" & week >= NEW_MODEL_FIRST_LIVE_WEEK)) |> mutate(source = "new_model_season"),
-  games |> filter(source == "rebuilt_prev" | (source == "prev_model" & week >= NEW_MODEL_FIRST_LIVE_WEEK)) |> mutate(source = "previous_model_season"))
+  games |> filter(source == "rebuilt_new" | (source == "live" & week >= NEW_MODEL_FIRST_LIVE_WEEK & week <= PREV_MODEL_LAST_WEEK)) |> mutate(source = "new_model_season"),
+  games |> filter(source == "rebuilt_prev" | (source == "prev_model" & week >= NEW_MODEL_FIRST_LIVE_WEEK & week <= PREV_MODEL_LAST_WEEK)) |> mutate(source = "previous_model_season"))
 # paired difference: the same kicker-games graded under both models (squared error, new minus previous; negative = new is better)
 pair <- inner_join(
   cmp |> filter(source == "new_model_season", !wrong_starter) |> select(game_id, team, kicker_player_id, week, actual, new = projected_points, new_hit = in_range),
