@@ -195,3 +195,30 @@ Read this before the first live pull in a chat (anything beyond the cached docs)
 - Consensus rankings: FantasyPros weekly ECR (1QB and superflex for QBs).
 - Injuries and QB news: team sites, beat writers and RotoWire/CBS/NBC player news
   (search "{team} injury report week {N}" and "{player} injury update").
+- PFF fantasy takeaways (role context): PFF's weekly "Recap: immediate fantasy
+  football takeaways" articles. These are not the PFF route tables that
+  `per_route.py` reads.
+  - When: only when step 1 finds a role change, a breakout, or a teammate exit the
+    box score doesn't explain. Not a default pull; a combined page is long.
+  - Use for: why a role changed. Snap splits by down and personnel (11/12/13),
+    goal-line and short-yardage roles, backfield and receiver rotations, in-game
+    injury exits, and who picked up an injured player's work. Each is a lead:
+    confirm it with `per_route.py` and nflverse snap counts before it supports a
+    current-role window or a breakout call. Personnel splits are PFF's own numbers:
+    label them as PFF's, give the games they cover, and don't let them carry the
+    call alone. Cite each article in Sources.
+  - Don't use for: snap share (nflverse snap_counts), routes, route share or TPRR
+    (`per_route.py`); when PFF's count differs, ours wins. Nor for current injury
+    status: use the official report (above). The articles have no coverage data,
+    grades, YPRR or first-read share.
+  - Finding them: the URL changes week to week (one combined page, or separate
+    Thursday, Sunday and Monday recaps plus single-game pieces). Don't guess URLs.
+    1. Search pff.com for "NFL Week {N} Recap immediate fantasy football
+       takeaways". Fallback: "PFF Week {N} fantasy takeaways {team}".
+    2. Keep only current-season results; the titles repeat every year.
+    3. Fetch the article(s) covering his game and the opponent's.
+    4. Combined pages run past 100k characters. If his game isn't in the first
+       part, fetch the next part (the fetch note gives the offset).
+  - Timing: usually posted the night of the game; Sunday's may be updated
+    overnight. If an article reports news that changes the decision, flag it right
+    away (ground rules).
