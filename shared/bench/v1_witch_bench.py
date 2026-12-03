@@ -3,6 +3,7 @@
   python3 v1_witch_bench.py "Antonio Williams"                 # this season
   python3 v1_witch_bench.py "Antonio Williams" --since 8       # adds a column for Weeks 8 on (the current-role window)
   python3 v1_witch_bench.py "Ollie Gordon II" --team MIA
+  python3 v1_witch_bench.py "Trey McBride" --pool WR           # a TE ranked among WR seasons (flex: he competes with WRs)
 Percentile: where his figure ranks among full seasons by players at his position with 8+ games (2018-2025; first-read share
 2022-2025). Before ranking, the figure is adjusted for how many games it rests on (bench_fit.csv: what a player's first n
 games said about the rest of his season), so a hot 4-game stretch isn't ranked as if it were a full season.
@@ -10,6 +11,8 @@ Route share ranks among 2025 seasons with 8+ games (adjusted with snap share's f
 routes, unadjusted, and only once he has the route minimum (180 routes through Week 7, 250 from Week 8).
 Below a minimum the figure and percentile still show, marked with a dagger, and a line under the table says
 "not enough ... to confidently judge yet (X of N)".
+--pool WR (TE only): ranks his figures among WR seasons instead of TE seasons, for a flex slot where he competes with WRs.
+His figure is still adjusted with the TE fit (how a TE's first n games carry forward); only the ranking pool changes.
 Reads bench_fit.csv and bench_pct.csv from this folder. Downloads are cached in ./witch_cache (nflverse 6 h, PFF 7 days),
 the same cache as the other coven scripts."""
 import argparse, os, re, sys, time, urllib.request
@@ -17,6 +20,7 @@ import numpy as np, pandas as pd
 
 ap = argparse.ArgumentParser()
 ap.add_argument("name"); ap.add_argument("--team"); ap.add_argument("--since", type=int); ap.add_argument("--through", type=int)
+ap.add_argument("--pool", choices=["WR"], help="TE only: rank among WR seasons (flex)")
 a = ap.parse_args()
 Y = 2026; CACHE = "witch_cache"; os.makedirs(CACHE, exist_ok=True); H = os.path.dirname(os.path.abspath(__file__))
 NV = "https://github.com/nflverse/nflverse-data/releases/download"
@@ -72,6 +76,8 @@ ids = c.player_id.unique()
 if len(ids) != 1: sys.exit(f"{len(ids)} matches: {c[['player_id','team','position']].drop_duplicates().values.tolist()} - pass --team")
 gid = ids[0]; me = st[st.player_id == gid].set_index("week"); pos = me.position.iloc[0]; full = me.player_display_name.iloc[0]
 if pos not in ("WR", "TE", "RB"): sys.exit(f"{full} is a {pos}; this table covers WR, TE and RB")
+if a.pool and pos != "TE": sys.exit(f"--pool WR is for tight ends; {full} is a {pos}")
+rank = a.pool or pos                                    # the position whose seasons he is ranked among
 pfr = pl.loc[pl.gsis_id == gid, "pfr_id"].dropna()
 s = sn[sn.pfr_player_id == pfr.iloc[0]] if len(pfr) else sn[(sn.player.map(norm) == norm(full)) & sn.team.isin(me.team.unique())]
 s = s[s.offense_snaps > 0].set_index("week")
@@ -120,7 +126,7 @@ def pctile(stat, v, n=None, regular=True):
     if n is not None:                                   # adjust for the games it rests on (route share borrows snap share's fit)
         f = F[(F.pos == pos) & (F.stat == ("snap" if stat == "rsh" else stat)) & (F.pool == ("regulars" if regular else "all")) & (F.n == min(max(n, 2), 11))]
         if len(f): v = f.a.iloc[0] + f.b.iloc[0] * v
-    q = Q[(Q.pos == pos) & (Q.stat == stat)].sort_values("p")
+    q = Q[(Q.pos == rank) & (Q.stat == stat)].sort_values("p")
     p = float(np.interp(v, q.value, q.p)); p = int(round(min(max(p, 1), 99)))
     return f"{p}{'th' if 10 <= p % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(p % 10, 'th')}"
 
@@ -171,7 +177,7 @@ cols = [("Season", df)]
 if a.since: cols.append((f"Wks {a.since}–{int(df.wk.max())}", df[df.wk >= a.since]))
 res = [(lab, *column(d), d) for lab, d in cols]
 wk = lambda d: f"Wks {int(d.wk.min())}–{int(d.wk.max())}" if len(d) else "no games"
-print(f"**{full} ({pos})** — {res[0][2]} games" + (f"; window {res[1][2]} games" if a.since else ""))
+print(f"**{full} ({pos}{', ranked among WRs' if rank != pos else ''})** — {res[0][2]} games" + (f"; window {res[1][2]} games" if a.since else ""))
 print("| Stat | " + " | ".join(lab if lab != "Season" else f"Season ({wk(df)})" for lab, *_ in res) + " |")
 print("|" + "---|" * (1 + len(res)))
 notes = {}
@@ -190,5 +196,5 @@ for stat in res[0][1]:
 if notes: print("\n" + "\n".join(f"† Not enough {w} to confidently judge yet: {', '.join(p)}." for w, p in notes.items()))
 miss = df[(df.snap.notna()) & df.routes.isna()].wk.tolist()
 fr_note = f" First-read share from FTN charting, weeks {sorted(int(w) for w in df[df.tm_fr.notna()].wk)}." if pos != "RB" else ""
-print(f"\n_Percentile among {pos} seasons with 8+ games, adjusted for games played; route share against 2025, per-route stats against 2025 "
-      f"({ {'WR': 250, 'TE': 200, 'RB': 100}[pos] }+ routes). Routes from PFF tables{'; weeks without a table: ' + str(miss) if miss else ''}.{fr_note}_")
+print(f"\n_Percentile among {rank} seasons with 8+ games, adjusted for games played{' (TE adjustment)' if rank != pos else ''}; route share against 2025, per-route stats against 2025 "
+      f"({rank} { {'WR': 250, 'TE': 200, 'RB': 100}[rank] }+ routes). Routes from PFF tables{'; weeks without a table: ' + str(miss) if miss else ''}.{fr_note}_")

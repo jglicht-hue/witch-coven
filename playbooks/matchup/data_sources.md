@@ -143,6 +143,13 @@ Read this before the first live pull in a chat (anything beyond the cached docs)
     the current-role window (N = its first week) and `--team XXX` if the name is
     ambiguous. Run it from the same working folder as the other scripts, so
     `witch_cache` is shared. Names as in nflverse weekly stats.
+  - `--pool WR` (TE only): ranks a TE among WR seasons instead of TE seasons. Use it
+    whenever he's competing with a WR for the slot (flex, or a WR named as an
+    alternative). His figure is still adjusted with the TE fit; only the ranking pool
+    changes. The header says "ranked among WRs" and the fine print names the pool.
+    Expect his percentiles to drop, most of all in the per-route stats (Trey McBride
+    through Week 12: yards per route 84th among TEs, 70th among WRs). There's no RB
+    pool: an RB's role (carries) has no WR counterpart.
   - It prints a markdown table (each cell is the value with its percentile, e.g.
     "16.6% (69th)"; a second column for the window), any † lines, and one italic
     fine-print line. Paste all of it as printed.
