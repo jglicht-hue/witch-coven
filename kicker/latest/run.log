@@ -18,21 +18,20 @@ Downloading https://github.com/nflverse/nflverse-data/releases/download/pbp/play
 Downloading https://github.com/nflverse/nflverse-data/releases/download/schedules/games.rds
 Wrote data/team_game_fg_xp_counts.csv (1710 rows)
 Wrote data/kicker_accuracy.csv (2427 rows)
-=== 01_pull_kicker_game_outcomes.R done in 11s ===
+=== 01_pull_kicker_game_outcomes.R done in 9s ===
 
 === 02_pull_team_covariates.R ===
 Loading play-by-play and schedules for seasons: 2023, 2024, 2025
 League-average FG-or-go rate in range: 0.6
 League-average FG rate on 4th down at the opponent's 33-42: 0.404 (1460 plays)
 Wrote data/team_game_covariates.csv (1632 rows)
-=== 02_pull_team_covariates.R done in 7s ===
+=== 02_pull_team_covariates.R done in 5s ===
 
 === 03_pull_venue_covariates.R ===
 Loading schedules for seasons: 2023, 2024, 2025
 Roof values seen: closed, dome, open, outdoors
 Games flagged high-altitude, by stadium:
                       stadium games
-                       <char> <int>
 1: Empower Field at Mile High    26
 Wrote data/team_game_venue.csv (1632 rows)
 === 03_pull_venue_covariates.R done in 0s ===
@@ -42,15 +41,13 @@ Loading schedules for seasons: 2023, 2024, 2025
 spread_line vs. actual (home_score - away_score) correlation: 0.477 (n = 816 completed games with a line)
 Inferred convention: spread_line = home team's expected margin (positive = home favored). Flipping sign to match odds-api's own-spread convention (favorite negative).
 Sample rows (first 5 completed games), for a manual gut-check against known lines:
-   season  week home_team away_team spread_line total_line
-    <int> <int>    <char>    <char>       <num>      <num>
-1:   2023     1        KC       DET         4.0       53.0
-2:   2023     1       ATL       CAR         3.5       40.5
-3:   2023     1       BAL       HOU         9.5       43.5
-4:   2023     1       CLE       CIN        -1.0       46.5
-5:   2023     1       IND       JAX        -4.0       45.5
+   season week home_team away_team spread_line total_line
+1:   2023    1        KC       DET         4.0       53.0
+2:   2023    1       ATL       CAR         3.5       40.5
+3:   2023    1       BAL       HOU         9.5       43.5
+4:   2023    1       CLE       CIN        -1.0       46.5
+5:   2023    1       IND       JAX        -4.0       45.5
    home_implied_team_total away_implied_team_total
-                     <num>                   <num>
 1:                   28.50                   24.50
 2:                   22.00                   18.50
 3:                   26.50                   17.00
@@ -66,7 +63,7 @@ Slump flagged in 90 of 1513 kicker-games (5.9%)
 4 of those flags were based on fewer than 3 pooled games (early-season, thinner evidence) - see slump_pool_games per row
 XP attempts attributed to a primary kicker: 3332 of 3864 total team XP attempts (86.2% coverage - the gap is team-games with zero FG attempts, where no kicker could be identified)
 Wrote data/kicker_game_accuracy.csv (1513 rows)
-=== 05_pull_kicker_accuracy.R done in 1s ===
+=== 05_pull_kicker_accuracy.R done in 0s ===
 
 === 06_join_training_data.R ===
 Loading schedules for seasons: 2023, 2024, 2025 to derive the regular-season game_id list
@@ -158,73 +155,73 @@ Backtest on 832 pre-game top-16 team-games (leave-one-season-out):
 4                4        166          8.943       8.518                  0.867
 5                5        166         10.067       9.904                  0.867
 Wrote data/points_backtest_games.csv, data/points_backtest_summary.csv, data/points_backtest_rules.csv, data/points_backtest_calibration.csv
-=== 08a_backtest_points_distribution.R done in 16s ===
+=== 08a_backtest_points_distribution.R done in 11s ===
 
 === 09b_weekly_projections.R ===
 New model self-test passed (24 values)
 Downloading https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.rds
-Projecting 2026 week 13 (play-by-play through week 12; lines downloaded 2026-12-01 09:02:43 CST)
-Wrote data/weekly_projections_2026_wk13.csv (28 kicker-games, 0 already played) and data/weekly_distributions_2026_wk13.csv
+Projecting 2026 week 13 (play-by-play through week 13; lines downloaded 2026-12-04 08:41:32 CST)
+Wrote data/weekly_projections_2026_wk13.csv (28 kicker-games, 2 already played) and data/weekly_distributions_2026_wk13.csv
 Wrote data/weekly_roof_scenarios_latest.csv (4 roof-unknown kicker-games)
-Wrote data/weekly_projections_previous_model_2026_wk13.csv. New model vs previous: mean absolute difference 0.49, largest 1.37 (W.Reichard)
+Wrote data/weekly_projections_previous_model_2026_wk13.csv. New model vs previous: mean absolute difference 0.49, largest 1.34 (W.Reichard)
    team opponent kicker_player_name top16pre played projected_points ci_low
-1   MIN      CAR         W.Reichard     TRUE  FALSE             10.0    9.3
+1   MIN      CAR         W.Reichard     TRUE  FALSE             10.1    9.3
 2   DET      ATL            J.Bates     TRUE  FALSE              9.4    8.6
 3   SEA      DAL            J.Myers     TRUE  FALSE              9.4    8.6
-4    TB      LAC       C.McLaughlin     TRUE  FALSE              9.2    8.4
+4    TB      LAC       C.McLaughlin     TRUE  FALSE              9.1    8.4
 5   BUF       NE             T.Bass     TRUE  FALSE              9.1    8.3
 6   CIN      CLE        E.McPherson     TRUE  FALSE              9.1    8.3
-7   WAS      TEN          D.Stevens     TRUE  FALSE              8.9    7.9
-8   HOU      PIT        K.Fairbairn     TRUE  FALSE              8.9    8.2
-9    SF      NYG          E.Pineiro    FALSE  FALSE              8.7    7.9
-10  DEN      MIA             W.Lutz    FALSE  FALSE              8.7    7.9
-11   GB       NO            T.Smack    FALSE  FALSE              8.7    7.5
-12  CHI      JAX           C.Santos     TRUE  FALSE              8.5    7.8
-13  PHI      ARI          J.Elliott    FALSE  FALSE              8.4    7.6
-14  JAX      CHI           C.Little     TRUE  FALSE              8.3    7.6
-15   KC       LA           H.Butker    FALSE  FALSE              8.2    7.4
-16  DAL      SEA           B.Aubrey     TRUE  FALSE              8.1    7.4
-17  PIT      HOU          C.Boswell     TRUE  FALSE              7.9    7.2
-18  ATL      DET            J.Moody    FALSE  FALSE              7.5    6.8
-19  TEN      WAS             J.Slye    FALSE  FALSE              7.5    6.8
-20   NO       GB            C.Smyth     TRUE  FALSE              7.5    6.5
-21  CAR      MIN       R.Fitzgerald    FALSE  FALSE              7.5    6.6
-22  CLE      CIN            A.Szmyt    FALSE  FALSE              7.4    6.5
-23   LA       KC          B.McManus     TRUE  FALSE              7.4    6.7
-24  LAC       TB           C.Dicker     TRUE  FALSE              7.3    6.5
-25  ARI      PHI           C.Ryland    FALSE  FALSE              7.0    6.2
+7   DEN      MIA             W.Lutz    FALSE  FALSE              8.9    8.1
+8    SF      NYG          E.Pineiro    FALSE  FALSE              8.8    8.0
+9   HOU      PIT        K.Fairbairn     TRUE  FALSE              8.7    8.0
+10  WAS      TEN          D.Stevens     TRUE  FALSE              8.5    7.5
+11   GB       NO            T.Smack    FALSE  FALSE              8.5    7.3
+12  PHI      ARI          J.Elliott    FALSE  FALSE              8.4    7.7
+13  CHI      JAX           C.Santos     TRUE  FALSE              8.3    7.6
+14  JAX      CHI           C.Little     TRUE  FALSE              8.2    7.5
+15  DAL      SEA           B.Aubrey     TRUE  FALSE              8.1    7.4
+16   LA       KC          B.McManus     TRUE   TRUE              7.8    7.1
+17  ATL      DET            J.Moody    FALSE  FALSE              7.8    7.0
+18  PIT      HOU          C.Boswell     TRUE  FALSE              7.7    7.0
+19   KC       LA           H.Butker    FALSE   TRUE              7.7    7.0
+20   NO       GB            C.Smyth     TRUE  FALSE              7.6    6.6
+21  TEN      WAS             J.Slye    FALSE  FALSE              7.5    6.8
+22  CAR      MIN       R.Fitzgerald    FALSE  FALSE              7.5    6.7
+23  LAC       TB           C.Dicker     TRUE  FALSE              7.5    6.8
+24  CLE      CIN            A.Szmyt    FALSE  FALSE              7.3    6.5
+25  ARI      PHI           C.Ryland    FALSE  FALSE              7.0    6.3
 26  NYG       SF            D.Zvada     TRUE  FALSE              6.9    5.8
-27   NE      BUF       A.Borregales    FALSE  FALSE              6.0    5.1
-28  MIA      DEN          D.Carlson    FALSE  FALSE              5.3    4.6
+27   NE      BUF       A.Borregales    FALSE  FALSE              6.2    5.4
+28  MIA      DEN          D.Carlson    FALSE  FALSE              5.1    4.4
    ci_high outcome_low outcome_high previous_model roof_unknown
-1     10.8           3           17           11.4        FALSE
+1     10.9           4           18           11.5        FALSE
 2     10.2           3           16            9.0         TRUE
 3     10.1           3           16            8.9        FALSE
-4      9.9           3           16            8.4        FALSE
-5      9.8           3           16            9.0        FALSE
-6      9.8           3           16            8.9        FALSE
-7      9.8           3           16            8.4        FALSE
-8      9.5           3           16            8.4        FALSE
-9      9.4           3           15            8.4        FALSE
-10     9.5           3           15            8.1        FALSE
-11     9.7           3           16            7.8        FALSE
-12     9.2           3           15            8.8        FALSE
-13     9.0           2           15            7.4         TRUE
-14     8.9           2           15            8.8        FALSE
-15     8.9           2           15            7.6        FALSE
-16     8.7           2           15            7.8        FALSE
-17     8.5           2           15            7.5        FALSE
-18     8.3           2           14            7.3         TRUE
-19     8.2           2           14            7.4        FALSE
-20     8.3           2           14            6.9        FALSE
-21     8.2           2           14            6.8        FALSE
-22     8.1           2           14            7.7        FALSE
-23     8.0           2           14            6.3        FALSE
-24     7.8           1           14            7.2        FALSE
-25     7.7           1           13            6.4         TRUE
-26     7.8           1           13            6.7        FALSE
-27     6.7           1           12            6.2        FALSE
-28     6.1           0           11            4.7        FALSE
+4      9.8           3           16            8.4        FALSE
+5      9.8           3           16            9.1        FALSE
+6      9.7           3           16            8.8        FALSE
+7      9.7           3           16            8.3        FALSE
+8      9.5           3           16            8.5        FALSE
+9      9.3           2           16            8.1        FALSE
+10     9.4           2           15            8.0        FALSE
+11     9.4           2           15            7.7        FALSE
+12     9.1           2           15            7.5         TRUE
+13     9.0           2           15            8.5        FALSE
+14     8.7           2           15            8.6        FALSE
+15     8.7           2           15            7.8        FALSE
+16     8.5           2           14            6.7        FALSE
+17     8.5           2           14            7.5         TRUE
+18     8.3           2           14            7.1        FALSE
+19     8.4           2           14            7.3        FALSE
+20     8.4           2           14            7.0        FALSE
+21     8.2           2           14            7.2        FALSE
+22     8.2           2           14            6.8        FALSE
+23     8.0           2           14            7.4        FALSE
+24     8.1           1           14            7.5        FALSE
+25     7.7           1           14            6.5         TRUE
+26     7.8           1           13            6.8        FALSE
+27     6.9           1           12            6.6        FALSE
+28     6.0           0           11            4.6        FALSE
    roof_closed_share actual_points
 1                 NA            NA
 2             0.8583            NA
@@ -237,14 +234,14 @@ Wrote data/weekly_projections_previous_model_2026_wk13.csv. New model vs previou
 9                 NA            NA
 10                NA            NA
 11                NA            NA
-12                NA            NA
-13            0.7765            NA
+12            0.7765            NA
+13                NA            NA
 14                NA            NA
 15                NA            NA
-16                NA            NA
-17                NA            NA
-18            0.8583            NA
-19                NA            NA
+16                NA             3
+17            0.8583            NA
+18                NA            NA
+19                NA             9
 20                NA            NA
 21                NA            NA
 22                NA            NA
@@ -255,31 +252,31 @@ Wrote data/weekly_projections_previous_model_2026_wk13.csv. New model vs previou
 27                NA            NA
 28                NA            NA
 Appended 56 rows to data/projection_history.csv (28 new model, 28 previous model)
-No next-week projection: no betting lines yet for week 14
-=== 09b_weekly_projections.R done in 16s ===
+Wrote next-week projection data/weekly_projections_next_2026_wk14.csv (week 14, 30 kicker-games; 15 of 15 games have a betting line)
+=== 09b_weekly_projections.R done in 19s ===
 
 === 15_accuracy_report.R ===
-Accuracy report: 28 active kickers with >= 20 attempts, 6 truly good; window 2023-2026 regular season through week 12
+Accuracy report: 28 active kickers with >= 20 attempts, 6 truly good; window 2023-2026 regular season through week 13
    rank       kicker team fg_made fg_att make_pct expected_pct edge_pts
 1     1     C.Little  JAX      82     90     91.1         83.3      7.8
-2     2     C.Dicker  LAC     128    138     92.8         86.1      6.7
-3     3  K.Fairbairn  HOU     131    144     91.0         84.6      6.4
+2     2     C.Dicker  LAC     128    138     92.8         86.0      6.7
+3     3  K.Fairbairn  HOU     131    144     91.0         84.5      6.4
 4     4   W.Reichard  MIN      81     93     87.1         81.5      5.6
-5     5    C.Boswell  PIT     121    136     89.0         83.6      5.4
+5     5    C.Boswell  PIT     121    136     89.0         83.5      5.4
 6     6 C.McLaughlin   TB     113    125     90.4         85.2      5.2
 7     7     B.Aubrey  DAL     133    154     86.4         81.5      4.9
-8     8      A.Szmyt  CLE      47     53     88.7         85.9      2.8
-9     9  E.McPherson  CIN      84     99     84.8         82.5      2.4
-10   10    E.Pineiro   SF      85     98     86.7         85.1      1.6
+8     8      A.Szmyt  CLE      47     53     88.7         85.8      2.8
+9     9  E.McPherson  CIN      84     99     84.8         82.4      2.4
+10   10    E.Pineiro   SF      85     98     86.7         85.1      1.7
    edge_low80 truly_good
-1         3.1       TRUE
+1         3.2       TRUE
 2         3.1       TRUE
 3         2.8       TRUE
-4         0.7       TRUE
+4         0.8       TRUE
 5         1.6       TRUE
 6         1.4       TRUE
 7         1.2      FALSE
-8        -3.1      FALSE
+8        -3.0      FALSE
 9        -2.2      FALSE
 10       -2.7      FALSE
 === 15_accuracy_report.R done in 5s ===
@@ -299,7 +296,8 @@ New vs previous model, same games, whole season (squared error; negative differe
 10   10    26  18.623       18.745    -0.122   0.829 -0.147        -0.082
 11   11    25  24.599       24.977    -0.378   0.978 -0.386         0.007
 12   12    32  16.448       18.147    -1.698   1.240 -1.370         0.284
-13  all   341  21.495       22.130    -0.634   0.308 -2.059         0.113
+13   13     1  18.995       11.144     7.850      NA     NA            NA
+14  all   342  21.488       22.098    -0.610   0.308 -1.978         0.116
    rank_corr_previous weeks_new_better
 1              -0.005               NA
 2              -0.249               NA
@@ -313,130 +311,139 @@ New vs previous model, same games, whole season (squared error; negative differe
 10             -0.066               NA
 11             -0.047               NA
 12              0.186               NA
-13              0.088                9
-Scorecard: 844 kicker-games graded or checked (43 wrong starter)
+13                 NA               NA
+14              0.094                9
+Scorecard: 848 kicker-games graded or checked (45 wrong starter)
                   source season week graded wrong_starter mse_model mse_ppg
 1                   live   2026   10     26             2    18.623  18.690
 2                   live   2026   11     25             1    24.599  26.891
 3                   live   2026   12     32             0    16.448  16.571
-4                   live   2026    3      2             0    26.024  21.617
-5                   live   2026    4     32             0    18.641  19.310
-6                   live   2026    5     30             0    28.422  25.219
-7                   live   2026    6     27             1    30.423  30.784
-8                   live   2026    7     26             2    15.386  17.905
-9                   live   2026    8     28             0    20.531  22.051
-10                  live   2026    9     28             2    22.988  21.272
-11                  live   2026  all    256             8    21.745  21.937
-12      new_model_season   2026    1     23             9    20.602  22.236
-13      new_model_season   2026   10     26             2    18.623  18.690
-14      new_model_season   2026   11     25             1    24.599  26.891
-15      new_model_season   2026   12     32             0    16.448  16.571
-16      new_model_season   2026    2     32             0    18.428  17.842
-17      new_model_season   2026    3     32             0    23.241  22.197
-18      new_model_season   2026    4     32             0    18.889  19.303
-19      new_model_season   2026    5     30             0    28.422  25.219
-20      new_model_season   2026    6     27             1    30.423  30.784
-21      new_model_season   2026    7     26             2    15.386  17.905
-22      new_model_season   2026    8     28             0    20.531  22.051
-23      new_model_season   2026    9     28             2    22.988  21.272
-24      new_model_season   2026  all    341            17    21.495  21.599
-25            prev_model   2026   10     26             2    18.745  18.690
-26            prev_model   2026   11     25             1    24.977  26.891
-27            prev_model   2026   12     32             0    18.147  16.571
-28            prev_model   2026    5     30             0    29.064  25.219
-29            prev_model   2026    6     27             1    31.084  30.784
-30            prev_model   2026    7     26             2    17.083  17.905
-31            prev_model   2026    8     28             0    21.772  22.051
-32            prev_model   2026    9     28             2    22.355  21.272
-33            prev_model   2026  all    222             8    22.898  22.319
-34 previous_model_season   2026    1     23             9    22.366  22.236
-35 previous_model_season   2026   10     26             2    18.745  18.690
-36 previous_model_season   2026   11     25             1    24.977  26.891
-37 previous_model_season   2026   12     32             0    18.147  16.571
-38 previous_model_season   2026    2     32             0    19.719  17.842
-39 previous_model_season   2026    3     32             0    22.744  22.197
-40 previous_model_season   2026    4     32             0    18.424  19.303
-41 previous_model_season   2026    5     30             0    29.064  25.219
-42 previous_model_season   2026    6     27             1    31.084  30.784
-43 previous_model_season   2026    7     26             2    17.083  17.905
-44 previous_model_season   2026    8     28             0    21.772  22.051
-45 previous_model_season   2026    9     28             2    22.355  21.272
-46 previous_model_season   2026  all    341            17    22.130  21.599
-47               rebuilt   2026    1     23             9    22.495  22.235
-48               rebuilt   2026    2     32             0    19.718  17.843
-49               rebuilt   2026    3     30             0    22.862  22.240
-50               rebuilt   2026  all     85             9    21.579  20.583
-51           rebuilt_new   2026    1     23             9    20.602  22.236
-52           rebuilt_new   2026    2     32             0    18.428  17.842
-53           rebuilt_new   2026    3     32             0    23.241  22.197
-54           rebuilt_new   2026    4     32             0    18.889  19.303
-55           rebuilt_new   2026  all    119             9    20.266  20.256
-56          rebuilt_prev   2026    1     23             9    22.366  22.236
-57          rebuilt_prev   2026    2     32             0    19.719  17.842
-58          rebuilt_prev   2026    3     32             0    22.744  22.197
-59          rebuilt_prev   2026    4     32             0    18.424  19.303
-60          rebuilt_prev   2026  all    119             9    20.696  20.256
+4                   live   2026   13      1             1    18.995  28.323
+5                   live   2026    3      2             0    26.024  21.617
+6                   live   2026    4     32             0    18.641  19.310
+7                   live   2026    5     30             0    28.422  25.219
+8                   live   2026    6     27             1    30.423  30.784
+9                   live   2026    7     26             2    15.386  17.905
+10                  live   2026    8     28             0    20.531  22.051
+11                  live   2026    9     28             2    22.988  21.272
+12                  live   2026  all    257             9    21.734  21.962
+13      new_model_season   2026    1     23             9    20.602  22.236
+14      new_model_season   2026   10     26             2    18.623  18.690
+15      new_model_season   2026   11     25             1    24.599  26.891
+16      new_model_season   2026   12     32             0    16.448  16.571
+17      new_model_season   2026   13      1             1    18.995  28.323
+18      new_model_season   2026    2     32             0    18.428  17.842
+19      new_model_season   2026    3     32             0    23.241  22.197
+20      new_model_season   2026    4     32             0    18.889  19.303
+21      new_model_season   2026    5     30             0    28.422  25.219
+22      new_model_season   2026    6     27             1    30.423  30.784
+23      new_model_season   2026    7     26             2    15.386  17.905
+24      new_model_season   2026    8     28             0    20.531  22.051
+25      new_model_season   2026    9     28             2    22.988  21.272
+26      new_model_season   2026  all    342            18    21.488  21.618
+27            prev_model   2026   10     26             2    18.745  18.690
+28            prev_model   2026   11     25             1    24.977  26.891
+29            prev_model   2026   12     32             0    18.147  16.571
+30            prev_model   2026   13      1             1    11.144  28.323
+31            prev_model   2026    5     30             0    29.064  25.219
+32            prev_model   2026    6     27             1    31.084  30.784
+33            prev_model   2026    7     26             2    17.083  17.905
+34            prev_model   2026    8     28             0    21.772  22.051
+35            prev_model   2026    9     28             2    22.355  21.272
+36            prev_model   2026  all    223             9    22.845  22.346
+37 previous_model_season   2026    1     23             9    22.366  22.236
+38 previous_model_season   2026   10     26             2    18.745  18.690
+39 previous_model_season   2026   11     25             1    24.977  26.891
+40 previous_model_season   2026   12     32             0    18.147  16.571
+41 previous_model_season   2026   13      1             1    11.144  28.323
+42 previous_model_season   2026    2     32             0    19.719  17.842
+43 previous_model_season   2026    3     32             0    22.744  22.197
+44 previous_model_season   2026    4     32             0    18.424  19.303
+45 previous_model_season   2026    5     30             0    29.064  25.219
+46 previous_model_season   2026    6     27             1    31.084  30.784
+47 previous_model_season   2026    7     26             2    17.083  17.905
+48 previous_model_season   2026    8     28             0    21.772  22.051
+49 previous_model_season   2026    9     28             2    22.355  21.272
+50 previous_model_season   2026  all    342            18    22.098  21.618
+51               rebuilt   2026    1     23             9    22.495  22.235
+52               rebuilt   2026    2     32             0    19.718  17.843
+53               rebuilt   2026    3     30             0    22.862  22.240
+54               rebuilt   2026  all     85             9    21.579  20.583
+55           rebuilt_new   2026    1     23             9    20.602  22.236
+56           rebuilt_new   2026    2     32             0    18.428  17.842
+57           rebuilt_new   2026    3     32             0    23.241  22.197
+58           rebuilt_new   2026    4     32             0    18.889  19.303
+59           rebuilt_new   2026  all    119             9    20.266  20.256
+60          rebuilt_prev   2026    1     23             9    22.366  22.236
+61          rebuilt_prev   2026    2     32             0    19.719  17.842
+62          rebuilt_prev   2026    3     32             0    22.744  22.197
+63          rebuilt_prev   2026    4     32             0    18.424  19.303
+64          rebuilt_prev   2026  all    119             9    20.696  20.256
    mse_league   bias range_hit range_claimed rank_corr top12_minus_rest
 1      17.270  0.049     0.885         0.838    -0.082            0.036
 2      24.071 -0.941     0.840         0.841     0.007           -0.936
 3      17.963 -0.231     0.938         0.834     0.284            1.967
-4      26.876  2.067     0.500         0.825        NA              NaN
-5      21.748 -0.699     0.906         0.835     0.292            0.367
-6      31.251 -0.246     0.833         0.838     0.390            5.500
-7      28.475 -1.574     0.704         0.843    -0.127           -2.400
-8      17.778  0.998     0.923         0.838     0.505            3.464
-9      19.911  0.733     0.821         0.836     0.066            2.750
-10     25.356 -1.659     0.857         0.839     0.289            2.458
-11     22.701 -0.382     0.855         0.838     0.179            1.432
-12     18.575  0.495     0.783         0.832    -0.057            0.091
-13     17.270  0.049     0.885         0.838    -0.082            0.036
-14     24.071 -0.941     0.840         0.841     0.007           -0.936
-15     17.963 -0.231     0.938         0.834     0.284            1.967
-16     16.574  0.310     0.906         0.839    -0.203           -1.100
-17     22.425 -0.419     0.750         0.837    -0.042            0.567
-18     21.719 -0.740     0.906         0.837     0.278            1.967
-19     31.251 -0.246     0.833         0.838     0.390            5.500
-20     28.475 -1.574     0.704         0.843    -0.127           -2.400
-21     17.778  0.998     0.923         0.838     0.505            3.464
-22     19.911  0.733     0.821         0.836     0.066            2.750
-23     25.356 -1.659     0.857         0.839     0.289            2.458
-24     21.794 -0.279     0.848         0.838     0.113            1.221
-25     17.270 -0.193     0.885         0.842    -0.066           -1.202
-26     24.071 -1.064     0.840         0.840    -0.047            0.506
-27     17.963 -0.532     0.938         0.842     0.186            1.167
-28     31.251 -0.399     0.800         0.835     0.215            3.000
-29     28.475 -1.692     0.704         0.846    -0.163           -2.400
-30     17.778  1.008     0.846         0.837     0.301            0.833
-31     19.911  0.772     0.821         0.843     0.038            0.417
-32     25.356 -1.549     0.893         0.839     0.254            2.458
-33     22.800 -0.459     0.842         0.840     0.117            0.646
-34     18.575  0.600     0.783         0.837    -0.005            0.091
-35     17.270 -0.193     0.885         0.842    -0.066           -1.202
-36     24.071 -1.064     0.840         0.840    -0.047            0.506
-37     17.963 -0.532     0.938         0.842     0.186            1.167
-38     16.574  0.257     0.875         0.837    -0.249           -1.100
-39     22.425 -0.451     0.781         0.834    -0.037            0.433
-40     21.719 -0.694     0.906         0.834     0.327            3.300
-41     31.251 -0.399     0.800         0.835     0.215            3.000
-42     28.475 -1.692     0.704         0.846    -0.163           -2.400
-43     17.778  1.008     0.846         0.837     0.301            0.833
-44     19.911  0.772     0.821         0.843     0.038            0.417
-45     25.356 -1.549     0.893         0.839     0.254            2.458
-46     21.794 -0.342     0.842         0.839     0.088            0.656
-47     18.574  0.670     0.783         0.836    -0.015           -1.303
-48     16.575  0.471     0.875         0.835    -0.210           -1.633
-49     22.143 -0.707     0.800         0.835    -0.140           -0.861
-50     19.081  0.109     0.824         0.835    -0.121           -1.276
-51     18.575  0.495     0.783         0.832    -0.057            0.091
-52     16.574  0.310     0.906         0.839    -0.203           -1.100
-53     22.425 -0.419     0.750         0.837    -0.042            0.567
-54     21.719 -0.740     0.906         0.837     0.278            1.967
-55     19.918 -0.132     0.840         0.837     0.012            0.344
-56     18.575  0.600     0.783         0.837    -0.005            0.091
-57     16.574  0.257     0.875         0.837    -0.249           -1.100
-58     22.425 -0.451     0.781         0.834    -0.037            0.433
-59     21.719 -0.694     0.906         0.834     0.327            3.300
-60     19.918 -0.123     0.840         0.835     0.025            0.658
+4      26.460  4.358     1.000         0.833        NA              NaN
+5      26.876  2.067     0.500         0.825        NA              NaN
+6      21.748 -0.699     0.906         0.835     0.292            0.367
+7      31.251 -0.246     0.833         0.838     0.390            5.500
+8      28.475 -1.574     0.704         0.843    -0.127           -2.400
+9      17.778  0.998     0.923         0.838     0.505            3.464
+10     19.911  0.733     0.821         0.836     0.066            2.750
+11     25.356 -1.659     0.857         0.839     0.289            2.458
+12     22.715 -0.363     0.856         0.838     0.183            1.374
+13     18.575  0.495     0.783         0.832    -0.057            0.091
+14     17.270  0.049     0.885         0.838    -0.082            0.036
+15     24.071 -0.941     0.840         0.841     0.007           -0.936
+16     17.963 -0.231     0.938         0.834     0.284            1.967
+17     26.460  4.358     1.000         0.833        NA              NaN
+18     16.574  0.310     0.906         0.839    -0.203           -1.100
+19     22.425 -0.419     0.750         0.837    -0.042            0.567
+20     21.719 -0.740     0.906         0.837     0.278            1.967
+21     31.251 -0.246     0.833         0.838     0.390            5.500
+22     28.475 -1.574     0.704         0.843    -0.127           -2.400
+23     17.778  0.998     0.923         0.838     0.505            3.464
+24     19.911  0.733     0.821         0.836     0.066            2.750
+25     25.356 -1.659     0.857         0.839     0.289            2.458
+26     21.808 -0.266     0.848         0.838     0.116            1.178
+27     17.270 -0.193     0.885         0.842    -0.066           -1.202
+28     24.071 -1.064     0.840         0.840    -0.047            0.506
+29     17.963 -0.532     0.938         0.842     0.186            1.167
+30     26.460  3.338     1.000         0.858        NA              NaN
+31     31.251 -0.399     0.800         0.835     0.215            3.000
+32     28.475 -1.692     0.704         0.846    -0.163           -2.400
+33     17.778  1.008     0.846         0.837     0.301            0.833
+34     19.911  0.772     0.821         0.843     0.038            0.417
+35     25.356 -1.549     0.893         0.839     0.254            2.458
+36     22.817 -0.442     0.843         0.841     0.125            0.584
+37     18.575  0.600     0.783         0.837    -0.005            0.091
+38     17.270 -0.193     0.885         0.842    -0.066           -1.202
+39     24.071 -1.064     0.840         0.840    -0.047            0.506
+40     17.963 -0.532     0.938         0.842     0.186            1.167
+41     26.460  3.338     1.000         0.858        NA              NaN
+42     16.574  0.257     0.875         0.837    -0.249           -1.100
+43     22.425 -0.451     0.781         0.834    -0.037            0.433
+44     21.719 -0.694     0.906         0.834     0.327            3.300
+45     31.251 -0.399     0.800         0.835     0.215            3.000
+46     28.475 -1.692     0.704         0.846    -0.163           -2.400
+47     17.778  1.008     0.846         0.837     0.301            0.833
+48     19.911  0.772     0.821         0.843     0.038            0.417
+49     25.356 -1.549     0.893         0.839     0.254            2.458
+50     21.808 -0.331     0.842         0.839     0.094            0.615
+51     18.574  0.670     0.783         0.836    -0.015           -1.303
+52     16.575  0.471     0.875         0.835    -0.210           -1.633
+53     22.143 -0.707     0.800         0.835    -0.140           -0.861
+54     19.081  0.109     0.824         0.835    -0.121           -1.276
+55     18.575  0.495     0.783         0.832    -0.057            0.091
+56     16.574  0.310     0.906         0.839    -0.203           -1.100
+57     22.425 -0.419     0.750         0.837    -0.042            0.567
+58     21.719 -0.740     0.906         0.837     0.278            1.967
+59     19.918 -0.132     0.840         0.837     0.012            0.344
+60     18.575  0.600     0.783         0.837    -0.005            0.091
+61     16.574  0.257     0.875         0.837    -0.249           -1.100
+62     22.425 -0.451     0.781         0.834    -0.037            0.433
+63     21.719 -0.694     0.906         0.834     0.327            3.300
+64     19.918 -0.123     0.840         0.835     0.025            0.658
 Accurate dome kickers (40-49 accuracy 0.822+, roof closed or dome): 
         source season kicker_games actual_att_4049_per_game
 1         live   2026           41                    0.707
