@@ -1,91 +1,89 @@
 # IND Indianapolis Colts — Matchup Witch data, 2026 (current)
 
-Source: nflverse (play-by-play, NGS participation, FTN charting, player stats, snap counts). Built 2026-12-01 14:54 UTC. Regular season only.
-- 2026: weeks 1–12, 179 games, last game 2026-11-30; NGS participation NO (route, man/zone, coverage, pressure unavailable)
+Source: nflverse (play-by-play, NGS participation, FTN charting, player stats, snap counts). Built 2026-12-08 14:53 UTC. Regular season only.
+- 2026: weeks 1–13, 193 games, last game 2026-12-07; NGS participation NO (route, man/zone, coverage, pressure unavailable)
 
 ## 2026 DEFENSE — IND Indianapolis Colts (12 games)
 
 Flags, 2026 (leads to test, not verdicts; rank 1 = best D, among teams with enough plays; see README):
 
 Weak (bottom ~15%):
-- pass D, YPA: 8.24 (lg 7.14; 31/32)
-- run D, EPA/rush: 0.024 (lg -0.033; 31/32)
-- run D, stuff rate: 14% (lg 18%; 31/32)
-- rush EPA, runs, left end: 0.332 (lg 0.024; 31/32; n=30)
+- pass D, YPA: 8.24 (lg 7.19; 31/32)
+- run D, EPA/rush: 0.024 (lg -0.034; 31/32)
+- rush EPA, runs, left end: 0.332 (lg 0.021; 31/32; n=30)
+- run D, success rate: 46% (lg 42%; 30/32)
+- rush EPA, 7 box: 0.073 (lg -0.033; 30/32; n=173)
+- run D, stuff rate: 14% (lg 18%; 30/32)
+- PPR/tgt, TE: 2.09 (lg 1.78; 30/32; n=73)
+- run D, YPC: 4.70 (lg 4.10; 29/32)
+- rush EPA, runs, left guard: 0.066 (lg -0.049; 29/32; n=32)
 - pass EPA/att, short left: +0.20 (lg +0.01; 29/32; n=78)
-- rush EPA, ≤6 box: 0.042 (lg -0.034; 29/32; n=97)
-- pass EPA/att, deep left: +0.77 (lg +0.30; 28/32; n=17)
-- run D, success rate: 46% (lg 43%; 28/32)
-- run D, YPC: 4.70 (lg 4.12; 28/32)
-- PPR/tgt, TE: 2.09 (lg 1.78; 28/32; n=73)
-- rush EPA, 7 box: 0.043 (lg -0.032; 28/32; n=161)
-- PPR/tgt, RB screen: 2.16 (lg 1.57; 28/32; n=11)
-- rush EPA, runs, left tackle: 0.096 (lg -0.013; 28/32; n=50)
-- rush EPA, runs, middle: 0.036 (lg -0.052; 28/32; n=88)
+- rush EPA, runs, left tackle: 0.096 (lg -0.024; 29/32; n=50)
+- pass EPA/att, deep left: +0.77 (lg +0.31; 28/32; n=17)
 
 Strong (top ~15%):
-- rush EPA, 8+ box: -0.276 (lg -0.027; 2/25; n=26)
-- pass EPA/att, int left: -0.10 (lg +0.20; 4/32; n=19)
-- rush EPA, runs, right guard: -0.145 (lg -0.041; 4/32; n=41)
-- rush EPA, runs, right end: -0.128 (lg 0.009; 5/32; n=28)
+- pass EPA/att, int left: -0.10 (lg +0.21; 4/32; n=19)
+- rush EPA, 8+ box: -0.237 (lg -0.024; 5/30; n=27)
+- rush EPA, runs, right end: -0.128 (lg 0.007; 5/32; n=28)
+- rush EPA, runs, right guard: -0.145 (lg -0.040; 5/32; n=41)
 
 Throw funnel (opp. QBs' share of att here vs their usual; % change; listed when chance would produce a shift this big less than 5% of the time):
-- deep right: 9% vs 5% (+85.1%; 308 att)
+- deep right: 9% vs 5% (+85.4%; 308 att)
 
 Fantasy points allowed (PPR, nflverse scoring incl. rushing, fumbles, 2-pt). Rank 1 = fewest allowed.
 
 | pos | PPR total | PPR/game | rank |
 |---|---|---|---|
 | QB | 215.7 | 18.0 | 24 |
-| RB | 281.7 | 23.5 | 22 |
+| RB | 281.7 | 23.5 | 23 |
 | WR | 391.0 | 32.6 | 18 |
-| TE | 152.9 | 12.7 | 17 |
+| TE | 152.9 | 12.7 | 15 |
 
 Unit stats (rank 1 = best defense):
 
 | stat | value | rank |
 |---|---|---|
-| EPA/dropback | 0.075 | 22 |
+| EPA/dropback | 0.075 | 21 |
 | YPA | 8.24 | 31 |
-| Comp % | 62% | 11 |
-| 20+ yd completions/game | 3.50 | 27 |
-| Sack rate | 7% | 15 |
+| Comp % | 62% | 10 |
+| 20+ yd completions/game | 3.50 | 26 |
+| Sack rate | 7% | 14 |
 | Pressure rate (NGS) | – | – |
 | Blitz rate (FTN: 1+ blitzer) | 21% | – |
 | Man coverage rate (NGS) | – | – |
 | EPA/rush (designed runs) | 0.024 | 31 |
-| YPC | 4.70 | 28 |
-| Rush success rate | 46% | 28 |
-| Stuff rate (≤0 yds) | 14% | 31 |
-| 10+ yd runs/game | 2.75 | 27 |
+| YPC | 4.70 | 29 |
+| Rush success rate | 46% | 30 |
+| Stuff rate (≤0 yds) | 14% | 30 |
+| 10+ yd runs/game | 2.75 | 24 |
 | 20+ yd runs/game | 0.58 | – |
 
 Opponent-adjusted run and pass, 2026 (expected = league avg + each opposing offense's adjusted rating from its other games; diff = allowed − expected, or for rates the % change vs expected; adjusted = league avg + diff; rank 1 = best defense; thin = games where that rating rests on under 100 plays; method in README):
 
 | stat | allowed | expected | diff | adjusted | rank | games | thin |
 |---|---|---|---|---|---|---|---|
-| Run YPC | 4.70 | 3.97 | +0.73 | 4.85 | 31/32 | 12 | 0 |
-| Run success rate | 46.0% | 41.2% | +11.6% | 47.4% | 30/32 | 12 | 0 |
-| EPA/rush | 0.024 | -0.042 | +0.066 | 0.033 | 31/32 | 12 | 0 |
-| EPA/dropback | 0.075 | 0.051 | +0.024 | 0.062 | 20/32 | 12 | 0 |
-| YPA | 8.24 | 7.10 | +1.14 | 8.28 | 31/32 | 12 | 0 |
-| Sack rate | 6.9% | 6.1% | +11.8% | 7.3% | 9/32 | 12 | 0 |
+| Run YPC | 4.70 | 3.92 | +0.78 | 4.88 | 31/32 | 12 | 0 |
+| Run success rate | 46.0% | 40.8% | +12.7% | 47.6% | 30/32 | 12 | 0 |
+| EPA/rush | 0.024 | -0.042 | +0.066 | 0.032 | 31/32 | 12 | 0 |
+| EPA/dropback | 0.075 | 0.053 | +0.022 | 0.064 | 18/32 | 12 | 0 |
+| YPA | 8.24 | 7.11 | +1.13 | 8.32 | 30/32 | 12 | 0 |
+| Sack rate | 6.9% | 5.9% | +16.1% | 7.5% | 8/32 | 12 | 0 |
 
-QB rushing allowed (runs + scrambles): 32 car, 223 yds, 3 TD; 18.6 yds/g (rank 21/32; lg 16.6); scramble rate 5% (lg 5%)
+QB rushing allowed (runs + scrambles): 32 car, 223 yds, 3 TD; 18.6 yds/g (rank 23/32; lg 16.7); scramble rate 5% (lg 5%)
 
 Passing allowed by throw (rank by EPA/att among teams with ≥8 att; share = opp. QBs' share of att here, usual = their share in other games):
 
 | cell | att | comp | YPA | TD | INT | EPA | rank | share | usual |
 |---|---|---|---|---|---|---|---|---|---|
 | short left | 78 | 79% | 7.00 | 3 | 0 | 0.20 | 29/32 | 24% | 24% |
-| short middle | 50 | 64% | 7.02 | 2 | 0 | -0.01 | 11/32 | 15% | 13% |
-| short right | 89 | 69% | 5.51 | 6 | 1 | 0.03 | 19/32 | 25% | 29% |
+| short middle | 50 | 64% | 7.02 | 2 | 0 | -0.01 | 10/32 | 15% | 13% |
+| short right | 89 | 69% | 5.51 | 6 | 1 | 0.03 | 21/32 | 25% | 29% |
 | int left | 19 | 37% | 5.79 | 1 | 1 | -0.10 | 4/32 | 6% | 7% |
-| int middle | 24 | 58% | 10.79 | 1 | 0 | 0.55 | 21/32 | 7% | 7% |
-| int right | 29 | 62% | 11.69 | 2 | 0 | 0.47 | 25/32 | 9% | 7% |
+| int middle | 24 | 58% | 10.79 | 1 | 0 | 0.55 | 19/32 | 7% | 6% |
+| int right | 29 | 62% | 11.69 | 2 | 0 | 0.47 | 26/32 | 9% | 8% |
 | deep left | 17 | 35% | 15.65 | 2 | 0 | 0.77 | 28/32 | 4% | 6% |
 | deep middle | 6 | 67% | 15.50 | 1 | 0 | 1.13 | – | 2% | 3% |
-| deep right | 33 | 30% | 12.00 | 3 | 2 | 0.11 | 12/32 | 9% | 5% |
+| deep right | 33 | 30% | 12.00 | 3 | 2 | 0.11 | 11/32 | 9% | 5% |
 
 Targets allowed by receiver position:
 
@@ -99,9 +97,9 @@ Run defense by bucket (box count from FTN charting):
 
 | type | bucket | rushes | YPC | success | EPA/rush |
 |---|---|---|---|---|---|
-| box | 7 | 161 | 4.73 | 43% | 0.043 |
-| box | 8+ | 26 | 2.42 | 35% | -0.276 |
-| box | ≤6 | 97 | 5.05 | 49% | 0.042 |
+| box | 7 | 173 | 4.99 | 46% | 0.073 |
+| box | 8+ | 27 | 2.37 | 37% | -0.237 |
+| box | ≤6 | 109 | 4.82 | 49% | 0.012 |
 | direction/gap | left end | 30 | 7.33 | 47% | 0.332 |
 | direction/gap | left guard | 32 | 4.97 | 41% | 0.066 |
 | direction/gap | left tackle | 50 | 5.36 | 54% | 0.096 |
@@ -116,8 +114,8 @@ RB targets allowed by route type:
 
 | route | tgt | catch | YPT | PPR/tgt |
 |---|---|---|---|---|
-| (route n/a) | 52 | 71% | 7.08 | 1.53 |
-| screen | 11 | 82% | 8.00 | 2.16 |
+| (route n/a) | 50 | 72% | 7.26 | 1.57 |
+| screen | 13 | 77% | 7.15 | 1.95 |
 
 Week by week: top scorer at each position vs this defense (RB line = car-yds-TD rush, tgt, rec-yds-TD):
 
@@ -181,18 +179,18 @@ Game by game, 2026: allowed (expected vs that offense; * = its rating rests on u
 
 | wk | opp | rush | YPC | success | EPA/rush | db | EPA/db | YPA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | BAL | 31 | 5.39 (4.24) | 52% (43%) | 0.22 (-0.05) | 29 | 0.39 (-0.03) | 13.50 (6.98) |
-| 2 | KC | 27 | 5.00 (4.92) | 59% (46%) | 0.11 (0.05) | 51 | 0.22 (0.15) | 8.13 (7.92) |
-| 3 | HOU | 20 | 3.10 (3.24) | 40% (33%) | -0.10 (-0.11) | 31 | -0.02 (0.14) | 6.19 (7.88) |
-| 4 | WAS | 20 | 4.15 (3.71) | 30% (43%) | -0.19 (-0.05) | 41 | -0.21 (0.04) | 6.27 (7.22) |
-| 5 | PIT | 19 | 6.47 (4.57) | 58% (43%) | 0.37 (0.01) | 33 | 0.14 (-0.09) | 7.58 (6.01) |
-| 6 | TEN | 21 | 3.81 (4.22) | 48% (48%) | -0.10 (-0.02) | 23 | -0.13 (-0.04) | 4.64 (6.33) |
-| 7 | MIN | 25 | 3.92 (3.85) | 32% (40%) | -0.19 (-0.08) | 29 | 0.05 (-0.07) | 6.25 (6.45) |
-| 8 | JAX | 31 | 5.65 (3.88) | 45% (45%) | 0.15 (-0.01) | 22 | 0.21 (0.18) | 12.82 (8.04) |
-| 9 | DAL | 32 | 5.56 (4.20) | 53% (47%) | 0.08 (0.04) | 38 | 0.17 (0.19) | 9.85 (7.18) |
-| 10 | MIA | 25 | 3.08 (3.90) | 28% (34%) | -0.13 (-0.09) | 38 | -0.24 (-0.09) | 7.15 (6.32) |
-| 11 | HOU | 33 | 4.15 (3.24) | 42% (33%) | -0.13 (-0.11) | 31 | 0.27 (0.14) | 7.19 (7.88) |
-| 12 | NYG | 25 | 5.48 (3.70) | 60% (39%) | 0.15 (-0.09) | 27 | 0.09 (0.03) | 12.18 (6.69) |
+| 1 | BAL | 31 | 5.39 (4.27) | 52% (43%) | 0.22 (-0.05) | 29 | 0.39 (-0.03) | 13.50 (6.89) |
+| 2 | KC | 27 | 5.00 (4.84) | 59% (45%) | 0.11 (0.05) | 51 | 0.22 (0.18) | 8.13 (7.94) |
+| 3 | HOU | 20 | 3.10 (3.28) | 40% (34%) | -0.10 (-0.10) | 31 | -0.02 (0.14) | 6.19 (7.67) |
+| 4 | WAS | 20 | 4.15 (3.60) | 30% (41%) | -0.19 (-0.05) | 41 | -0.21 (0.01) | 6.27 (7.11) |
+| 5 | PIT | 19 | 6.47 (4.43) | 58% (42%) | 0.37 (-0.00) | 33 | 0.14 (-0.05) | 7.58 (6.23) |
+| 6 | TEN | 21 | 3.81 (4.05) | 48% (44%) | -0.10 (-0.03) | 23 | -0.13 (-0.02) | 4.64 (6.65) |
+| 7 | MIN | 25 | 3.92 (3.89) | 32% (41%) | -0.19 (-0.06) | 29 | 0.05 (-0.03) | 6.25 (6.89) |
+| 8 | JAX | 31 | 5.65 (3.80) | 45% (44%) | 0.15 (-0.01) | 22 | 0.21 (0.13) | 12.82 (7.47) |
+| 9 | DAL | 32 | 5.56 (4.07) | 53% (46%) | 0.08 (0.01) | 38 | 0.17 (0.17) | 9.85 (7.28) |
+| 10 | MIA | 25 | 3.08 (3.78) | 28% (34%) | -0.13 (-0.09) | 38 | -0.24 (-0.09) | 7.15 (6.39) |
+| 11 | HOU | 33 | 4.15 (3.28) | 42% (34%) | -0.13 (-0.10) | 31 | 0.27 (0.14) | 7.19 (7.67) |
+| 12 | NYG | 25 | 5.48 (3.70) | 60% (39%) | 0.15 (-0.08) | 27 | 0.09 (0.03) | 12.18 (6.66) |
 
 ## 2026 OFFENSE — IND Indianapolis Colts
 
@@ -212,27 +210,27 @@ Team passing context:
 | EPA/db clean | – |
 | EPA/db under pressure | – |
 | Blitz rate faced (FTN) | 29% |
-| EPA/db vs blitz | -0.204 |
-| EPA/db vs no blitz | -0.208 |
+| EPA/db vs blitz | -0.164 |
+| EPA/db vs no blitz | -0.196 |
 | Pass rate over expected | −6.2% vs expected |
 
 Opponent-adjusted run and pass, 2026 (expected = league avg + each opposing defense's adjusted rating from its other games; diff = gained − expected, or for rates the % change vs expected; adjusted = league avg + diff; rank 1 = best offense; thin = games where that rating rests on under 100 plays; method in README):
 
 | stat | gained | expected | diff | adjusted | rank | games | thin |
 |---|---|---|---|---|---|---|---|
-| Run YPC | 4.25 | 4.04 | +0.22 | 4.33 | 11/32 | 12 | 0 |
-| Run success rate | 45.3% | 41.9% | +8.1% | 46.1% | 9/32 | 12 | 0 |
-| EPA/rush | 0.011 | -0.046 | +0.057 | 0.024 | 10/32 | 12 | 0 |
-| EPA/dropback | -0.187 | 0.051 | -0.238 | -0.200 | 32/32 | 12 | 0 |
-| YPA | 5.75 | 7.42 | -1.66 | 5.47 | 32/32 | 12 | 0 |
-| Sack rate | 6.6% | 6.6% | −0.2% | 6.6% | 18/32 | 12 | 0 |
+| Run YPC | 4.25 | 3.99 | +0.26 | 4.36 | 10/32 | 12 | 0 |
+| Run success rate | 45.3% | 41.6% | +9.0% | 46.1% | 6/32 | 12 | 0 |
+| EPA/rush | 0.011 | -0.047 | +0.058 | 0.024 | 7/32 | 12 | 0 |
+| EPA/dropback | -0.187 | 0.066 | -0.253 | -0.211 | 32/32 | 12 | 0 |
+| YPA | 5.75 | 7.52 | -1.77 | 5.42 | 32/32 | 12 | 0 |
+| Sack rate | 6.6% | 6.5% | +1.5% | 6.6% | 18/32 | 12 | 0 |
 
 QB throw map (share of att, EPA/att in parentheses; ≥40 att):
 
 | QB | att | short left | short middle | short right | int left | int middle | int right | deep left | deep middle | deep right |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Daniel Jones | 350 | 33% (-0.13) | 13% (0.16) | 24% (-0.11) | 4% (0.24) | 6% (0.14) | 9% (-0.07) | 5% (-0.54) | 2% (-0.77) | 5% (-0.25) |
-| league | 11641 | 26% (0.01) | 13% (0.04) | 28% (0.02) | 7% (0.20) | 6% (0.45) | 8% (0.27) | 5% (0.30) | 2% (0.54) | 5% (0.37) |
+| league | 12496 | 26% (0.01) | 13% (0.05) | 28% (0.02) | 7% (0.21) | 6% (0.49) | 8% (0.26) | 5% (0.31) | 2% (0.53) | 5% (0.37) |
 
 Player usage, season totals (RZ opps = carries + targets inside the 10 / 5):
 
@@ -241,7 +239,7 @@ Player usage, season totals (RZ opps = carries + targets inside the 10 / 5):
 | Jonathan Taylor | RB | 12 | 76% | 49 | 14% | -2% | -1.1 | 35-292-0 | 10.3 | 12% | 209 | 62% | 893-10 | 23 | 18 | 205.5 | 17.1 |
 | Tyler Warren | TE | 10 | 86% | 70 | 19% | 13% | 5.2 | 47-361-2 | 4.0 | 27% | 4 | 1% | 9-1 | 4 | 2 | 102.0 | 10.2 |
 | Daniel Jones | QB | 11 | 98% | 0 | 0% | 0% | – | 0-0-0 | – | – | 34 | 10% | 98-1 | 3 | 2 | 90.8 | 8.3 |
-| Keenan Allen | WR | 8 | 58% | 58 | 16% | 16% | 8.0 | 40-351-1 | 2.6 | 26% | 0 | 0% | 0-0 | 5 | 1 | 81.1 | 10.1 |
+| Keenan Allen | WR | 8 | 58% | 58 | 16% | 16% | 8.0 | 40-351-1 | 2.6 | 26% | 0 | 0% | 0-0 | 6 | 2 | 81.1 | 10.1 |
 | Josh Downs | WR | 9 | 81% | 57 | 16% | 19% | 9.6 | 33-354-1 | 3.7 | 21% | 1 | 0% | 7-0 | 2 | 0 | 75.1 | 8.3 |
 | Laquon Treadwell | WR | 12 | 76% | 36 | 10% | 15% | 12.0 | 20-251-1 | 3.3 | 22% | 0 | 0% | 0-0 | 2 | 0 | 51.1 | 4.3 |
 | Seth McGowan | RB | 11 | 22% | 7 | 2% | -0% | -0.1 | 6-10-0 | 2.3 | 14% | 58 | 17% | 292-2 | 4 | 2 | 48.2 | 4.4 |
@@ -283,9 +281,9 @@ RB rushing by bucket (≥8 carries):
 |---|---|---|---|---|---|---|
 | Jonathan Taylor | formation | shotgun | 82 | 4.07 | 37% | -0.149 |
 | Jonathan Taylor | formation | under center | 127 | 4.40 | 43% | 0.035 |
-| Jonathan Taylor | box | 7 | 84 | 3.80 | 38% | -0.076 |
+| Jonathan Taylor | box | 7 | 91 | 3.71 | 40% | -0.074 |
 | Jonathan Taylor | box | 8+ | 7 | 4.00 | 57% | 0.275 |
-| Jonathan Taylor | box | ≤6 | 97 | 4.26 | 41% | -0.074 |
+| Jonathan Taylor | box | ≤6 | 111 | 4.75 | 41% | -0.027 |
 | Jonathan Taylor | direction/gap | ? | 2 | 2.00 | 0% | -2.311 |
 | Jonathan Taylor | direction/gap | left end | 20 | 3.35 | 45% | 0.110 |
 | Jonathan Taylor | direction/gap | left guard | 30 | 3.87 | 50% | -0.007 |
@@ -308,7 +306,7 @@ RB rushing by bucket (≥8 carries):
 | Seth McGowan | direction/gap | right tackle | 10 | 3.90 | 60% | 0.264 |
 | DJ Giddens | formation | shotgun | 1 | 7.00 | 100% | 0.343 |
 | DJ Giddens | formation | under center | 7 | 6.14 | 57% | -0.005 |
-| DJ Giddens | box | 7 | 4 | 8.75 | 75% | 0.141 |
+| DJ Giddens | box | 7 | 5 | 7.40 | 60% | 0.047 |
 | DJ Giddens | box | 8+ | 1 | 1.00 | 0% | -0.368 |
 | DJ Giddens | box | ≤6 | 2 | 6.00 | 100% | 0.220 |
 | DJ Giddens | direction/gap | left end | 1 | 3.00 | 0% | -0.566 |
@@ -457,15 +455,15 @@ Game by game, 2026: gained (expected vs that defense; * = its rating rests on un
 
 | wk | opp | rush | YPC | success | EPA/rush | db | EPA/db | YPA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | BAL | 19 | 5.16 (3.52) | 47% (44%) | 0.17 (-0.04) | 34 | -0.35 (0.08) | 5.35 (7.73) |
-| 2 | KC | 30 | 3.73 (3.57) | 50% (39%) | 0.14 (-0.09) | 33 | 0.11 (-0.05) | 6.77 (6.41) |
-| 3 | HOU | 30 | 2.93 (4.14) | 40% (44%) | -0.07 (-0.00) | 41 | -0.09 (0.01) | 6.53 (7.45) |
-| 4 | WAS | 28 | 4.68 (3.67) | 61% (45%) | 0.25 (-0.08) | 36 | -0.27 (0.05) | 4.21 (7.22) |
-| 5 | PIT | 24 | 2.75 (3.62) | 33% (39%) | 0.01 (-0.10) | 45 | -0.04 (-0.02) | 6.07 (7.18) |
-| 6 | TEN | 27 | 5.00 (4.27) | 44% (43%) | -0.05 (0.01) | 50 | -0.09 (0.22) | 6.56 (8.26) |
-| 7 | MIN | 32 | 4.62 (4.09) | 47% (35%) | 0.08 (-0.09) | 27 | -0.20 (-0.12) | 4.91 (6.90) |
-| 8 | JAX | 21 | 4.67 (3.74) | 43% (40%) | -0.23 (-0.11) | 37 | -0.49 (-0.03) | 5.07 (7.05) |
-| 9 | DAL | 21 | 4.57 (5.38) | 62% (45%) | -0.07 (0.06) | 38 | -0.21 (0.25) | 5.29 (8.82) |
-| 10 | MIA | 30 | 5.43 (3.84) | 50% (44%) | 0.06 (-0.05) | 25 | -0.50 (0.12) | 4.91 (7.60) |
-| 11 | HOU | 16 | 2.19 (4.14) | 25% (44%) | -0.25 (-0.00) | 32 | -0.33 (0.01) | 4.97 (7.45) |
-| 12 | NYG | 33 | 4.64 (4.52) | 36% (42%) | -0.05 (-0.02) | 27 | 0.11 (-0.01) | 7.92 (6.32) |
+| 1 | BAL | 19 | 5.16 (3.52) | 47% (44%) | 0.17 (-0.04) | 34 | -0.35 (0.09) | 5.35 (7.83) |
+| 2 | KC | 30 | 3.73 (3.63) | 50% (38%) | 0.14 (-0.10) | 33 | 0.11 (-0.06) | 6.77 (6.35) |
+| 3 | HOU | 30 | 2.93 (3.94) | 40% (44%) | -0.07 (-0.02) | 41 | -0.09 (0.05) | 6.53 (7.79) |
+| 4 | WAS | 28 | 4.68 (3.48) | 61% (41%) | 0.25 (-0.10) | 36 | -0.27 (0.08) | 4.21 (7.59) |
+| 5 | PIT | 24 | 2.75 (3.62) | 33% (39%) | 0.01 (-0.09) | 45 | -0.04 (-0.02) | 6.07 (7.00) |
+| 6 | TEN | 27 | 5.00 (4.20) | 44% (42%) | -0.05 (0.00) | 50 | -0.09 (0.23) | 6.56 (8.46) |
+| 7 | MIN | 32 | 4.62 (4.12) | 47% (37%) | 0.08 (-0.07) | 27 | -0.20 (-0.11) | 4.91 (6.77) |
+| 8 | JAX | 21 | 4.67 (3.71) | 43% (39%) | -0.23 (-0.12) | 37 | -0.49 (-0.02) | 5.07 (6.96) |
+| 9 | DAL | 21 | 4.57 (5.34) | 62% (46%) | -0.07 (0.08) | 38 | -0.21 (0.25) | 5.29 (8.76) |
+| 10 | MIA | 30 | 5.43 (3.88) | 50% (44%) | 0.06 (-0.04) | 25 | -0.50 (0.16) | 4.91 (7.90) |
+| 11 | HOU | 16 | 2.19 (3.94) | 25% (44%) | -0.25 (-0.02) | 32 | -0.33 (0.05) | 4.97 (7.79) |
+| 12 | NYG | 33 | 4.64 (4.52) | 36% (42%) | -0.05 (-0.02) | 27 | 0.11 (0.02) | 7.92 (6.47) |
