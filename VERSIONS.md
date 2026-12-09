@@ -4,6 +4,7 @@ Projects pin a commit from this list. Newest first. A pinned commit never change
 
 | Date | Commit | What changed |
 |---|---|---|
+| 2026-12-08 | `fb4abdf` | Adds `dynasty/hand_size_study/` (`hand_size.py` and a README): combine hand size vs fantasy success for TEs and WRs, the study behind Dynasty brief v2.19 section 9 and project doc `v1_Hand_Size_Study.md`. README and CHECKS rows added. No existing script or playbook changed. Built on `7b4222e` (branch `hand-size-study`). |
 | 2026-12-03 | `50e1e1b` | Matchup `QB.md`: weather numbers from QB weather study v1.1 (two bad-wind games dropped): −0.12 points per mph of sustained wind, −2.5 for rain. Built on `c5a419f` (branch `matchup-v2.20`). Pinned by Matchup v2.21. No script changed. |
 | 2026-12-03 | `c5a419f` | Matchup `data_sources.md`: new "PFF fantasy takeaways" source (PFF's weekly recap articles as role context, pulled only for a role change, breakout or unexplained teammate exit; leads confirmed with `per_route.py` and nflverse snap counts; not for any count our scripts produce or for current injury status). Pinned by Matchup v2.20; superseded as a pin by `50e1e1b`. No script changed. (Row added Dec 3.) |
 | 2026-12-02 | `3641efc` | `shared/bench/v1_witch_bench.py`: `--pool WR` ranks a TE among WR seasons (flex, or a WR named as an alternative); note in Matchup `data_sources.md`. Pinned by Matchup v2.19; superseded as a pin by `c5a419f`. (Row added Dec 3.) |
