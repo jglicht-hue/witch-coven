@@ -1,82 +1,83 @@
 # ARI Arizona Cardinals — Matchup Witch data, 2026 (current)
 
-Source: nflverse (play-by-play, NGS participation, FTN charting, player stats, snap counts). Built 2026-12-08 14:53 UTC. Regular season only.
-- 2026: weeks 1–13, 193 games, last game 2026-12-07; NGS participation NO (route, man/zone, coverage, pressure unavailable)
+Source: nflverse (play-by-play, NGS participation, FTN charting, player stats, snap counts). Built 2026-12-15 14:53 UTC. Regular season only.
+- 2026: weeks 1–14, 208 games, last game 2026-12-14; NGS participation NO (route, man/zone, coverage, pressure unavailable)
 
 ## 2026 DEFENSE — ARI Arizona Cardinals (13 games)
 
 Flags, 2026 (leads to test, not verdicts; rank 1 = best D, among teams with enough plays; see README):
 
 Weak (bottom ~15%):
-- pass D, EPA/dropback: 0.216 (lg 0.042; 32/32)
+- pass D, EPA/dropback: 0.216 (lg 0.044; 31/32)
+- PPR/tgt, RB screen: 2.63 (lg 1.60; 31/32; n=17)
+- PPR/tgt, TE: 2.09 (lg 1.77; 31/32; n=92)
 - pass EPA/att, short middle: +0.37 (lg +0.05; 31/32; n=39)
-- PPR/tgt, RB screen: 2.63 (lg 1.59; 31/32; n=17)
-- pass EPA/att, int right: +0.49 (lg +0.26; 29/32; n=30)
-- PPR/tgt, TE: 2.09 (lg 1.78; 29/32; n=92)
-- pass EPA/att, int left: +0.53 (lg +0.21; 28/32; n=29)
-- PPR/g allowed, QB: 19.2 (lg 16.3; 28/32)
+- pass EPA/att, int right: +0.49 (lg +0.25; 29/32; n=30)
+- pass EPA/att, int left: +0.53 (lg +0.25; 28/32; n=29)
 - PPR/g allowed, TE: 15.6 (lg 13.1; 28/32)
+- pass EPA/att, deep right: +0.79 (lg +0.37; 28/32; n=19)
 
 Strong (top ~15%):
 - rush EPA, runs, right guard: -0.209 (lg -0.040; 2/32; n=16)
+- rush EPA, runs, left end: -0.286 (lg 0.018; 5/32; n=28)
 
 Throw funnel (opp. QBs' share of att here vs their usual; % change; listed when chance would produce a shift this big less than 5% of the time):
-- int middle: 11% vs 6% (+83.8%; 380 att)
+- int middle: 11% vs 6% (+86.1%; 380 att)
 
 Fantasy points allowed (PPR, nflverse scoring incl. rushing, fumbles, 2-pt). Rank 1 = fewest allowed.
 
 | pos | PPR total | PPR/game | rank |
 |---|---|---|---|
-| QB | 249.5 | 19.2 | 28 |
-| RB | 301.6 | 23.2 | 22 |
-| WR | 416.6 | 32.0 | 16 |
+| QB | 249.5 | 19.2 | 26 |
+| RB | 301.6 | 23.2 | 23 |
+| WR | 416.6 | 32.0 | 17 |
 | TE | 202.7 | 15.6 | 28 |
 
 Unit stats (rank 1 = best defense):
 
 | stat | value | rank |
 |---|---|---|
-| EPA/dropback | 0.216 | 32 |
+| EPA/dropback | 0.216 | 31 |
 | YPA | 7.74 | 25 |
 | Comp % | 64% | 20 |
-| 20+ yd completions/game | 2.77 | 15 |
-| Sack rate | 6% | 21 |
+| 20+ yd completions/game | 2.77 | 13 |
+| Sack rate | 6% | 22 |
 | Pressure rate (NGS) | – | – |
 | Blitz rate (FTN: 1+ blitzer) | 33% | – |
 | Man coverage rate (NGS) | – | – |
-| EPA/rush (designed runs) | -0.035 | 17 |
-| YPC | 4.01 | 15 |
+| EPA/rush (designed runs) | -0.035 | 13 |
+| YPC | 4.01 | 13 |
 | Rush success rate | 45% | 25 |
-| Stuff rate (≤0 yds) | 16% | 25 |
-| 10+ yd runs/game | 2.38 | 15 |
+| Stuff rate (≤0 yds) | 16% | 24 |
+| 10+ yd runs/game | 2.38 | 16 |
 | 20+ yd runs/game | 0.23 | – |
 
 Opponent-adjusted run and pass, 2026 (expected = league avg + each opposing offense's adjusted rating from its other games; diff = allowed − expected, or for rates the % change vs expected; adjusted = league avg + diff; rank 1 = best defense; thin = games where that rating rests on under 100 plays; method in README):
 
 | stat | allowed | expected | diff | adjusted | rank | games | thin |
 |---|---|---|---|---|---|---|---|
-| Run YPC | 4.01 | 4.30 | -0.29 | 3.81 | 11/32 | 13 | 0 |
-| Run success rate | 44.9% | 44.1% | +1.9% | 43.2% | 21/32 | 13 | 0 |
-| EPA/rush | -0.035 | -0.016 | -0.019 | -0.053 | 12/32 | 13 | 0 |
-| EPA/dropback | 0.216 | 0.070 | +0.146 | 0.188 | 30/32 | 13 | 0 |
-| YPA | 7.74 | 7.32 | +0.42 | 7.60 | 22/32 | 13 | 0 |
-| Sack rate | 5.7% | 6.3% | −9.6% | 5.9% | 19/32 | 13 | 0 |
+| Run YPC | 4.01 | 4.33 | -0.32 | 3.78 | 10/32 | 13 | 0 |
+| Run success rate | 44.9% | 44.2% | +1.5% | 43.1% | 18/32 | 13 | 0 |
+| EPA/rush | -0.035 | -0.013 | -0.021 | -0.054 | 10/32 | 13 | 0 |
+| EPA/dropback | 0.216 | 0.070 | +0.145 | 0.189 | 30/32 | 13 | 0 |
+| YPA | 7.74 | 7.37 | +0.37 | 7.55 | 22/32 | 13 | 0 |
+| Sack rate | 5.7% | 6.4% | −11.9% | 5.8% | 22/32 | 13 | 0 |
 
-QB rushing allowed (runs + scrambles): 28 car, 204 yds, 3 TD; 15.7 yds/g (rank 13/32; lg 16.7); scramble rate 4% (lg 5%)
+QB rushing allowed (runs + scrambles): 28 car, 204 yds, 3 TD; 15.7 yds/g (rank 12/32; lg 16.8); scramble rate 4% (lg 5%)
 
 Passing allowed by throw (rank by EPA/att among teams with ≥8 att; share = opp. QBs' share of att here, usual = their share in other games):
 
 | cell | att | comp | YPA | TD | INT | EPA | rank | share | usual |
 |---|---|---|---|---|---|---|---|---|---|
-| short left | 99 | 69% | 6.93 | 3 | 2 | 0.10 | 23/32 | 26% | 25% |
+| short left | 99 | 69% | 6.93 | 3 | 2 | 0.10 | 23/32 | 26% | 26% |
 | short middle | 39 | 77% | 5.13 | 6 | 0 | 0.37 | 31/32 | 10% | 12% |
-| short right | 99 | 75% | 4.86 | 5 | 0 | 0.06 | 26/32 | 26% | 29% |
+| short right | 99 | 75% | 4.86 | 5 | 0 | 0.06 | 23/32 | 26% | 29% |
 | int left | 29 | 62% | 11.83 | 1 | 0 | 0.53 | 28/32 | 8% | 8% |
-| int middle | 40 | 60% | 10.12 | 3 | 3 | 0.42 | 14/32 | 11% | 6% |
+| int middle | 40 | 60% | 10.12 | 3 | 3 | 0.42 | 13/32 | 11% | 6% |
 | int right | 30 | 57% | 10.60 | 3 | 1 | 0.49 | 29/32 | 8% | 7% |
-| deep left | 19 | 26% | 8.00 | 0 | 0 | 0.26 | 14/32 | 5% | 4% |
+| deep left | 19 | 26% | 8.00 | 0 | 0 | 0.26 | 12/32 | 5% | 4% |
 | deep middle | 7 | 57% | 13.00 | 3 | 0 | 1.43 | – | 2% | 3% |
-| deep right | 19 | 37% | 15.16 | 3 | 1 | 0.79 | 27/32 | 5% | 5% |
+| deep right | 19 | 37% | 15.16 | 3 | 1 | 0.79 | 28/32 | 5% | 5% |
 
 Targets allowed by receiver position:
 
@@ -177,25 +178,25 @@ Game by game, 2026: allowed (expected vs that offense; * = its rating rests on u
 
 | wk | opp | rush | YPC | success | EPA/rush | db | EPA/db | YPA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | LAC | 16 | 3.25 (4.11) | 38% (41%) | -0.22 (-0.11) | 35 | -0.12 (-0.14) | 7.74 (6.67) |
-| 2 | SEA | 40 | 4.05 (3.93) | 42% (39%) | -0.12 (-0.11) | 27 | 0.50 (0.04) | 9.04 (7.84) |
-| 3 | SF | 21 | 5.05 (4.70) | 52% (48%) | 0.04 (0.05) | 28 | 0.72 (0.31) | 11.00 (9.02) |
-| 4 | NYG | 29 | 3.07 (3.89) | 34% (42%) | -0.24 (-0.05) | 34 | 0.07 (0.05) | 8.33 (6.85) |
-| 5 | DET | 32 | 5.09 (4.74) | 50% (49%) | 0.16 (0.04) | 33 | 0.45 (0.19) | 9.03 (8.36) |
-| 6 | LA | 20 | 4.60 (5.02) | 50% (49%) | -0.08 (0.06) | 37 | -0.10 (0.07) | 6.53 (6.96) |
-| 7 | DEN | 22 | 4.14 (3.73) | 50% (42%) | -0.02 (-0.00) | 32 | 0.29 (0.03) | 7.66 (6.17) |
-| 8 | DAL | 34 | 2.26 (4.40) | 38% (48%) | -0.20 (0.04) | 37 | 0.10 (0.19) | 6.72 (7.49) |
-| 9 | SEA | 29 | 3.72 (3.93) | 41% (39%) | -0.07 (-0.11) | 29 | 0.22 (0.04) | 6.25 (7.84) |
-| 10 | LA | 44 | 4.64 (5.02) | 55% (49%) | 0.10 (0.06) | 28 | 0.49 (0.07) | 9.58 (6.96) |
-| 11 | KC | 29 | 4.14 (4.86) | 34% (47%) | -0.00 (0.05) | 40 | 0.45 (0.17) | 8.31 (7.84) |
-| 12 | WAS | 22 | 2.55 (3.69) | 36% (41%) | -0.10 (-0.07) | 35 | -0.03 (0.00) | 5.33 (7.10) |
-| 13 | PHI | 23 | 5.57 (3.36) | 61% (36%) | 0.24 (-0.11) | 29 | -0.05 (-0.12) | 5.54 (5.98) |
+| 1 | LAC | 16 | 3.25 (3.94) | 38% (40%) | -0.22 (-0.11) | 35 | -0.12 (-0.10) | 7.74 (6.85) |
+| 2 | SEA | 40 | 4.05 (3.94) | 42% (40%) | -0.12 (-0.10) | 27 | 0.50 (0.09) | 9.04 (8.22) |
+| 3 | SF | 21 | 5.05 (4.82) | 52% (49%) | 0.04 (0.07) | 28 | 0.72 (0.32) | 11.00 (8.98) |
+| 4 | NYG | 29 | 3.07 (3.82) | 34% (42%) | -0.24 (-0.05) | 34 | 0.07 (0.04) | 8.33 (6.92) |
+| 5 | DET | 32 | 5.09 (4.68) | 50% (50%) | 0.16 (0.03) | 33 | 0.45 (0.17) | 9.03 (8.20) |
+| 6 | LA | 20 | 4.60 (5.17) | 50% (48%) | -0.08 (0.06) | 37 | -0.10 (0.04) | 6.53 (7.03) |
+| 7 | DEN | 22 | 4.14 (3.68) | 50% (41%) | -0.02 (-0.01) | 32 | 0.29 (0.03) | 7.66 (6.35) |
+| 8 | DAL | 34 | 2.26 (4.35) | 38% (47%) | -0.20 (0.04) | 37 | 0.10 (0.19) | 6.72 (7.50) |
+| 9 | SEA | 29 | 3.72 (3.94) | 41% (40%) | -0.07 (-0.10) | 29 | 0.22 (0.09) | 6.25 (8.22) |
+| 10 | LA | 44 | 4.64 (5.17) | 55% (48%) | 0.10 (0.06) | 28 | 0.49 (0.04) | 9.58 (7.03) |
+| 11 | KC | 29 | 4.14 (4.69) | 34% (47%) | -0.00 (0.05) | 40 | 0.45 (0.16) | 8.31 (7.82) |
+| 12 | WAS | 22 | 2.55 (4.11) | 36% (43%) | -0.10 (-0.02) | 35 | -0.03 (-0.00) | 5.33 (6.96) |
+| 13 | PHI | 23 | 5.57 (3.43) | 61% (35%) | 0.24 (-0.13) | 29 | -0.05 (-0.14) | 5.54 (5.79) |
 
 ## 2026 OFFENSE — ARI Arizona Cardinals
 
 Usage concentrations (share well above league avg at his position):
-- Josh Johnson (QB, 48 att): short right 40% (lg 28%)
-- Gardner Minshew (QB, 50 att): short middle 18% (lg 13%); short right 40% (lg 28%); deep right 10% (lg 5%)
+- Josh Johnson (QB, 48 att): short right 40% (lg 29%)
+- Gardner Minshew (QB, 50 att): short middle 18% (lg 13%); short right 40% (lg 29%); deep right 10% (lg 5%)
 - Kendrick Bourne (WR, 38 tgt): short left 45% (avg 22%); short middle 26% (avg 10%)
 - Simi Fehoko (WR, 17 tgt): int right 24% (avg 9%)
 - Michael Wilson (WR, 88 tgt): int right 20% (avg 9%)
@@ -203,7 +204,7 @@ Usage concentrations (share well above league avg at his position):
 - Elijah Higgins (TE, 24 tgt): short left 38% (avg 25%)
 - Marvin Harrison Jr. (WR, 13 tgt): deep left 23% (avg 7%); int left 23% (avg 10%)
 - Reggie Virgil (WR, 16 tgt): deep left 19% (avg 7%); deep right 19% (avg 8%)
-- Harrison Wallace III (WR, 23 tgt): short left 39% (avg 22%); short right 39% (avg 22%)
+- Harrison Wallace III (WR, 23 tgt): short left 39% (avg 22%); short right 39% (avg 23%)
 
 Team passing context:
 
@@ -224,12 +225,12 @@ Opponent-adjusted run and pass, 2026 (expected = league avg + each opposing defe
 
 | stat | gained | expected | diff | adjusted | rank | games | thin |
 |---|---|---|---|---|---|---|---|
-| Run YPC | 4.10 | 3.84 | +0.25 | 4.35 | 11/32 | 13 | 0 |
-| Run success rate | 43.1% | 40.1% | +7.5% | 45.4% | 9/32 | 13 | 0 |
-| EPA/rush | -0.025 | -0.052 | +0.027 | -0.008 | 15/32 | 13 | 0 |
-| EPA/dropback | -0.070 | 0.023 | -0.094 | -0.051 | 26/32 | 13 | 0 |
-| YPA | 6.20 | 6.86 | -0.65 | 6.53 | 24/32 | 13 | 0 |
-| Sack rate | 7.1% | 6.4% | +10.8% | 7.2% | 22/32 | 13 | 0 |
+| Run YPC | 4.10 | 3.86 | +0.24 | 4.33 | 10/32 | 13 | 0 |
+| Run success rate | 43.1% | 40.3% | +6.9% | 45.3% | 9/32 | 13 | 0 |
+| EPA/rush | -0.025 | -0.049 | +0.024 | -0.009 | 14/32 | 13 | 0 |
+| EPA/dropback | -0.070 | 0.022 | -0.093 | -0.049 | 26/32 | 13 | 0 |
+| YPA | 6.20 | 6.82 | -0.62 | 6.57 | 24/32 | 13 | 0 |
+| Sack rate | 7.1% | 6.5% | +9.5% | 7.1% | 20/32 | 13 | 0 |
 
 QB throw map (share of att, EPA/att in parentheses; ≥40 att):
 
@@ -238,7 +239,7 @@ QB throw map (share of att, EPA/att in parentheses; ≥40 att):
 | Josh Johnson | 48 | 23% (-0.23) | 12% (-0.17) | 40% (-0.14) | 6% (-0.85) | 4% (-0.29) | 6% (-0.52) | 4% (0.51) | 0% | 4% (-0.59) |
 | Jacoby Brissett | 303 | 27% (-0.09) | 15% (-0.08) | 29% (-0.00) | 5% (0.21) | 4% (0.82) | 10% (0.32) | 4% (-0.24) | 1% (0.32) | 5% (-0.40) |
 | Gardner Minshew | 50 | 12% (0.79) | 18% (0.35) | 40% (-0.21) | 0% | 4% (2.21) | 10% (1.05) | 4% (0.03) | 2% (-1.20) | 10% (0.11) |
-| league | 12496 | 26% (0.01) | 13% (0.05) | 28% (0.02) | 7% (0.21) | 6% (0.49) | 8% (0.26) | 5% (0.31) | 2% (0.53) | 5% (0.37) |
+| league | 13495 | 26% (0.01) | 13% (0.05) | 29% (0.02) | 7% (0.25) | 6% (0.49) | 8% (0.25) | 4% (0.31) | 2% (0.48) | 5% (0.37) |
 
 Player usage, season totals (RZ opps = carries + targets inside the 10 / 5):
 
@@ -478,16 +479,16 @@ Game by game, 2026: gained (expected vs that defense; * = its rating rests on un
 
 | wk | opp | rush | YPC | success | EPA/rush | db | EPA/db | YPA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | LAC | 30 | 3.60 (3.99) | 37% (39%) | -0.03 (0.00) | 39 | 0.24 (0.07) | 7.49 (7.81) |
-| 2 | SEA | 16 | 3.94 (3.17) | 31% (36%) | -0.29 (-0.09) | 31 | -0.20 (-0.14) | 3.39 (5.31) |
-| 3 | SF | 27 | 3.44 (3.49) | 59% (43%) | 0.07 (-0.09) | 53 | 0.17 (-0.01) | 5.49 (6.84) |
-| 4 | NYG | 24 | 4.79 (4.49) | 46% (41%) | 0.11 (-0.05) | 39 | -0.39 (0.07) | 4.74 (6.77) |
-| 5 | DET | 17 | 2.24 (3.86) | 29% (43%) | -0.21 (-0.02) | 53 | 0.10 (0.10) | 6.36 (7.02) |
-| 6 | LA | 35 | 3.43 (3.57) | 43% (37%) | -0.06 (-0.12) | 35 | 0.00 (-0.07) | 6.23 (6.37) |
-| 7 | DEN | 22 | 3.73 (4.18) | 32% (37%) | -0.08 (-0.05) | 53 | -0.09 (-0.03) | 5.67 (6.60) |
-| 8 | DAL | 25 | 7.88 (5.06) | 36% (48%) | 0.21 (0.05) | 50 | 0.04 (0.24) | 7.14 (8.62) |
-| 9 | SEA | 18 | 2.78 (3.17) | 33% (36%) | -0.14 (-0.09) | 33 | -0.16 (-0.14) | 5.53 (5.31) |
-| 10 | LA | 10 | 3.30 (3.57) | 40% (37%) | -0.14 (-0.12) | 24 | -0.67 (-0.07) | 6.00 (6.37) |
-| 11 | KC | 19 | 3.74 (3.61) | 47% (38%) | -0.11 (-0.07) | 36 | -0.13 (-0.03) | 5.00 (6.55) |
-| 12 | WAS | 33 | 4.30 (3.49) | 55% (41%) | -0.05 (-0.06) | 29 | -0.36 (0.09) | 6.07 (7.44) |
-| 13 | PHI | 37 | 4.59 (3.93) | 51% (41%) | 0.09 (-0.01) | 30 | 0.05 (0.09) | 12.60 (7.13) |
+| 1 | LAC | 30 | 3.60 (4.13) | 37% (40%) | -0.03 (-0.00) | 39 | 0.24 (0.06) | 7.49 (7.64) |
+| 2 | SEA | 16 | 3.94 (3.16) | 31% (36%) | -0.29 (-0.09) | 31 | -0.20 (-0.14) | 3.39 (5.36) |
+| 3 | SF | 27 | 3.44 (3.65) | 59% (42%) | 0.07 (-0.09) | 53 | 0.17 (-0.03) | 5.49 (6.83) |
+| 4 | NYG | 24 | 4.79 (4.44) | 46% (41%) | 0.11 (-0.05) | 39 | -0.39 (0.11) | 4.74 (7.07) |
+| 5 | DET | 17 | 2.24 (3.82) | 29% (44%) | -0.21 (-0.01) | 53 | 0.10 (0.11) | 6.36 (7.00) |
+| 6 | LA | 35 | 3.43 (3.61) | 43% (39%) | -0.06 (-0.11) | 35 | 0.00 (-0.06) | 6.23 (6.35) |
+| 7 | DEN | 22 | 3.73 (4.16) | 32% (38%) | -0.08 (-0.05) | 53 | -0.09 (-0.05) | 5.67 (6.30) |
+| 8 | DAL | 25 | 7.88 (5.00) | 36% (47%) | 0.21 (0.05) | 50 | 0.04 (0.23) | 7.14 (8.65) |
+| 9 | SEA | 18 | 2.78 (3.16) | 33% (36%) | -0.14 (-0.09) | 33 | -0.16 (-0.14) | 5.53 (5.36) |
+| 10 | LA | 10 | 3.30 (3.61) | 40% (39%) | -0.14 (-0.11) | 24 | -0.67 (-0.06) | 6.00 (6.35) |
+| 11 | KC | 19 | 3.74 (3.69) | 47% (38%) | -0.11 (-0.06) | 36 | -0.13 (-0.05) | 5.00 (6.48) |
+| 12 | WAS | 33 | 4.30 (3.48) | 55% (41%) | -0.05 (-0.07) | 29 | -0.36 (0.09) | 6.07 (7.17) |
+| 13 | PHI | 37 | 4.59 (3.84) | 51% (41%) | 0.09 (-0.02) | 30 | 0.05 (0.13) | 12.60 (7.22) |

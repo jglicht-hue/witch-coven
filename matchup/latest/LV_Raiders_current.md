@@ -1,120 +1,125 @@
 # LV Las Vegas Raiders — Matchup Witch data, 2026 (current)
 
-Source: nflverse (play-by-play, NGS participation, FTN charting, player stats, snap counts). Built 2026-12-08 14:53 UTC. Regular season only.
-- 2026: weeks 1–13, 193 games, last game 2026-12-07; NGS participation NO (route, man/zone, coverage, pressure unavailable)
+Source: nflverse (play-by-play, NGS participation, FTN charting, player stats, snap counts). Built 2026-12-15 14:53 UTC. Regular season only.
+- 2026: weeks 1–14, 208 games, last game 2026-12-14; NGS participation NO (route, man/zone, coverage, pressure unavailable)
 
-## 2026 DEFENSE — LV Las Vegas Raiders (12 games)
+## 2026 DEFENSE — LV Las Vegas Raiders (13 games)
 
 Flags, 2026 (leads to test, not verdicts; rank 1 = best D, among teams with enough plays; see README):
 
 Weak (bottom ~15%):
-- run D, success rate: 49% (lg 42%; 32/32)
-- rush EPA, ≤6 box: 0.072 (lg -0.038; 32/32; n=156)
+- run D, success rate: 48% (lg 42%; 32/32)
+- pass EPA/att, short left: +0.28 (lg +0.01; 32/32; n=97)
+- rush EPA, ≤6 box: 0.072 (lg -0.033; 32/32; n=162)
 - rush EPA, runs, left guard: 0.141 (lg -0.049; 32/32; n=51)
-- pass EPA/att, short right: +0.25 (lg +0.02; 32/32; n=96)
-- pass EPA/att, short left: +0.27 (lg +0.01; 32/32; n=89)
-- run D, YPC: 4.86 (lg 4.10; 31/32)
-- PPR/tgt, WR: 1.98 (lg 1.72; 30/32; n=203)
-- run D, 10+ yd runs/game: 3.42 (lg 2.28; 30/32)
+- pass EPA/att, short right: +0.25 (lg +0.02; 32/32; n=101)
+- run D, YPC: 4.76 (lg 4.09; 31/32)
+- PPR/tgt, WR: 2.03 (lg 1.73; 31/32; n=220)
 - PPR/g allowed, TE: 16.1 (lg 13.1; 30/32)
-- rush EPA, runs, right end: 0.195 (lg 0.007; 30/32; n=22)
-- rush EPA, runs, left end: 0.262 (lg 0.021; 29/32; n=43)
-- pass D, YPA: 8.06 (lg 7.19; 28/32)
-- pass D, EPA/dropback: 0.161 (lg 0.042; 28/32)
+- pass D, YPA: 8.19 (lg 7.19; 30/32)
+- run D, 10+ yd runs/game: 3.15 (lg 2.26; 30/32)
+- rush EPA, runs, right end: 0.167 (lg 0.007; 30/32; n=23)
+- pass D, EPA/dropback: 0.179 (lg 0.044; 29/32)
+- PPR/g allowed, QB: 20.1 (lg 16.5; 29/32)
+- rush EPA, runs, left end: 0.254 (lg 0.018; 28/32; n=44)
 
 Strong (top ~15%):
-- rush EPA, 8+ box: -0.650 (lg -0.024; 1/30; n=9)
-- rush EPA, runs, middle: -0.191 (lg -0.047; 1/32; n=105)
+- rush EPA, 8+ box: -0.401 (lg -0.011; 1/32; n=16)
+- rush EPA, runs, middle: -0.160 (lg -0.040; 2/32; n=114)
 
 Throw funnel (opp. QBs' share of att here vs their usual; % change; listed when chance would produce a shift this big less than 5% of the time):
-- deep middle: 5% vs 2% (+119.3%; 368 att)
+- int left: 10% vs 7% (+37.6%; 394 att)
+- deep middle: 5% vs 2% (+108.0%; 394 att)
+- deep left: 7% vs 4% (+57.0%; 394 att)
+- short middle: 8% vs 11% (−31.0%; 394 att)
+- short right: 26% vs 31% (−16.6%; 394 att)
 
 Fantasy points allowed (PPR, nflverse scoring incl. rushing, fumbles, 2-pt). Rank 1 = fewest allowed.
 
 | pos | PPR total | PPR/game | rank |
 |---|---|---|---|
-| QB | 228.1 | 19.0 | 26 |
-| RB | 304.6 | 25.4 | 26 |
-| WR | 403.4 | 33.6 | 24 |
-| TE | 193.0 | 16.1 | 30 |
+| QB | 260.7 | 20.1 | 29 |
+| RB | 317.5 | 24.4 | 25 |
+| WR | 448.4 | 34.5 | 26 |
+| TE | 209.5 | 16.1 | 30 |
 
 Unit stats (rank 1 = best defense):
 
 | stat | value | rank |
 |---|---|---|
-| EPA/dropback | 0.161 | 28 |
-| YPA | 8.06 | 28 |
+| EPA/dropback | 0.179 | 29 |
+| YPA | 8.19 | 30 |
 | Comp % | 65% | 23 |
-| 20+ yd completions/game | 3.25 | 20 |
-| Sack rate | 6% | 18 |
+| 20+ yd completions/game | 3.23 | 21 |
+| Sack rate | 6% | 17 |
 | Pressure rate (NGS) | – | – |
-| Blitz rate (FTN: 1+ blitzer) | 28% | – |
+| Blitz rate (FTN: 1+ blitzer) | 30% | – |
 | Man coverage rate (NGS) | – | – |
-| EPA/rush (designed runs) | 0.000 | 27 |
-| YPC | 4.86 | 31 |
-| Rush success rate | 49% | 32 |
-| Stuff rate (≤0 yds) | 16% | 26 |
-| 10+ yd runs/game | 3.42 | 30 |
-| 20+ yd runs/game | 0.75 | – |
+| EPA/rush (designed runs) | 0.002 | 27 |
+| YPC | 4.76 | 31 |
+| Rush success rate | 48% | 32 |
+| Stuff rate (≤0 yds) | 16% | 25 |
+| 10+ yd runs/game | 3.15 | 30 |
+| 20+ yd runs/game | 0.69 | – |
 
 Opponent-adjusted run and pass, 2026 (expected = league avg + each opposing offense's adjusted rating from its other games; diff = allowed − expected, or for rates the % change vs expected; adjusted = league avg + diff; rank 1 = best defense; thin = games where that rating rests on under 100 plays; method in README):
 
 | stat | allowed | expected | diff | adjusted | rank | games | thin |
 |---|---|---|---|---|---|---|---|
-| Run YPC | 4.86 | 4.21 | +0.66 | 4.75 | 29/32 | 12 | 0 |
-| Run success rate | 48.9% | 43.2% | +13.2% | 48.1% | 31/32 | 12 | 0 |
-| EPA/rush | 0.000 | -0.033 | +0.033 | -0.001 | 27/32 | 12 | 0 |
-| EPA/dropback | 0.161 | 0.058 | +0.103 | 0.145 | 29/32 | 12 | 0 |
-| YPA | 8.06 | 7.35 | +0.71 | 7.89 | 29/32 | 12 | 0 |
-| Sack rate | 6.2% | 7.0% | −11.2% | 5.8% | 23/32 | 12 | 0 |
+| Run YPC | 4.76 | 4.18 | +0.58 | 4.68 | 29/32 | 13 | 0 |
+| Run success rate | 48.4% | 42.9% | +12.7% | 47.9% | 30/32 | 13 | 0 |
+| EPA/rush | 0.002 | -0.035 | +0.036 | 0.003 | 26/32 | 13 | 0 |
+| EPA/dropback | 0.179 | 0.046 | +0.133 | 0.178 | 29/32 | 13 | 0 |
+| YPA | 8.19 | 7.33 | +0.87 | 8.05 | 29/32 | 13 | 0 |
+| Sack rate | 6.4% | 7.1% | −10.1% | 5.8% | 21/32 | 13 | 0 |
 
-QB rushing allowed (runs + scrambles): 36 car, 211 yds, 3 TD; 17.6 yds/g (rank 18/32; lg 16.7); scramble rate 6% (lg 5%)
+QB rushing allowed (runs + scrambles): 42 car, 271 yds, 4 TD; 20.8 yds/g (rank 26/32; lg 16.8); scramble rate 6% (lg 5%)
 
 Passing allowed by throw (rank by EPA/att among teams with ≥8 att; share = opp. QBs' share of att here, usual = their share in other games):
 
 | cell | att | comp | YPA | TD | INT | EPA | rank | share | usual |
 |---|---|---|---|---|---|---|---|---|---|
-| short left | 89 | 75% | 5.99 | 9 | 0 | 0.27 | 32/32 | 24% | 27% |
-| short middle | 31 | 68% | 5.35 | 0 | 1 | 0.03 | 17/32 | 8% | 11% |
-| short right | 96 | 81% | 6.27 | 5 | 0 | 0.25 | 32/32 | 26% | 31% |
-| int left | 35 | 49% | 7.23 | 0 | 2 | 0.11 | 10/32 | 10% | 7% |
-| int middle | 25 | 68% | 11.40 | 3 | 0 | 0.65 | 23/32 | 7% | 5% |
-| int right | 25 | 56% | 9.24 | 2 | 1 | 0.14 | 8/32 | 7% | 8% |
-| deep left | 24 | 46% | 16.79 | 1 | 2 | 0.57 | 27/32 | 7% | 5% |
-| deep middle | 19 | 32% | 12.84 | 3 | 2 | 0.40 | 10/20 | 5% | 2% |
-| deep right | 24 | 38% | 10.67 | 1 | 0 | 0.28 | 15/32 | 7% | 5% |
+| short left | 97 | 76% | 6.11 | 10 | 0 | 0.28 | 32/32 | 25% | 26% |
+| short middle | 31 | 68% | 5.35 | 0 | 1 | 0.03 | 16/32 | 8% | 11% |
+| short right | 101 | 82% | 6.27 | 5 | 0 | 0.25 | 32/32 | 26% | 31% |
+| int left | 38 | 50% | 9.00 | 2 | 3 | 0.21 | 12/32 | 10% | 7% |
+| int middle | 27 | 67% | 11.26 | 3 | 0 | 0.67 | 24/32 | 7% | 5% |
+| int right | 28 | 57% | 9.57 | 2 | 1 | 0.24 | 11/32 | 7% | 8% |
+| deep left | 27 | 41% | 14.93 | 1 | 2 | 0.46 | 25/32 | 7% | 4% |
+| deep middle | 19 | 32% | 12.84 | 3 | 2 | 0.40 | 12/24 | 5% | 2% |
+| deep right | 26 | 38% | 11.23 | 1 | 0 | 0.31 | 15/32 | 7% | 5% |
 
 Targets allowed by receiver position:
 
 | pos | tgt | catch | YPT | TD | PPR/tgt |
 |---|---|---|---|---|---|
-| RB | 49 | 86% | 7.04 | 1 | 1.68 |
-| WR | 203 | 60% | 9.67 | 14 | 1.98 |
-| TE | 99 | 77% | 6.60 | 9 | 1.97 |
+| RB | 51 | 84% | 6.90 | 1 | 1.65 |
+| WR | 220 | 61% | 9.88 | 16 | 2.03 |
+| TE | 106 | 76% | 6.68 | 10 | 2.00 |
 
 Run defense by bucket (box count from FTN charting):
 
 | type | bucket | rushes | YPC | success | EPA/rush |
 |---|---|---|---|---|---|
-| box | 7 | 155 | 4.12 | 48% | -0.050 |
-| box | 8+ | 9 | 2.22 | 33% | -0.650 |
-| box | ≤6 | 156 | 5.71 | 50% | 0.072 |
+| box | 7 | 160 | 4.09 | 48% | -0.045 |
+| box | 8+ | 16 | 1.62 | 31% | -0.401 |
+| box | ≤6 | 162 | 5.69 | 50% | 0.072 |
 | direction/gap | ? | 2 | 0.00 | 0% | -1.514 |
-| direction/gap | left end | 43 | 6.65 | 58% | 0.262 |
+| direction/gap | left end | 44 | 6.59 | 57% | 0.254 |
 | direction/gap | left guard | 51 | 4.31 | 57% | 0.141 |
-| direction/gap | left tackle | 29 | 3.79 | 48% | 0.022 |
-| direction/gap | middle | 105 | 4.16 | 45% | -0.191 |
-| direction/gap | right end | 22 | 5.14 | 45% | 0.195 |
-| direction/gap | right guard | 44 | 5.59 | 45% | -0.036 |
-| direction/gap | right tackle | 25 | 5.96 | 48% | 0.056 |
-| offense formation | shotgun | 115 | 4.77 | 47% | -0.110 |
-| offense formation | under center | 206 | 4.92 | 50% | 0.062 |
+| direction/gap | left tackle | 32 | 3.88 | 50% | 0.029 |
+| direction/gap | middle | 114 | 4.04 | 46% | -0.160 |
+| direction/gap | right end | 23 | 4.91 | 43% | 0.167 |
+| direction/gap | right guard | 47 | 5.40 | 43% | -0.053 |
+| direction/gap | right tackle | 26 | 5.85 | 46% | 0.047 |
+| offense formation | shotgun | 120 | 4.75 | 47% | -0.105 |
+| offense formation | under center | 219 | 4.77 | 49% | 0.060 |
 
 RB targets allowed by route type:
 
 | route | tgt | catch | YPT | PPR/tgt |
 |---|---|---|---|---|
-| (route n/a) | 35 | 83% | 7.03 | 1.70 |
+| (route n/a) | 37 | 81% | 6.84 | 1.66 |
 | screen | 14 | 93% | 7.07 | 1.64 |
 
 Week by week: top scorer at each position vs this defense (RB line = car-yds-TD rush, tgt, rec-yds-TD):
@@ -133,6 +138,7 @@ Week by week: top scorer at each position vs this defense (RB line = car-yds-TD 
 | 10 | RB | SEA | Jadarian Price | 9-36-1 rush, 1 tgt 1-8-0 rec | 11.4 | 20.8 |
 | 11 | RB | DEN | Jonah Coleman | 24-111-3 rush, 5 tgt 4-18-0 rec | 34.9 | 35.5 |
 | 12 | RB | CLE | Quinshon Judkins | 12-42-0 rush, 2 tgt 2-24-0 rec | 8.6 | 14.7 |
+| 14 | RB | LAC | Omarion Hampton | 16-52-1 rush, 1 tgt 1-7-0 rec | 12.9 | 12.9 |
 | 1 | TE | MIA | Greg Dulcich | 2 tgt, 2-18-0 | 3.8 | 3.8 |
 | 2 | TE | LAC | Oronde Gadsden II | 2 tgt, 2-18-1 | 9.8 | 16.8 |
 | 3 | TE | NO | Juwan Johnson | 8 tgt, 8-53-2 | 23.3 | 42.6 |
@@ -145,6 +151,7 @@ Week by week: top scorer at each position vs this defense (RB line = car-yds-TD 
 | 10 | TE | SEA | AJ Barner | 3 tgt, 3-19-0 | 4.9 | 4.9 |
 | 11 | TE | DEN | Evan Engram | 8 tgt, 6-74-0 | 13.4 | 21.8 |
 | 12 | TE | CLE | Harold Fannin Jr. | 7 tgt, 6-52-0 (+1--3 rush) | 10.9 | 10.9 |
+| 14 | TE | LAC | Oronde Gadsden II | 2 tgt, 2-23-1 | 10.3 | 16.5 |
 | 1 | WR | MIA | Caleb Douglas | 7 tgt, 5-94-0 | 14.4 | 24.2 |
 | 2 | WR | LAC | Ladd McConkey | 3 tgt, 3-35-0 | 6.5 | 17.5 |
 | 3 | WR | NO | Chris Olave | 13 tgt, 9-107-0 | 19.7 | 26.6 |
@@ -157,6 +164,7 @@ Week by week: top scorer at each position vs this defense (RB line = car-yds-TD 
 | 10 | WR | SEA | Jaxon Smith-Njigba | 10 tgt, 8-171-1 | 31.1 | 43.3 |
 | 11 | WR | DEN | Jaylen Waddle | 6 tgt, 3-61-0 | 9.1 | 21.0 |
 | 12 | WR | CLE | Jerry Jeudy | 8 tgt, 5-70-1 | 18.0 | 36.5 |
+| 14 | WR | LAC | Quentin Johnston | 8 tgt, 5-136-1 | 24.6 | 45.0 |
 
 Week by week: QBs vs this defense (main QB = most attempts + sacks + carries; rush = car-yds-TD; pts = nflverse fantasy points: 4-pt pass TD, −2 INT, −2 fumble lost):
 
@@ -174,103 +182,107 @@ Week by week: QBs vs this defense (main QB = most attempts + sacks + carries; ru
 | 10 | SEA | Drew Lock | 14/17 | 240 | 2 | 0 | 3 | 6-20-0 | 2 | 15.6 | – | 15.6 |
 | 11 | DEN | Bo Nix | 19/35 | 225 | 1 | 1 | 1 | 6-5-0 | 0 | 11.5 | – | 11.5 |
 | 12 | CLE | Deshaun Watson | 24/37 | 270 | 1 | 0 | 3 | 4-26-0 | 0 | 17.4 | Shedeur Sanders 0/1, 0 car, 0.0 pts | 17.4 |
+| 14 | LAC | Justin Herbert | 18/26 | 272 | 3 | 1 | 3 | 9-57-1 | 0 | 32.6 | – | 32.6 |
 
 Game by game, 2026: allowed (expected vs that offense; * = its rating rests on under 100 plays):
 
 | wk | opp | rush | YPC | success | EPA/rush | db | EPA/db | YPA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | MIA | 13 | 2.69 (3.74) | 31% (34%) | -0.25 (-0.09) | 37 | -0.12 (-0.09) | 8.15 (6.27) |
-| 2 | LAC | 31 | 4.03 (4.17) | 42% (41%) | -0.33 (-0.09) | 31 | -0.01 (-0.15) | 7.11 (6.76) |
-| 3 | NO | 27 | 4.15 (3.34) | 63% (35%) | 0.02 (-0.16) | 45 | -0.06 (0.03) | 6.07 (6.23) |
-| 4 | KC | 24 | 7.88 (4.57) | 42% (47%) | 0.20 (0.03) | 34 | 0.09 (0.20) | 7.26 (7.96) |
-| 5 | NE | 25 | 5.72 (4.07) | 36% (42%) | -0.08 (-0.04) | 38 | 0.65 (0.09) | 11.00 (8.39) |
-| 6 | BUF | 25 | 4.16 (4.60) | 48% (49%) | 0.04 (0.07) | 36 | 0.23 (0.14) | 7.73 (7.79) |
-| 7 | LA | 35 | 5.77 (4.97) | 63% (48%) | 0.23 (0.04) | 30 | 0.19 (0.05) | 6.72 (7.10) |
-| 8 | NYJ | 26 | 6.23 (3.95) | 58% (46%) | 0.16 (-0.07) | 35 | 0.20 (0.04) | 9.06 (7.74) |
-| 9 | SF | 36 | 4.36 (4.90) | 50% (49%) | 0.02 (0.06) | 30 | 0.32 (0.34) | 9.28 (9.19) |
-| 10 | SEA | 30 | 4.83 (3.93) | 43% (40%) | -0.04 (-0.11) | 22 | 0.33 (0.05) | 14.12 (7.41) |
-| 11 | DEN | 31 | 4.23 (3.81) | 58% (42%) | 0.05 (-0.01) | 37 | 0.07 (0.04) | 6.43 (6.32) |
-| 12 | CLE | 18 | 3.11 (3.72) | 33% (40%) | -0.22 (-0.13) | 43 | 0.14 (0.01) | 7.30 (7.53) |
+| 1 | MIA | 13 | 2.69 (3.62) | 31% (34%) | -0.25 (-0.10) | 37 | -0.12 (-0.06) | 8.15 (6.41) |
+| 2 | LAC | 31 | 4.03 (4.12) | 42% (41%) | -0.33 (-0.09) | 31 | -0.01 (-0.15) | 7.11 (6.74) |
+| 3 | NO | 27 | 4.15 (3.27) | 63% (35%) | 0.02 (-0.15) | 45 | -0.06 (0.03) | 6.07 (6.53) |
+| 4 | KC | 24 | 7.88 (4.42) | 42% (47%) | 0.20 (0.03) | 34 | 0.09 (0.18) | 7.26 (7.94) |
+| 5 | NE | 25 | 5.72 (3.93) | 36% (40%) | -0.08 (-0.06) | 38 | 0.65 (0.06) | 11.00 (8.05) |
+| 6 | BUF | 25 | 4.16 (4.55) | 48% (48%) | 0.04 (0.06) | 36 | 0.23 (0.18) | 7.73 (7.90) |
+| 7 | LA | 35 | 5.77 (5.10) | 63% (48%) | 0.23 (0.04) | 30 | 0.19 (0.03) | 6.72 (7.17) |
+| 8 | NYJ | 26 | 6.23 (3.91) | 58% (46%) | 0.16 (-0.07) | 35 | 0.20 (0.01) | 9.06 (7.43) |
+| 9 | SF | 36 | 4.36 (4.99) | 50% (50%) | 0.02 (0.08) | 30 | 0.32 (0.34) | 9.28 (9.15) |
+| 10 | SEA | 30 | 4.83 (3.93) | 43% (40%) | -0.04 (-0.10) | 22 | 0.33 (0.10) | 14.12 (7.78) |
+| 11 | DEN | 31 | 4.23 (3.74) | 58% (41%) | 0.05 (-0.02) | 37 | 0.07 (0.04) | 6.43 (6.50) |
+| 12 | CLE | 18 | 3.11 (3.74) | 33% (41%) | -0.22 (-0.10) | 43 | 0.14 (0.02) | 7.30 (7.45) |
+| 14 | LAC | 18 | 2.94 (4.12) | 39% (41%) | 0.03 (-0.09) | 35 | 0.40 (-0.15) | 10.07 (6.74) |
 
 ## 2026 OFFENSE — LV Las Vegas Raiders
 
 Usage concentrations (share well above league avg at his position):
 - Kirk Cousins (QB, 311 att): short middle 18% (lg 13%)
-- Fernando Mendoza (QB, 89 att): short middle 22% (lg 13%)
+- Fernando Mendoza (QB, 122 att): short middle 25% (lg 13%)
 - Cody White (WR, 20 tgt): int left 25% (avg 10%)
-- Jalen Nailor (WR, 37 tgt): int right 22% (avg 9%); int middle 19% (avg 8%)
-- Brock Bowers (TE, 71 tgt): int middle 20% (avg 7%)
-- Ashton Jeanty (RB, 70 tgt): short middle 34% (avg 18%)
-- Jack Bech (WR, 25 tgt): short middle 32% (avg 10%)
+- Jalen Nailor (WR, 41 tgt): int right 20% (avg 9%)
+- Brock Bowers (TE, 78 tgt): int middle 19% (avg 7%)
+- Ashton Jeanty (RB, 79 tgt): short middle 37% (avg 18%)
+- Jack Bech (WR, 27 tgt): short middle 30% (avg 10%)
 
 Team passing context:
 
 | stat | value |
 |---|---|
-| Dropbacks | 451 |
-| EPA/dropback | 0.066 |
-| Sack rate | 6% |
+| Dropbacks | 506 |
+| EPA/dropback | 0.056 |
+| Sack rate | 7% |
 | Pressure rate faced (NGS) | – |
 | EPA/db clean | – |
 | EPA/db under pressure | – |
 | Blitz rate faced (FTN) | 30% |
-| EPA/db vs blitz | 0.047 |
-| EPA/db vs no blitz | 0.074 |
-| Pass rate over expected | −3.4% vs expected |
+| EPA/db vs blitz | -0.005 |
+| EPA/db vs no blitz | 0.083 |
+| Pass rate over expected | −3.7% vs expected |
 
 Opponent-adjusted run and pass, 2026 (expected = league avg + each opposing defense's adjusted rating from its other games; diff = gained − expected, or for rates the % change vs expected; adjusted = league avg + diff; rank 1 = best offense; thin = games where that rating rests on under 100 plays; method in README):
 
 | stat | gained | expected | diff | adjusted | rank | games | thin |
 |---|---|---|---|---|---|---|---|
-| Run YPC | 3.22 | 3.95 | -0.73 | 3.36 | 30/32 | 12 | 0 |
-| Run success rate | 36.8% | 41.9% | −12.3% | 37.3% | 28/32 | 12 | 0 |
-| EPA/rush | -0.135 | -0.044 | -0.092 | -0.126 | 29/32 | 12 | 0 |
-| EPA/dropback | 0.066 | 0.002 | +0.064 | 0.106 | 12/32 | 12 | 0 |
-| YPA | 7.33 | 6.83 | +0.51 | 7.69 | 9/32 | 12 | 0 |
-| Sack rate | 6.2% | 6.5% | −4.2% | 6.3% | 16/32 | 12 | 0 |
+| Run YPC | 3.35 | 4.01 | -0.65 | 3.44 | 29/32 | 13 | 0 |
+| Run success rate | 36.6% | 42.3% | −13.4% | 36.8% | 30/32 | 13 | 0 |
+| EPA/rush | -0.138 | -0.031 | -0.107 | -0.140 | 31/32 | 13 | 0 |
+| EPA/dropback | 0.056 | 0.012 | +0.044 | 0.088 | 14/32 | 13 | 0 |
+| YPA | 7.25 | 6.94 | +0.31 | 7.50 | 13/32 | 13 | 0 |
+| Sack rate | 6.9% | 6.3% | +10.0% | 7.2% | 21/32 | 13 | 0 |
 
 QB throw map (share of att, EPA/att in parentheses; ≥40 att):
 
 | QB | att | short left | short middle | short right | int left | int middle | int right | deep left | deep middle | deep right |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Kirk Cousins | 311 | 26% (-0.00) | 18% (0.10) | 20% (0.09) | 10% (0.41) | 9% (0.26) | 8% (0.32) | 5% (0.92) | 2% (1.30) | 3% (-0.22) |
-| Fernando Mendoza | 89 | 20% (-0.27) | 22% (0.35) | 24% (-0.01) | 8% (-1.00) | 6% (-0.27) | 10% (1.08) | 3% (1.11) | 1% (-0.46) | 6% (1.29) |
-| league | 12496 | 26% (0.01) | 13% (0.05) | 28% (0.02) | 7% (0.21) | 6% (0.49) | 8% (0.26) | 5% (0.31) | 2% (0.53) | 5% (0.37) |
+| Fernando Mendoza | 122 | 20% (-0.24) | 25% (0.09) | 21% (0.10) | 8% (-0.58) | 7% (0.19) | 9% (0.76) | 2% (1.11) | 1% (-0.46) | 6% (1.06) |
+| league | 13495 | 26% (0.01) | 13% (0.05) | 29% (0.02) | 7% (0.25) | 6% (0.49) | 8% (0.25) | 4% (0.31) | 2% (0.48) | 5% (0.37) |
 
 Player usage, season totals (RZ opps = carries + targets inside the 10 / 5):
 
 | player | pos | G | snap% avg | tgt | tgt share | air yds share | aDOT | rec-yds-TD | YAC/rec | MOF tgt% | car | car share | rush yds-TD | RZ10 opps | RZ5 opps | PPR | PPR/g |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ashton Jeanty | RB | 12 | 68% | 70 | 18% | 3% | 1.1 | 54-573-4 | 9.3 | 35% | 149 | 49% | 501-1 | 15 | 11 | 191.4 | 16.0 |
+| Ashton Jeanty | RB | 13 | 67% | 79 | 18% | 3% | 1.2 | 58-602-4 | 9.2 | 38% | 165 | 50% | 555-1 | 15 | 11 | 203.9 | 15.7 |
 | Kirk Cousins | QB | 9 | 98% | 0 | 0% | 0% | – | 0-0-0 | – | – | 22 | 7% | 7-2 | 3 | 3 | 172.3 | 19.1 |
-| Brock Bowers | TE | 8 | 77% | 71 | 18% | 22% | 9.7 | 50-676-6 | 4.6 | 33% | 1 | 0% | 2-0 | 6 | 3 | 149.8 | 18.7 |
-| Tre Tucker | WR | 12 | 70% | 70 | 18% | 31% | 14.1 | 37-612-4 | 4.1 | 24% | 2 | 1% | -6-0 | 2 | 0 | 121.6 | 10.1 |
-| Michael Mayer | TE | 12 | 79% | 58 | 15% | 10% | 5.4 | 47-481-2 | 5.3 | 29% | 1 | 0% | 2-0 | 2 | 2 | 105.3 | 8.8 |
-| Fernando Mendoza | QB | 4 | 79% | 0 | 0% | 0% | – | 0-0-0 | – | – | 19 | 6% | 57-1 | 1 | 0 | 51.0 | 12.7 |
-| Mike Washington Jr. | RB | 12 | 27% | 8 | 2% | 0% | 1.8 | 4-15-0 | 4.8 | 50% | 97 | 32% | 359-1 | 10 | 7 | 47.4 | 4.0 |
-| Jack Bech | WR | 6 | 47% | 25 | 6% | 6% | 7.6 | 17-158-2 | 2.5 | 32% | 0 | 0% | 0-0 | 1 | 0 | 44.8 | 7.5 |
-| Cody White | WR | 9 | – | 20 | 5% | 6% | 10.2 | 9-134-3 | 1.7 | 14% | 0 | 0% | 0-0 | 3 | 3 | 42.4 | 4.7 |
-| Jalen Nailor | WR | 9 | 64% | 37 | 10% | 14% | 11.6 | 16-137-1 | 2.1 | 26% | 0 | 0% | 0-0 | 3 | 2 | 35.7 | 4.0 |
-| Ian Thomas | TE | 6 | 37% | 7 | 2% | 1% | 6.3 | 7-92-2 | 6.9 | 14% | 0 | 0% | 0-0 | 0 | 0 | 28.2 | 4.7 |
-| Dylan Laube | RB | 12 | 9% | 4 | 1% | 0% | 0.8 | 4-15-0 | 3.0 | 25% | 5 | 2% | 9-1 | 1 | 1 | 18.4 | 1.5 |
-| Connor Heyward | RB | 11 | 25% | 6 | 2% | -0% | -0.5 | 5-36-0 | 8.6 | 17% | 6 | 2% | 0-0 | 0 | 0 | 8.6 | 0.8 |
-| Dareke Young | WR | 9 | 11% | 3 | 1% | 1% | 8.3 | 2-36-0 | 7.0 | 0% | 0 | 0% | 0-0 | 0 | 0 | 5.6 | 0.6 |
+| Brock Bowers | TE | 9 | 74% | 78 | 18% | 21% | 9.7 | 53-731-6 | 4.7 | 34% | 1 | 0% | 2-0 | 6 | 3 | 158.3 | 17.6 |
+| Tre Tucker | WR | 13 | 70% | 77 | 18% | 31% | 14.3 | 42-699-5 | 4.0 | 22% | 2 | 1% | -6-0 | 2 | 0 | 141.3 | 10.9 |
+| Michael Mayer | TE | 13 | 79% | 64 | 15% | 11% | 5.8 | 50-508-2 | 5.1 | 33% | 1 | 0% | 2-0 | 2 | 2 | 111.0 | 8.5 |
+| Fernando Mendoza | QB | 5 | 79% | 0 | 0% | 0% | – | 0-0-0 | – | – | 21 | 6% | 76-1 | 1 | 0 | 61.3 | 12.3 |
+| Mike Washington Jr. | RB | 13 | 26% | 8 | 2% | 0% | 1.8 | 4-15-0 | 4.8 | 50% | 105 | 32% | 417-1 | 10 | 7 | 53.2 | 4.1 |
+| Jack Bech | WR | 7 | 45% | 27 | 6% | 6% | 8.0 | 19-212-2 | 3.8 | 33% | 0 | 0% | 0-0 | 1 | 0 | 52.2 | 7.5 |
+| Cody White | WR | 9 | 23% | 20 | 5% | 6% | 10.2 | 9-134-3 | 1.7 | 14% | 0 | 0% | 0-0 | 3 | 3 | 42.4 | 4.7 |
+| Jalen Nailor | WR | 10 | 64% | 41 | 9% | 14% | 12.1 | 17-144-1 | 2.0 | 26% | 0 | 0% | 0-0 | 4 | 3 | 37.4 | 3.7 |
+| Ian Thomas | TE | 7 | 37% | 10 | 2% | 1% | 4.8 | 9-105-2 | 7.0 | 30% | 0 | 0% | 0-0 | 0 | 0 | 31.5 | 4.5 |
+| Dylan Laube | RB | 13 | 9% | 5 | 1% | 0% | 0.0 | 5-21-0 | 4.2 | 20% | 6 | 2% | 11-1 | 1 | 1 | 20.2 | 1.6 |
+| Connor Heyward | RB | 12 | 24% | 7 | 2% | -0% | -0.6 | 6-43-0 | 8.5 | 14% | 6 | 2% | 0-0 | 0 | 0 | 10.3 | 0.9 |
+| Aidan O'Connell | QB | 1 | 21% | 0 | 0% | 0% | – | 0-0-0 | – | – | 0 | 0% | 0-0 | 0 | 0 | 7.7 | 7.7 |
+| Deven Thompkins | WR | 2 | 24% | 3 | 1% | 1% | 6.0 | 3-31-0 | 4.3 | 100% | 0 | 0% | 0-0 | 0 | 0 | 6.1 | 3.1 |
+| Dareke Young | WR | 10 | 12% | 4 | 1% | 1% | 9.8 | 2-36-0 | 7.0 | 0% | 0 | 0% | 0-0 | 0 | 0 | 5.6 | 0.6 |
 | Malik Benson | WR | 8 | 11% | 9 | 2% | 4% | 15.7 | 2-12-0 | 3.5 | 11% | 1 | 0% | -8-0 | 0 | 0 | 2.4 | 0.3 |
-| Deven Thompkins | WR | 1 | 22% | 1 | 0% | 0% | 4.0 | 1-8-0 | 4.0 | 100% | 0 | 0% | 0-0 | 0 | 0 | 1.8 | 1.8 |
 
 Target depth mix (air yards):
 
 | player | behind LOS | 0-9 | 10-19 | 20+ |
 |---|---|---|---|---|
-| Ian Thomas | 14% | 57% | 14% | 14% |
+| Ian Thomas | 20% | 60% | 10% | 10% |
 | Cody White | 0% | 55% | 30% | 15% |
-| Jalen Nailor | 8% | 32% | 51% | 8% |
-| Connor Heyward | 67% | 33% | 0% | 0% |
-| Tre Tucker | 9% | 30% | 39% | 23% |
-| Michael Mayer | 21% | 59% | 17% | 3% |
-| Brock Bowers | 13% | 37% | 41% | 10% |
-| Ashton Jeanty | 46% | 49% | 3% | 3% |
-| Jack Bech | 12% | 56% | 28% | 4% |
+| Jalen Nailor | 7% | 37% | 46% | 10% |
+| Connor Heyward | 71% | 29% | 0% | 0% |
+| Tre Tucker | 8% | 31% | 38% | 23% |
+| Michael Mayer | 19% | 56% | 22% | 3% |
+| Brock Bowers | 13% | 37% | 40% | 10% |
+| Dylan Laube | 80% | 20% | 0% | 0% |
+| Ashton Jeanty | 43% | 52% | 3% | 3% |
+| Jack Bech | 11% | 56% | 30% | 4% |
 | Mike Washington Jr. | 38% | 50% | 12% | 0% |
 | Malik Benson | 11% | 44% | 11% | 33% |
 
@@ -278,35 +290,36 @@ RB rushing by bucket (≥8 carries):
 
 | RB | type | bucket | car | YPC | success | EPA/rush |
 |---|---|---|---|---|---|---|
-| Ashton Jeanty | formation | shotgun | 47 | 4.36 | 38% | -0.079 |
-| Ashton Jeanty | formation | under center | 101 | 2.92 | 35% | -0.233 |
-| Ashton Jeanty | box | 7 | 57 | 2.95 | 39% | -0.161 |
-| Ashton Jeanty | box | 8+ | 18 | 2.61 | 39% | -0.361 |
-| Ashton Jeanty | box | ≤6 | 73 | 3.90 | 33% | -0.158 |
+| Ashton Jeanty | formation | shotgun | 56 | 4.62 | 38% | -0.088 |
+| Ashton Jeanty | formation | under center | 108 | 2.73 | 34% | -0.250 |
+| Ashton Jeanty | box | 7 | 61 | 2.77 | 36% | -0.186 |
+| Ashton Jeanty | box | 8+ | 19 | 2.53 | 37% | -0.367 |
+| Ashton Jeanty | box | ≤6 | 84 | 4.01 | 35% | -0.162 |
 | Ashton Jeanty | direction/gap | left end | 8 | 2.75 | 38% | -0.295 |
-| Ashton Jeanty | direction/gap | left guard | 15 | 3.13 | 47% | -0.049 |
-| Ashton Jeanty | direction/gap | left tackle | 15 | 2.20 | 40% | -0.183 |
-| Ashton Jeanty | direction/gap | middle | 60 | 4.18 | 42% | -0.164 |
-| Ashton Jeanty | direction/gap | right end | 14 | 2.57 | 21% | -0.268 |
-| Ashton Jeanty | direction/gap | right guard | 26 | 2.38 | 23% | -0.292 |
+| Ashton Jeanty | direction/gap | left guard | 19 | 2.68 | 42% | -0.131 |
+| Ashton Jeanty | direction/gap | left tackle | 16 | 2.56 | 44% | -0.150 |
+| Ashton Jeanty | direction/gap | middle | 67 | 4.19 | 39% | -0.177 |
+| Ashton Jeanty | direction/gap | right end | 17 | 2.06 | 24% | -0.301 |
+| Ashton Jeanty | direction/gap | right guard | 27 | 2.78 | 26% | -0.277 |
 | Ashton Jeanty | direction/gap | right tackle | 10 | 4.90 | 30% | -0.023 |
-| Mike Washington Jr. | formation | shotgun | 25 | 2.20 | 12% | -0.327 |
-| Mike Washington Jr. | formation | under center | 72 | 4.22 | 40% | -0.045 |
-| Mike Washington Jr. | box | 7 | 51 | 3.25 | 33% | -0.161 |
+| Mike Washington Jr. | formation | shotgun | 29 | 3.28 | 14% | -0.295 |
+| Mike Washington Jr. | formation | under center | 76 | 4.24 | 39% | -0.047 |
+| Mike Washington Jr. | box | 7 | 53 | 3.19 | 32% | -0.173 |
 | Mike Washington Jr. | box | 8+ | 3 | 7.00 | 33% | 0.080 |
-| Mike Washington Jr. | box | ≤6 | 43 | 4.00 | 33% | -0.081 |
+| Mike Washington Jr. | box | ≤6 | 49 | 4.63 | 33% | -0.066 |
 | Mike Washington Jr. | direction/gap | left end | 11 | 7.91 | 55% | 0.220 |
-| Mike Washington Jr. | direction/gap | left guard | 11 | 3.64 | 36% | -0.146 |
-| Mike Washington Jr. | direction/gap | left tackle | 10 | 4.40 | 40% | -0.034 |
-| Mike Washington Jr. | direction/gap | middle | 35 | 2.49 | 29% | -0.181 |
+| Mike Washington Jr. | direction/gap | left guard | 12 | 3.67 | 33% | -0.142 |
+| Mike Washington Jr. | direction/gap | left tackle | 11 | 4.18 | 36% | -0.063 |
+| Mike Washington Jr. | direction/gap | middle | 37 | 3.30 | 30% | -0.162 |
 | Mike Washington Jr. | direction/gap | right end | 10 | 2.20 | 40% | -0.281 |
-| Mike Washington Jr. | direction/gap | right guard | 12 | 4.67 | 25% | -0.093 |
-| Mike Washington Jr. | direction/gap | right tackle | 8 | 2.88 | 12% | -0.209 |
+| Mike Washington Jr. | direction/gap | right guard | 15 | 4.80 | 27% | -0.089 |
+| Mike Washington Jr. | direction/gap | right tackle | 9 | 2.67 | 11% | -0.224 |
 
 Week by week usage:
 
 | player | pos | wk | opp | snap% | tgt | tgt share | rec-yds-TD | aDOT | car | car share | rush yds-TD | PPR |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Aidan O'Connell | QB | 14 | LAC | 21% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 7.7 |
 | Ashton Jeanty | RB | 1 | MIA | 74% | 6 | 21% | 6-45-2 | 3.0 | 23 | 62% | 102-0 | 32.7 |
 | Ashton Jeanty | RB | 2 | LAC | 81% | 7 | 24% | 4-15-0 | 0.3 | 21 | 72% | 48-0 | 10.3 |
 | Ashton Jeanty | RB | 3 | NO | 84% | 3 | 10% | 3-37-0 | 4.3 | 19 | 70% | 56-0 | 12.3 |
@@ -319,6 +332,7 @@ Week by week usage:
 | Ashton Jeanty | RB | 10 | SEA | 71% | 4 | 15% | 4-46-0 | 1.5 | 9 | 38% | 18-0 | 10.4 |
 | Ashton Jeanty | RB | 11 | DEN | 84% | 8 | 22% | 5-90-1 | -0.8 | 11 | 46% | 79-0 | 27.9 |
 | Ashton Jeanty | RB | 12 | CLE | 64% | 3 | 21% | 3-66-0 | -3.0 | 15 | 45% | 42-0 | 13.8 |
+| Ashton Jeanty | RB | 14 | LAC | 61% | 9 | 21% | 4-29-0 | 1.2 | 16 | 59% | 54-0 | 12.5 |
 | Brock Bowers | TE | 3 | NO | 79% | 13 | 43% | 10-116-1 | 8.2 | 0 | 0% | 0-0 | 27.6 |
 | Brock Bowers | TE | 4 | KC | 82% | 11 | 23% | 6-86-1 | 13.5 | 0 | 0% | 0-0 | 20.6 |
 | Brock Bowers | TE | 5 | NE | 70% | 10 | 28% | 8-110-1 | 6.9 | 0 | 0% | 0-0 | 23.0 |
@@ -327,15 +341,16 @@ Week by week usage:
 | Brock Bowers | TE | 8 | NYJ | 86% | 10 | 40% | 7-92-2 | 8.9 | 0 | 0% | 0-0 | 28.2 |
 | Brock Bowers | TE | 9 | SF | 100% | 8 | 25% | 7-111-1 | 9.1 | 1 | 7% | 2-0 | 22.3 |
 | Brock Bowers | TE | 10 | SEA | 19% | 2 | 7% | 2-18-0 | 5.0 | 0 | 0% | 0-0 | 3.8 |
-| Cody White | WR | 1 | MIA | – | 1 | 3% | 0-0-0 | 3.0 | 0 | 0% | 0-0 | 0.0 |
-| Cody White | WR | 2 | LAC | – | 2 | 7% | 2-24-2 | 12.0 | 0 | 0% | 0-0 | 16.4 |
-| Cody White | WR | 3 | NO | – | 3 | 10% | 1-4-1 | 4.7 | 0 | 0% | 0-0 | 7.4 |
-| Cody White | WR | 4 | KC | – | 4 | 8% | 2-36-0 | 13.8 | 0 | 0% | 0-0 | 7.6 |
-| Cody White | WR | 5 | NE | – | 4 | 11% | 2-44-0 | 13.0 | 0 | 0% | 0-0 | 6.4 |
-| Cody White | WR | 6 | BUF | – | 2 | 5% | 0-0-0 | 6.5 | 0 | 0% | 0-0 | 0.0 |
-| Cody White | WR | 7 | LA | – | 3 | 7% | 1-4-0 | 6.7 | 0 | 0% | 0-0 | 1.4 |
-| Cody White | WR | 10 | SEA | – | 1 | 4% | 1-22-0 | 22.0 | 0 | 0% | 0-0 | 3.2 |
-| Cody White | WR | 11 | DEN | – | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
+| Brock Bowers | TE | 14 | LAC | 52% | 7 | 16% | 3-55-0 | 9.3 | 0 | 0% | 0-0 | 8.5 |
+| Cody White | WR | 1 | MIA | 16% | 1 | 3% | 0-0-0 | 3.0 | 0 | 0% | 0-0 | 0.0 |
+| Cody White | WR | 2 | LAC | 11% | 2 | 7% | 2-24-2 | 12.0 | 0 | 0% | 0-0 | 16.4 |
+| Cody White | WR | 3 | NO | 21% | 3 | 10% | 1-4-1 | 4.7 | 0 | 0% | 0-0 | 7.4 |
+| Cody White | WR | 4 | KC | 62% | 4 | 8% | 2-36-0 | 13.8 | 0 | 0% | 0-0 | 7.6 |
+| Cody White | WR | 5 | NE | 62% | 4 | 11% | 2-44-0 | 13.0 | 0 | 0% | 0-0 | 6.4 |
+| Cody White | WR | 6 | BUF | 21% | 2 | 5% | 0-0-0 | 6.5 | 0 | 0% | 0-0 | 0.0 |
+| Cody White | WR | 7 | LA | 25% | 3 | 7% | 1-4-0 | 6.7 | 0 | 0% | 0-0 | 1.4 |
+| Cody White | WR | 10 | SEA | 7% | 1 | 4% | 1-22-0 | 22.0 | 0 | 0% | 0-0 | 3.2 |
+| Cody White | WR | 11 | DEN | 17% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Connor Heyward | RB | 1 | MIA | 47% | 0 | 0% | 0-0-0 | – | 1 | 3% | 1-0 | 0.1 |
 | Connor Heyward | RB | 2 | LAC | 30% | 0 | 0% | 0-0-0 | – | 1 | 3% | 1-0 | 0.1 |
 | Connor Heyward | RB | 3 | NO | 27% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
@@ -347,6 +362,7 @@ Week by week usage:
 | Connor Heyward | RB | 10 | SEA | 27% | 2 | 7% | 2-6-0 | -2.5 | 0 | 0% | 0-0 | 2.6 |
 | Connor Heyward | RB | 11 | DEN | 14% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Connor Heyward | RB | 12 | CLE | 25% | 2 | 14% | 1-8-0 | 2.0 | 1 | 3% | 2-0 | 2.0 |
+| Connor Heyward | RB | 14 | LAC | 18% | 1 | 2% | 1-7-0 | -1.0 | 0 | 0% | 0-0 | 1.7 |
 | Dareke Young | WR | 1 | MIA | 15% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Dareke Young | WR | 2 | LAC | 19% | 1 | 3% | 1-27-0 | 13.0 | 0 | 0% | 0-0 | 3.7 |
 | Dareke Young | WR | 3 | NO | 17% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
@@ -356,7 +372,9 @@ Week by week usage:
 | Dareke Young | WR | 9 | SF | 4% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Dareke Young | WR | 10 | SEA | 2% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Dareke Young | WR | 12 | CLE | 20% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
+| Dareke Young | WR | 14 | LAC | 28% | 1 | 2% | 0-0-0 | 14.0 | 0 | 0% | 0-0 | 0.0 |
 | Deven Thompkins | WR | 5 | NE | 22% | 1 | 3% | 1-8-0 | 4.0 | 0 | 0% | 0-0 | 1.8 |
+| Deven Thompkins | WR | 14 | LAC | 25% | 2 | 5% | 2-23-0 | 7.0 | 0 | 0% | 0-0 | 4.3 |
 | Dylan Laube | RB | 1 | MIA | 15% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Dylan Laube | RB | 2 | LAC | 13% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Dylan Laube | RB | 3 | NO | 6% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
@@ -369,22 +387,26 @@ Week by week usage:
 | Dylan Laube | RB | 10 | SEA | 0% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Dylan Laube | RB | 11 | DEN | 0% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Dylan Laube | RB | 12 | CLE | 11% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
+| Dylan Laube | RB | 14 | LAC | 20% | 1 | 2% | 1-6-0 | -3.0 | 1 | 4% | 2-0 | 1.8 |
 | Fernando Mendoza | QB | 5 | NE | 17% | 0 | 0% | 0-0-0 | – | 1 | 6% | 3-0 | 2.2 |
 | Fernando Mendoza | QB | 10 | SEA | 100% | 0 | 0% | 0-0-0 | – | 6 | 25% | 22-1 | 13.9 |
 | Fernando Mendoza | QB | 11 | DEN | 100% | 0 | 0% | 0-0-0 | – | 4 | 17% | 22-0 | 22.9 |
 | Fernando Mendoza | QB | 12 | CLE | 100% | 0 | 0% | 0-0-0 | – | 8 | 24% | 10-0 | 12.0 |
+| Fernando Mendoza | QB | 14 | LAC | 79% | 0 | 0% | 0-0-0 | – | 2 | 7% | 19-0 | 10.3 |
 | Ian Thomas | TE | 2 | LAC | 49% | 1 | 3% | 1-11-0 | 1.0 | 0 | 0% | 0-0 | 2.1 |
 | Ian Thomas | TE | 4 | KC | 31% | 2 | 4% | 2-32-1 | 12.5 | 0 | 0% | 0-0 | 11.2 |
 | Ian Thomas | TE | 5 | NE | 40% | 1 | 3% | 1-9-0 | 4.0 | 0 | 0% | 0-0 | 1.9 |
 | Ian Thomas | TE | 7 | LA | 26% | 1 | 2% | 1-8-0 | -5.0 | 0 | 0% | 0-0 | 1.8 |
 | Ian Thomas | TE | 10 | SEA | 29% | 1 | 4% | 1-13-0 | 6.0 | 0 | 0% | 0-0 | 2.3 |
 | Ian Thomas | TE | 11 | DEN | 50% | 1 | 3% | 1-19-1 | 13.0 | 0 | 0% | 0-0 | 8.9 |
+| Ian Thomas | TE | 14 | LAC | 35% | 3 | 7% | 2-13-0 | 1.3 | 0 | 0% | 0-0 | 3.3 |
 | Jack Bech | WR | 1 | MIA | 40% | 4 | 14% | 3-23-1 | 8.0 | 0 | 0% | 0-0 | 11.3 |
 | Jack Bech | WR | 2 | LAC | 54% | 2 | 7% | 2-25-0 | 9.0 | 0 | 0% | 0-0 | 4.5 |
 | Jack Bech | WR | 9 | SF | 34% | 2 | 6% | 1-9-0 | -1.5 | 0 | 0% | 0-0 | 1.9 |
 | Jack Bech | WR | 10 | SEA | 56% | 7 | 26% | 2-10-0 | 10.6 | 0 | 0% | 0-0 | 3.0 |
 | Jack Bech | WR | 11 | DEN | 79% | 9 | 24% | 8-88-1 | 8.0 | 0 | 0% | 0-0 | 22.8 |
 | Jack Bech | WR | 12 | CLE | 55% | 1 | 7% | 1-3-0 | -2.0 | 0 | 0% | 0-0 | 1.3 |
+| Jack Bech | WR | 14 | LAC | 27% | 2 | 5% | 2-54-0 | 12.0 | 0 | 0% | 0-0 | 7.4 |
 | Jalen Nailor | WR | 1 | MIA | 60% | 5 | 17% | 3-27-0 | 12.8 | 0 | 0% | 0-0 | 5.7 |
 | Jalen Nailor | WR | 2 | LAC | 60% | 3 | 10% | 1-9-0 | 9.0 | 0 | 0% | 0-0 | 1.9 |
 | Jalen Nailor | WR | 3 | NO | 57% | 3 | 10% | 1-16-0 | 14.7 | 0 | 0% | 0-0 | 2.6 |
@@ -394,6 +416,7 @@ Week by week usage:
 | Jalen Nailor | WR | 9 | SF | 74% | 4 | 12% | 2-9-0 | 10.2 | 0 | 0% | 0-0 | 2.9 |
 | Jalen Nailor | WR | 10 | SEA | 86% | 4 | 15% | 1-(-1)-0 | 12.0 | 0 | 0% | 0-0 | 0.9 |
 | Jalen Nailor | WR | 11 | DEN | 83% | 5 | 14% | 1-16-0 | 11.8 | 0 | 0% | 0-0 | 2.6 |
+| Jalen Nailor | WR | 14 | LAC | 64% | 4 | 9% | 1-7-0 | 16.8 | 0 | 0% | 0-0 | 1.7 |
 | Kirk Cousins | QB | 1 | MIA | 100% | 0 | 0% | 0-0-0 | – | 5 | 14% | -6-0 | 13.8 |
 | Kirk Cousins | QB | 2 | LAC | 100% | 0 | 0% | 0-0-0 | – | 4 | 14% | 1-0 | 20.2 |
 | Kirk Cousins | QB | 3 | NO | 100% | 0 | 0% | 0-0-0 | – | 3 | 11% | 3-0 | 22.2 |
@@ -423,6 +446,7 @@ Week by week usage:
 | Michael Mayer | TE | 10 | SEA | 83% | 3 | 11% | 2-16-0 | 2.7 | 1 | 4% | 2-0 | 3.8 |
 | Michael Mayer | TE | 11 | DEN | 67% | 4 | 11% | 1-4-0 | 6.8 | 0 | 0% | 0-0 | 1.4 |
 | Michael Mayer | TE | 12 | CLE | 76% | 5 | 36% | 5-73-1 | 8.6 | 0 | 0% | 0-0 | 18.3 |
+| Michael Mayer | TE | 14 | LAC | 75% | 6 | 14% | 3-27-0 | 9.7 | 0 | 0% | 0-0 | 5.7 |
 | Mike Washington Jr. | RB | 1 | MIA | 19% | 0 | 0% | 0-0-0 | – | 7 | 19% | 41-0 | 4.1 |
 | Mike Washington Jr. | RB | 2 | LAC | 19% | 1 | 3% | 0-0-0 | 10.0 | 3 | 10% | 7-0 | 0.7 |
 | Mike Washington Jr. | RB | 3 | NO | 16% | 0 | 0% | 0-0-0 | – | 5 | 19% | 54-1 | 11.4 |
@@ -435,6 +459,7 @@ Week by week usage:
 | Mike Washington Jr. | RB | 10 | SEA | 29% | 1 | 4% | 1-4-0 | 3.0 | 8 | 33% | 23-0 | 3.7 |
 | Mike Washington Jr. | RB | 11 | DEN | 21% | 0 | 0% | 0-0-0 | – | 9 | 38% | 42-0 | 4.2 |
 | Mike Washington Jr. | RB | 12 | CLE | 33% | 1 | 7% | 0-0-0 | 7.0 | 9 | 27% | 19-0 | 1.9 |
+| Mike Washington Jr. | RB | 14 | LAC | 21% | 0 | 0% | 0-0-0 | – | 8 | 30% | 58-0 | 5.8 |
 | Tre Tucker | WR | 1 | MIA | 71% | 4 | 14% | 2-27-0 | 12.5 | 0 | 0% | 0-0 | 4.7 |
 | Tre Tucker | WR | 2 | LAC | 59% | 7 | 24% | 5-119-1 | 20.4 | 0 | 0% | 0-0 | 22.9 |
 | Tre Tucker | WR | 3 | NO | 57% | 4 | 13% | 4-43-0 | 8.8 | 0 | 0% | 0-0 | 8.3 |
@@ -447,20 +472,22 @@ Week by week usage:
 | Tre Tucker | WR | 10 | SEA | 88% | 2 | 7% | 1-9-0 | 10.5 | 0 | 0% | 0-0 | 1.9 |
 | Tre Tucker | WR | 11 | DEN | 80% | 10 | 27% | 2-50-0 | 16.6 | 0 | 0% | 0-0 | 7.0 |
 | Tre Tucker | WR | 12 | CLE | 67% | 2 | 14% | 1-24-0 | 13.5 | 0 | 0% | 0-0 | 3.4 |
+| Tre Tucker | WR | 14 | LAC | 72% | 7 | 16% | 5-87-1 | 16.1 | 0 | 0% | 0-0 | 19.7 |
 
 Game by game, 2026: gained (expected vs that defense; * = its rating rests on under 100 plays):
 
 | wk | opp | rush | YPC | success | EPA/rush | db | EPA/db | YPA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | MIA | 33 | 4.03 (3.91) | 52% (43%) | -0.05 (-0.05) | 31 | 0.04 (0.14) | 5.33 (8.07) |
-| 2 | LAC | 25 | 2.24 (4.02) | 20% (40%) | -0.33 (0.02) | 32 | 0.22 (0.09) | 8.72 (7.82) |
-| 3 | NO | 24 | 4.58 (4.14) | 33% (43%) | -0.03 (-0.02) | 39 | 0.18 (0.06) | 7.09 (7.96) |
-| 4 | KC | 26 | 2.77 (3.62) | 38% (38%) | -0.17 (-0.08) | 50 | 0.18 (-0.06) | 7.30 (6.41) |
-| 5 | NE | 17 | 2.06 (4.19) | 29% (41%) | -0.12 (-0.05) | 40 | 0.03 (0.08) | 8.08 (7.43) |
-| 6 | BUF | 20 | 3.25 (3.89) | 40% (46%) | -0.13 (-0.01) | 41 | 0.23 (-0.04) | 7.63 (6.20) |
-| 7 | LA | 15 | 2.93 (3.50) | 27% (38%) | -0.23 (-0.12) | 51 | -0.06 (-0.08) | 6.55 (6.50) |
-| 8 | NYJ | 31 | 3.13 (4.54) | 45% (49%) | -0.08 (0.01) | 27 | 0.52 (0.08) | 9.50 (6.52) |
-| 9 | SF | 15 | 1.60 (3.54) | 33% (45%) | -0.17 (-0.07) | 32 | -0.30 (0.05) | 6.75 (6.81) |
-| 10 | SEA | 20 | 2.70 (3.15) | 40% (34%) | -0.13 (-0.11) | 39 | -0.18 (-0.12) | 4.93 (5.36) |
-| 11 | DEN | 21 | 5.81 (3.93) | 38% (36%) | -0.02 (-0.07) | 44 | -0.00 (-0.03) | 7.22 (6.55) |
-| 12 | CLE | 25 | 2.56 (4.47) | 32% (44%) | -0.20 (-0.03) | 25 | 0.03 (-0.03) | 11.60 (6.62) |
+| 1 | MIA | 33 | 4.03 (3.91) | 52% (44%) | -0.05 (-0.04) | 31 | 0.04 (0.13) | 5.33 (8.17) |
+| 2 | LAC | 25 | 2.24 (4.04) | 20% (41%) | -0.33 (0.02) | 32 | 0.22 (0.09) | 8.72 (7.82) |
+| 3 | NO | 24 | 4.58 (4.23) | 33% (45%) | -0.03 (0.01) | 39 | 0.18 (0.09) | 7.09 (8.13) |
+| 4 | KC | 26 | 2.77 (3.71) | 38% (38%) | -0.17 (-0.06) | 50 | 0.18 (-0.08) | 7.30 (6.33) |
+| 5 | NE | 17 | 2.06 (4.11) | 29% (40%) | -0.12 (-0.07) | 40 | 0.03 (0.07) | 8.08 (7.40) |
+| 6 | BUF | 20 | 3.25 (4.18) | 40% (50%) | -0.13 (0.03) | 41 | 0.23 (-0.01) | 7.63 (6.37) |
+| 7 | LA | 15 | 2.93 (3.56) | 27% (40%) | -0.23 (-0.10) | 51 | -0.06 (-0.08) | 6.55 (6.45) |
+| 8 | NYJ | 31 | 3.13 (4.52) | 45% (48%) | -0.08 (-0.00) | 27 | 0.52 (0.07) | 9.50 (6.81) |
+| 9 | SF | 15 | 1.60 (3.70) | 33% (44%) | -0.17 (-0.07) | 32 | -0.30 (0.03) | 6.75 (6.79) |
+| 10 | SEA | 20 | 2.70 (3.15) | 40% (35%) | -0.13 (-0.11) | 39 | -0.18 (-0.12) | 4.93 (5.40) |
+| 11 | DEN | 21 | 5.81 (3.95) | 38% (37%) | -0.02 (-0.06) | 44 | -0.00 (-0.04) | 7.22 (6.26) |
+| 12 | CLE | 25 | 2.56 (4.48) | 32% (44%) | -0.20 (-0.03) | 25 | 0.03 (0.00) | 11.60 (6.59) |
+| 14 | LAC | 26 | 4.73 (4.04) | 35% (41%) | -0.17 (0.02) | 55 | -0.02 (0.09) | 6.55 (7.82) |
