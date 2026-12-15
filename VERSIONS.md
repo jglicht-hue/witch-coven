@@ -4,6 +4,7 @@ Projects pin a commit from this list. Newest first. A pinned commit never change
 
 | Date | Commit | What changed |
 |---|---|---|
+| 2026-12-15 | `91fa93c` | `dst/v1.8_ChooserBoy_weekly_pull.R`: scoring config only, `blocked_xp` 0 → 2 (Big Dawg's league scores a blocked extra point 2). Only the league fantasy-point columns change; `base_score` and `prov_score` unchanged (they use core points). Built on `5ba987a` (branch `dst-v1.7`). Pinned by the DST weekly task. v1.7 kept. Branch `dst-v1.8`. |
 | 2026-11-14 | `5ba987a` | `dst/v1.7_ChooserBoy_weekly_pull.R`: unit quality blends last season as 3 games from Week 9 (6 before); A scaling and score cutoffs recalibrated. Pinned by the DST weekly task. v1.6 kept. |
 | 2026-11-04 | `3673637` | Adds `dst/v1.6_ChooserBoy_weekly_pull.R`: board through Week 18, adjusted blended matchup columns, `score_formula` rows in the data dictionary. `base_score` and `prov_score` unchanged (CHECKS.md). Adds `dst/backtests/2026-11-04_raw_vs_adjusted/`. For the DST Warlock v2.3 instructions. Branch `dst-v1.6`. |
 | 2026-11-01 | `b149db7` | Adds `dynasty/rb_board/` (5 scripts and a README: the 2027 RB prospect board). `playbooks/dynasty/rookie_draft.md`: the draft order is the confirmed rule (non-playoff teams by lowest Max PF, owner Oct 21). README and CHECKS rows added. No existing script changed. For the Dynasty v3.12 instructions. |
