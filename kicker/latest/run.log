@@ -63,7 +63,7 @@ Slump flagged in 90 of 1513 kicker-games (5.9%)
 4 of those flags were based on fewer than 3 pooled games (early-season, thinner evidence) - see slump_pool_games per row
 XP attempts attributed to a primary kicker: 3332 of 3864 total team XP attempts (86.2% coverage - the gap is team-games with zero FG attempts, where no kicker could be identified)
 Wrote data/kicker_game_accuracy.csv (1513 rows)
-=== 05_pull_kicker_accuracy.R done in 1s ===
+=== 05_pull_kicker_accuracy.R done in 0s ===
 
 === 06_join_training_data.R ===
 Loading schedules for seasons: 2023, 2024, 2025 to derive the regular-season game_id list
@@ -76,7 +76,7 @@ Wrote data/kicker_training_table.csv (2427 rows)
 
 === 06b_build_volume_features.R ===
 Wrote data/volume_model_table.csv (1594 team-games; pre-game top-16: 832; season-end top-16: 789)
-=== 06b_build_volume_features.R done in 1s ===
+=== 06b_build_volume_features.R done in 0s ===
 
 === 07_fit_volume_models.R ===
 Training rows (pre-game top-16 team-games): 832 of 1594
@@ -155,88 +155,93 @@ Backtest on 832 pre-game top-16 team-games (leave-one-season-out):
 4                4        166          8.943       8.518                  0.867
 5                5        166         10.067       9.904                  0.867
 Wrote data/points_backtest_games.csv, data/points_backtest_summary.csv, data/points_backtest_rules.csv, data/points_backtest_calibration.csv
-=== 08a_backtest_points_distribution.R done in 11s ===
+=== 08a_backtest_points_distribution.R done in 12s ===
 
 === 09b_weekly_projections.R ===
 New model self-test passed (24 values)
 Downloading https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.rds
-Projecting 2026 week 14 (play-by-play through week 14; lines downloaded 2026-12-11 08:41:05 CST)
-Wrote data/weekly_projections_2026_wk14.csv (30 kicker-games, 2 already played) and data/weekly_distributions_2026_wk14.csv
-Wrote data/weekly_projections_previous_model_2026_wk14.csv. New model vs previous: mean absolute difference 0.38, largest 0.75 (T.Smack)
+Projecting 2026 week 15 (play-by-play through week 14; lines downloaded 2026-12-15 08:41:03 CST)
+Wrote data/weekly_projections_2026_wk15.csv (32 kicker-games, 0 already played) and data/weekly_distributions_2026_wk15.csv
+Wrote data/weekly_roof_scenarios_latest.csv (4 roof-unknown kicker-games)
+Wrote data/weekly_projections_previous_model_2026_wk15.csv. New model vs previous: mean absolute difference 0.55, largest 2.28 (B.Aubrey)
    team opponent kicker_player_name top16pre played projected_points ci_low
-1   DET      TEN            J.Bates     TRUE  FALSE              9.8    8.9
-2   CHI      MIA           C.Santos    FALSE  FALSE              9.3    8.5
-3   HOU      WAS        K.Fairbairn     TRUE  FALSE              9.1    8.4
-4   SEA      NYG            J.Myers     TRUE  FALSE              9.0    8.2
-5   LAC       LV           C.Dicker     TRUE  FALSE              8.9    8.1
-6   JAX      PIT           C.Little     TRUE  FALSE              8.9    8.1
-7   BUF       GB             T.Bass     TRUE  FALSE              8.8    8.0
-8   MIN       NE         W.Reichard     TRUE   TRUE              8.8    8.1
-9    SF       LA          E.Pineiro    FALSE  FALSE              8.7    7.9
-10   LV      LAC              M.Gay     TRUE  FALSE              8.6    7.9
-11   TB      BAL       C.McLaughlin     TRUE  FALSE              8.3    7.6
-12  CAR       NO       R.Fitzgerald    FALSE  FALSE              8.3    7.5
-13  CIN       KC        E.McPherson    FALSE  FALSE              8.2    7.5
-14  IND      PHI          S.Shrader     TRUE  FALSE              8.1    7.3
-15  CLE      ATL            A.Szmyt    FALSE  FALSE              8.1    7.2
-16  TEN      DET             J.Slye    FALSE  FALSE              8.0    7.3
-17  PHI      IND          J.Elliott    FALSE  FALSE              8.0    7.3
-18   KC      CIN           J.Tucker    FALSE  FALSE              8.0    7.2
-19  DEN      NYJ             W.Lutz    FALSE  FALSE              8.0    7.3
-20  WAS      HOU          D.Stevens     TRUE  FALSE              7.9    6.9
-21  BAL       TB        R.Patterson    FALSE  FALSE              7.8    6.9
-22  NYJ      DEN          J.Sanders     TRUE  FALSE              7.7    7.1
-23   GB      BUF            T.Smack     TRUE  FALSE              7.5    6.6
-24  PIT      JAX          C.Boswell     TRUE  FALSE              7.3    6.6
-25   NO      CAR            C.Smyth     TRUE  FALSE              7.2    6.3
-26   LA       SF          B.McManus    FALSE  FALSE              6.6    5.9
-27   NE      MIN       A.Borregales    FALSE   TRUE              6.5    5.7
-28  ATL      CLE            J.Moody    FALSE  FALSE              6.2    5.4
-29  NYG      SEA            D.Zvada     TRUE  FALSE              6.2    5.2
-30  MIA      CHI          D.Carlson    FALSE  FALSE              5.6    4.9
+1    SF      LAC          E.Pineiro    FALSE  FALSE              9.9    9.1
+2   MIN      DET         W.Reichard     TRUE  FALSE              9.8    9.0
+3   HOU      JAX        K.Fairbairn     TRUE  FALSE              9.7    9.0
+4   CIN      CAR        E.McPherson     TRUE  FALSE              9.4    8.6
+5    TB       NO       C.McLaughlin     TRUE  FALSE              9.3    8.6
+6   SEA      PHI            J.Myers     TRUE  FALSE              9.3    8.4
+7   BUF      CHI             T.Bass     TRUE  FALSE              9.1    8.3
+8   DEN       LV             W.Lutz    FALSE  FALSE              9.1    8.3
+9   NYJ      ARI          J.Sanders     TRUE  FALSE              9.0    8.3
+10  DAL       LA           B.Aubrey     TRUE  FALSE              9.0    8.3
+11  JAX      HOU           C.Little     TRUE  FALSE              8.7    8.0
+12  WAS      ATL          D.Stevens     TRUE  FALSE              8.7    7.7
+13  IND      TEN          S.Shrader     TRUE  FALSE              8.6    7.8
+14   GB      MIA            T.Smack    FALSE  FALSE              8.6    7.5
+15  PIT      BAL          C.Boswell     TRUE  FALSE              8.5    7.8
+16   LA      DAL          B.McManus    FALSE  FALSE              8.4    7.7
+17   KC       NE           J.Tucker    FALSE  FALSE              8.4    7.6
+18  CHI      BUF           C.Santos     TRUE  FALSE              8.3    7.6
+19  LAC       SF           C.Dicker     TRUE  FALSE              8.2    7.5
+20  DET      MIN            J.Bates     TRUE  FALSE              8.1    7.4
+21  TEN      IND             J.Slye    FALSE  FALSE              8.0    7.2
+22  CAR      CIN       R.Fitzgerald    FALSE  FALSE              7.9    7.1
+23  CLE      NYG            A.Szmyt    FALSE  FALSE              7.7    6.8
+24   LV      DEN              M.Gay     TRUE  FALSE              7.6    6.9
+25  ARI      NYJ           C.Ryland    FALSE  FALSE              7.6    6.8
+26  NYG      CLE            D.Zvada    FALSE  FALSE              7.3    6.2
+27  BAL      PIT        R.Patterson    FALSE  FALSE              6.9    6.0
+28   NO       TB            C.Smyth    FALSE  FALSE              6.8    5.9
+29  ATL      WAS            J.Moody    FALSE  FALSE              6.2    5.4
+30  MIA       GB          D.Carlson    FALSE  FALSE              6.1    5.4
+31  PHI      SEA          J.Elliott    FALSE  FALSE              6.0    5.3
+32   NE       KC       A.Borregales    FALSE  FALSE              5.9    5.1
    ci_high outcome_low outcome_high previous_model roof_unknown
-1     10.7           4           17            9.4        FALSE
-2     10.0           3           16            9.0        FALSE
-3      9.7           3           16            8.5        FALSE
-4      9.7           3           16            8.5        FALSE
-5      9.5           2           16            9.2        FALSE
-6      9.5           3           16            9.1        FALSE
-7      9.5           3           16            9.2        FALSE
-8      9.5           3           16            8.1        FALSE
-9      9.4           3           15            8.8        FALSE
-10     9.3           3           15            8.6        FALSE
-11     8.9           2           15            8.0        FALSE
-12     9.1           3           15            8.9        FALSE
-13     8.9           2           15            8.8        FALSE
-14     8.9           2           15            7.9        FALSE
-15     8.9           2           15            7.5        FALSE
-16     8.7           2           15            8.6        FALSE
-17     8.7           2           15            7.8        FALSE
-18     8.7           2           14            8.4        FALSE
-19     8.6           2           14            7.5        FALSE
-20     8.7           2           15            8.0        FALSE
-21     8.7           2           14            7.6        FALSE
-22     8.3           2           14            7.8        FALSE
-23     8.5           2           14            8.3        FALSE
-24     7.9           1           14            6.8        FALSE
-25     8.0           2           14            6.9        FALSE
-26     7.2           1           13            7.2        FALSE
-27     7.3           1           13            6.6        FALSE
-28     7.0           1           12            6.0        FALSE
-29     7.1           1           12            5.7        FALSE
-30     6.3           0           11            5.2        FALSE
+1     10.8           4           17            9.4        FALSE
+2     10.6           3           17           11.1        FALSE
+3     10.4           3           17            9.2         TRUE
+4     10.0           3           16            9.2        FALSE
+5      9.9           3           16            8.7        FALSE
+6     10.0           3           16            8.7        FALSE
+7      9.9           3           16            9.4        FALSE
+8      9.8           3           16            8.0        FALSE
+9      9.7           3           16            8.4         TRUE
+10     9.7           3           16           11.3        FALSE
+11     9.4           2           16            8.9         TRUE
+12     9.6           3           16            8.3        FALSE
+13     9.4           3           15            8.0        FALSE
+14     9.6           3           15            8.4        FALSE
+15     9.1           2           15            7.8        FALSE
+16     9.1           3           15            7.2        FALSE
+17     9.2           3           15            8.1        FALSE
+18     9.0           3           15            9.3        FALSE
+19     8.8           2           15            9.2        FALSE
+20     8.8           2           15            8.4        FALSE
+21     8.7           2           15            8.1        FALSE
+22     8.7           2           14            9.3        FALSE
+23     8.4           2           14            7.4        FALSE
+24     8.3           2           14            7.6        FALSE
+25     8.3           2           14            7.1         TRUE
+26     8.2           2           14            6.9        FALSE
+27     7.7           1           13            6.7        FALSE
+28     7.7           1           13            6.6        FALSE
+29     6.9           1           12            6.4        FALSE
+30     6.8           1           12            5.9        FALSE
+31     6.7           1           12            5.9        FALSE
+32     6.7           1           12            6.0        FALSE
    roof_closed_share actual_points
 1                 NA            NA
 2                 NA            NA
-3                 NA            NA
+3             0.9295            NA
 4                 NA            NA
 5                 NA            NA
 6                 NA            NA
 7                 NA            NA
-8                 NA             6
-9                 NA            NA
+8                 NA            NA
+9             0.7765            NA
 10                NA            NA
-11                NA            NA
+11            0.9295            NA
 12                NA            NA
 13                NA            NA
 14                NA            NA
@@ -250,40 +255,42 @@ Wrote data/weekly_projections_previous_model_2026_wk14.csv. New model vs previou
 22                NA            NA
 23                NA            NA
 24                NA            NA
-25                NA            NA
+25            0.7765            NA
 26                NA            NA
-27                NA            12
+27                NA            NA
 28                NA            NA
 29                NA            NA
 30                NA            NA
-Appended 60 rows to data/projection_history.csv (30 new model, 30 previous model)
-Wrote next-week projection data/weekly_projections_next_2026_wk15.csv (week 15, 32 kicker-games; 16 of 16 games have a betting line)
-=== 09b_weekly_projections.R done in 18s ===
+31                NA            NA
+32                NA            NA
+Appended 64 rows to data/projection_history.csv (32 new model, 32 previous model)
+No next-week projection: no betting lines yet for week 16
+=== 09b_weekly_projections.R done in 15s ===
 
 === 15_accuracy_report.R ===
-Accuracy report: 30 active kickers with >= 20 attempts, 7 truly good; window 2023-2026 regular season through week 14
+Accuracy report: 32 active kickers with >= 20 attempts, 6 truly good; window 2023-2026 regular season through week 14
    rank       kicker team fg_made fg_att make_pct expected_pct edge_pts
-1     1     C.Little  JAX      83     91     91.2         83.5      7.7
-2     2    S.Shrader  IND      45     50     90.0         82.9      7.1
-3     3     C.Dicker  LAC     132    142     93.0         86.2      6.8
-4     4  K.Fairbairn  HOU     132    146     90.4         84.5      5.9
+1     1     C.Little  JAX      85     93     91.4         83.8      7.6
+2     2     C.Dicker  LAC     132    142     93.0         86.2      6.8
+3     3  K.Fairbairn  HOU     136    150     90.7         84.7      6.0
+4     4    C.Boswell  PIT     126    141     89.4         83.8      5.5
 5     5 C.McLaughlin   TB     115    127     90.6         85.1      5.4
-6     6    C.Boswell  PIT     123    138     89.1         83.8      5.3
-7     7   W.Reichard  MIN      85     98     86.7         81.6      5.1
-8     8    J.Sanders  NYJ      91    103     88.3         85.0      3.3
-9     9      A.Szmyt  CLE      49     55     89.1         86.3      2.8
-10   10    D.Stevens  WAS      26     30     86.7         84.0      2.7
+6     6   W.Reichard  MIN      85     98     86.7         81.6      5.2
+7     7     B.Aubrey  DAL     134    155     86.5         81.6      4.8
+8     8    S.Shrader  IND      47     54     87.0         82.5      4.5
+9     9      A.Szmyt  CLE      51     57     89.5         86.3      3.2
+10   10    J.Sanders  NYJ      96    109     88.1         85.0      3.1
    edge_low80 truly_good
 1         3.1       TRUE
-2         0.7       TRUE
-3         3.3       TRUE
-4         2.2       TRUE
+2         3.3       TRUE
+3         2.4       TRUE
+4         1.8       TRUE
 5         1.6       TRUE
-6         1.6       TRUE
-7         0.5       TRUE
-8        -0.9      FALSE
-9        -2.9      FALSE
-10       -5.5      FALSE
+6         0.5       TRUE
+7         1.2      FALSE
+8        -1.7      FALSE
+9        -2.4      FALSE
+10       -1.1      FALSE
 === 15_accuracy_report.R done in 5s ===
 
 === 13_scorecard.R ===
@@ -302,8 +309,8 @@ New vs previous model, same games, whole season (squared error; negative differe
 11   11    25  24.599       24.977    -0.378   0.978 -0.386         0.007
 12   12    32  16.448       18.147    -1.698   1.240 -1.370         0.284
 13   13    27  20.845       20.989    -0.144   0.992 -0.145         0.101
-14   14     2  20.004       17.914     2.090   1.599  1.308        -1.000
-15  all   370  21.440       22.024    -0.584   0.293 -1.992         0.106
+14   14    30  20.682       20.614     0.068   0.655  0.104         0.077
+15  all   398  21.390       21.938    -0.548   0.277 -1.982         0.110
    rank_corr_previous weeks_new_better
 1              -0.005               NA
 2              -0.249               NA
@@ -318,15 +325,15 @@ New vs previous model, same games, whole season (squared error; negative differe
 11             -0.047               NA
 12              0.186               NA
 13              0.061               NA
-14             -1.000               NA
-15              0.083               10
-Scorecard: 904 kicker-games graded or checked (45 wrong starter)
+14              0.062               NA
+15              0.088               10
+Scorecard: 960 kicker-games graded or checked (45 wrong starter)
                   source season week graded wrong_starter mse_model mse_ppg
 1                   live   2026   10     26             2    18.623  18.690
 2                   live   2026   11     25             1    24.599  26.891
 3                   live   2026   12     32             0    16.448  16.571
 4                   live   2026   13     27             1    20.845  23.795
-5                   live   2026   14      2             0    20.004  14.668
+5                   live   2026   14     30             0    20.682  19.785
 6                   live   2026    3      2             0    26.024  21.617
 7                   live   2026    4     32             0    18.641  19.310
 8                   live   2026    5     30             0    28.422  25.219
@@ -334,13 +341,13 @@ Scorecard: 904 kicker-games graded or checked (45 wrong starter)
 10                  live   2026    7     26             2    15.386  17.905
 11                  live   2026    8     28             0    20.531  22.051
 12                  live   2026    9     28             2    22.988  21.272
-13                  live   2026  all    285             9    21.648  22.062
+13                  live   2026  all    313             9    21.565  21.891
 14      new_model_season   2026    1     23             9    20.602  22.236
 15      new_model_season   2026   10     26             2    18.623  18.690
 16      new_model_season   2026   11     25             1    24.599  26.891
 17      new_model_season   2026   12     32             0    16.448  16.571
 18      new_model_season   2026   13     27             1    20.845  23.795
-19      new_model_season   2026   14      2             0    20.004  14.668
+19      new_model_season   2026   14     30             0    20.682  19.785
 20      new_model_season   2026    2     32             0    18.428  17.842
 21      new_model_season   2026    3     32             0    23.241  22.197
 22      new_model_season   2026    4     32             0    18.889  19.303
@@ -349,24 +356,24 @@ Scorecard: 904 kicker-games graded or checked (45 wrong starter)
 25      new_model_season   2026    7     26             2    15.386  17.905
 26      new_model_season   2026    8     28             0    20.531  22.051
 27      new_model_season   2026    9     28             2    22.988  21.272
-28      new_model_season   2026  all    370            18    21.440  21.722
+28      new_model_season   2026  all    398            18    21.390  21.611
 29            prev_model   2026   10     26             2    18.745  18.690
 30            prev_model   2026   11     25             1    24.977  26.891
 31            prev_model   2026   12     32             0    18.147  16.571
 32            prev_model   2026   13     27             1    20.989  23.795
-33            prev_model   2026   14      2             0    17.914  14.668
+33            prev_model   2026   14     30             0    20.614  19.785
 34            prev_model   2026    5     30             0    29.064  25.219
 35            prev_model   2026    6     27             1    31.084  30.784
 36            prev_model   2026    7     26             2    17.083  17.905
 37            prev_model   2026    8     28             0    21.772  22.051
 38            prev_model   2026    9     28             2    22.355  21.272
-39            prev_model   2026  all    251             9    22.653  22.417
+39            prev_model   2026  all    279             9    22.468  22.189
 40 previous_model_season   2026    1     23             9    22.366  22.236
 41 previous_model_season   2026   10     26             2    18.745  18.690
 42 previous_model_season   2026   11     25             1    24.977  26.891
 43 previous_model_season   2026   12     32             0    18.147  16.571
 44 previous_model_season   2026   13     27             1    20.989  23.795
-45 previous_model_season   2026   14      2             0    17.914  14.668
+45 previous_model_season   2026   14     30             0    20.614  19.785
 46 previous_model_season   2026    2     32             0    19.719  17.842
 47 previous_model_season   2026    3     32             0    22.744  22.197
 48 previous_model_season   2026    4     32             0    18.424  19.303
@@ -375,7 +382,7 @@ Scorecard: 904 kicker-games graded or checked (45 wrong starter)
 51 previous_model_season   2026    7     26             2    17.083  17.905
 52 previous_model_season   2026    8     28             0    21.772  22.051
 53 previous_model_season   2026    9     28             2    22.355  21.272
-54 previous_model_season   2026  all    370            18    22.024  21.722
+54 previous_model_season   2026  all    398            18    21.938  21.611
 55               rebuilt   2026    1     23             9    22.495  22.235
 56               rebuilt   2026    2     32             0    19.718  17.843
 57               rebuilt   2026    3     30             0    22.862  22.240
@@ -395,7 +402,7 @@ Scorecard: 904 kicker-games graded or checked (45 wrong starter)
 2      24.071 -0.941     0.840         0.841     0.007           -0.936
 3      17.963 -0.231     0.938         0.834     0.284            1.967
 4      20.350 -0.587     0.852         0.840     0.101            1.800
-5       9.720 -1.328     1.000         0.840        NA              NaN
+5      20.313 -0.817     0.833         0.838     0.077            0.333
 6      26.876  2.067     0.500         0.825        NA              NaN
 7      21.748 -0.699     0.906         0.835     0.292            0.367
 8      31.251 -0.246     0.833         0.838     0.390            5.500
@@ -403,13 +410,13 @@ Scorecard: 904 kicker-games graded or checked (45 wrong starter)
 10     17.778  0.998     0.923         0.838     0.505            3.464
 11     19.911  0.733     0.821         0.836     0.066            2.750
 12     25.356 -1.659     0.857         0.839     0.289            2.458
-13     22.387 -0.408     0.856         0.838     0.164            1.460
+13     22.269 -0.441     0.853         0.838     0.164            1.358
 14     18.575  0.495     0.783         0.832    -0.057            0.091
 15     17.270  0.049     0.885         0.838    -0.082            0.036
 16     24.071 -0.941     0.840         0.841     0.007           -0.936
 17     17.963 -0.231     0.938         0.834     0.284            1.967
 18     20.350 -0.587     0.852         0.840     0.101            1.800
-19      9.720 -1.328     1.000         0.840        NA              NaN
+19     20.313 -0.817     0.833         0.838     0.077            0.333
 20     16.574  0.310     0.906         0.839    -0.203           -1.100
 21     22.425 -0.419     0.750         0.837    -0.042            0.567
 22     21.719 -0.740     0.906         0.837     0.278            1.967
@@ -418,24 +425,24 @@ Scorecard: 904 kicker-games graded or checked (45 wrong starter)
 25     17.778  0.998     0.923         0.838     0.505            3.464
 26     19.911  0.733     0.821         0.836     0.066            2.750
 27     25.356 -1.659     0.857         0.839     0.289            2.458
-28     21.624 -0.307     0.849         0.838     0.106            1.261
+28     21.585 -0.341     0.847         0.838     0.110            1.193
 29     17.270 -0.193     0.885         0.842    -0.066           -1.202
 30     24.071 -1.064     0.840         0.840    -0.047            0.506
 31     17.963 -0.532     0.938         0.842     0.186            1.167
 32     20.350 -0.885     0.852         0.846     0.061           -0.300
-33      9.720 -1.662     1.000         0.854        NA              NaN
+33     20.313 -0.873     0.867         0.841     0.062            2.139
 34     31.251 -0.399     0.800         0.835     0.215            3.000
 35     28.475 -1.692     0.704         0.846    -0.163           -2.400
 36     17.778  1.008     0.846         0.837     0.301            0.833
 37     19.911  0.772     0.821         0.843     0.038            0.417
 38     25.356 -1.549     0.893         0.839     0.254            2.458
-39     22.432 -0.514     0.845         0.841     0.106            0.544
+39     22.296 -0.545     0.846         0.841     0.111            0.708
 40     18.575  0.600     0.783         0.837    -0.005            0.091
 41     17.270 -0.193     0.885         0.842    -0.066           -1.202
 42     24.071 -1.064     0.840         0.840    -0.047            0.506
 43     17.963 -0.532     0.938         0.842     0.186            1.167
 44     20.350 -0.885     0.852         0.846     0.061           -0.300
-45      9.720 -1.662     1.000         0.854        NA              NaN
+45     20.313 -0.873     0.867         0.841     0.062            2.139
 46     16.574  0.257     0.875         0.837    -0.249           -1.100
 47     22.425 -0.451     0.781         0.834    -0.037            0.433
 48     21.719 -0.694     0.906         0.834     0.327            3.300
@@ -444,7 +451,7 @@ Scorecard: 904 kicker-games graded or checked (45 wrong starter)
 51     17.778  1.008     0.846         0.837     0.301            0.833
 52     19.911  0.772     0.821         0.843     0.038            0.417
 53     25.356 -1.549     0.893         0.839     0.254            2.458
-54     21.624 -0.388     0.843         0.839     0.083            0.587
+54     21.585 -0.419     0.844         0.839     0.088            0.699
 55     18.574  0.670     0.783         0.836    -0.015           -1.303
 56     16.575  0.471     0.875         0.835    -0.210           -1.633
 57     22.143 -0.707     0.800         0.835    -0.140           -0.861
@@ -461,16 +468,16 @@ Scorecard: 904 kicker-games graded or checked (45 wrong starter)
 68     19.918 -0.123     0.840         0.835     0.025            0.658
 Accurate dome kickers (40-49 accuracy 0.822+, roof closed or dome): 
         source season kicker_games actual_att_4049_per_game
-1         live   2026           43                    0.744
-2   prev_model   2026           43                    0.744
+1         live   2026           46                    0.717
+2   prev_model   2026           46                    0.717
 3  rebuilt_new   2026           23                    0.522
 4 rebuilt_prev   2026           23                    0.522
   expected_att_4049_per_game actual_points_per_game projected_points_per_game
-1                      0.539                   8.79                      9.17
-2                      0.719                   8.79                      9.39
+1                      0.539                   8.80                      9.16
+2                      0.719                   8.80                      9.37
 3                      0.537                   8.43                      8.97
 4                      0.714                   8.43                      9.17
-=== 13_scorecard.R done in 2s ===
+=== 13_scorecard.R done in 3s ===
 
 All done.
 Warning message:
