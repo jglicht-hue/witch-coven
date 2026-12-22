@@ -1,83 +1,82 @@
 # LA Los Angeles Rams — Matchup Witch data, 2026 (current)
 
-Source: nflverse (play-by-play, NGS participation, FTN charting, player stats, snap counts). Built 2026-12-15 14:53 UTC. Regular season only.
-- 2026: weeks 1–14, 208 games, last game 2026-12-14; NGS participation NO (route, man/zone, coverage, pressure unavailable)
+Source: nflverse (play-by-play, NGS participation, FTN charting, player stats, snap counts). Built 2026-12-22 14:54 UTC. Regular season only.
+- 2026: weeks 1–15, 224 games, last game 2026-12-21; NGS participation NO (route, man/zone, coverage, pressure unavailable)
 
-## 2026 DEFENSE — LA Los Angeles Rams (13 games)
+## 2026 DEFENSE — LA Los Angeles Rams (14 games)
 
 Flags, 2026 (leads to test, not verdicts; rank 1 = best D, among teams with enough plays; see README):
 
 Weak (bottom ~15%):
-- pass D, sack rate: 5% (lg 7%; 31/32)
-- QB rush yds/g allowed, all QBs: 21.5 (lg 16.8; 28/32; n=51)
+- QB rush yds/g allowed, all QBs: 23.4 (lg 17.0; 30/32; n=58)
+- pass D, sack rate: 5% (lg 7%; 28/32)
 
 Strong (top ~15%):
-- pass EPA/att, deep right: -0.41 (lg +0.37; 1/32; n=16)
-- PPR/tgt, TE: 1.26 (lg 1.77; 1/32; n=104)
-- rush EPA, runs, middle: -0.163 (lg -0.040; 1/32; n=114)
-- pass D, 20+ yd completions/game: 2.31 (lg 2.97; 3/32)
-- pass EPA/att, deep left: -0.11 (lg +0.31; 3/32; n=13)
-- run D, EPA/rush: -0.095 (lg -0.033; 3/32)
-- PPR/g allowed, WR: 27.0 (lg 32.0; 4/32)
-- pass D, YPA: 6.57 (lg 7.19; 4/32)
-- pass EPA/att, deep middle: -0.05 (lg +0.48; 4/24; n=12)
-- PPR/g allowed, TE: 10.2 (lg 13.1; 4/32)
-- pass EPA/att, int right: -0.21 (lg +0.25; 4/32; n=27)
-- rush EPA, runs, right end: -0.136 (lg 0.007; 4/32; n=29)
-- rush EPA, runs, left tackle: -0.183 (lg -0.027; 5/32; n=23)
+- PPR/tgt, TE: 1.27 (lg 1.76; 1/32; n=106)
+- pass EPA/att, deep right: -0.41 (lg +0.38; 1/32; n=16)
+- PPR/g allowed, TE: 9.8 (lg 13.1; 2/32)
+- pass EPA/att, deep left: -0.07 (lg +0.33; 3/32; n=18)
+- rush EPA, runs, right end: -0.142 (lg 0.008; 3/32; n=30)
+- pass EPA/att, int right: -0.18 (lg +0.24; 4/32; n=29)
+- PPR/g allowed, RB: 18.6 (lg 22.2; 4/32)
+- pass EPA/att, deep middle: -0.05 (lg +0.47; 4/24; n=12)
+- PPR/g allowed, WR: 27.0 (lg 32.0; 5/32)
+- pass D, YPA: 6.61 (lg 7.19; 5/32)
+- pass D, 20+ yd completions/game: 2.36 (lg 2.94; 5/32)
+- run D, 10+ yd runs/game: 1.64 (lg 2.28; 5/32)
 
 Fantasy points allowed (PPR, nflverse scoring incl. rushing, fumbles, 2-pt). Rank 1 = fewest allowed.
 
 | pos | PPR total | PPR/game | rank |
 |---|---|---|---|
-| QB | 184.0 | 14.2 | 6 |
-| RB | 251.2 | 19.3 | 7 |
-| WR | 351.0 | 27.0 | 4 |
-| TE | 133.0 | 10.2 | 4 |
+| QB | 212.0 | 15.1 | 9 |
+| RB | 261.0 | 18.6 | 4 |
+| WR | 377.5 | 27.0 | 5 |
+| TE | 136.5 | 9.8 | 2 |
 
 Unit stats (rank 1 = best defense):
 
 | stat | value | rank |
 |---|---|---|
-| EPA/dropback | -0.041 | 7 |
-| YPA | 6.57 | 4 |
+| EPA/dropback | -0.029 | 7 |
+| YPA | 6.61 | 5 |
 | Comp % | 62% | 8 |
-| 20+ yd completions/game | 2.31 | 3 |
-| Sack rate | 5% | 31 |
+| 20+ yd completions/game | 2.36 | 5 |
+| Sack rate | 5% | 28 |
 | Pressure rate (NGS) | – | – |
 | Blitz rate (FTN: 1+ blitzer) | 28% | – |
 | Man coverage rate (NGS) | – | – |
-| EPA/rush (designed runs) | -0.095 | 3 |
+| EPA/rush (designed runs) | -0.075 | 6 |
 | YPC | 3.58 | 6 |
-| Rush success rate | 40% | 10 |
-| Stuff rate (≤0 yds) | 20% | 7 |
-| 10+ yd runs/game | 1.77 | 6 |
-| 20+ yd runs/game | 0.23 | – |
+| Rush success rate | 41% | 10 |
+| Stuff rate (≤0 yds) | 20% | 12 |
+| 10+ yd runs/game | 1.64 | 5 |
+| 20+ yd runs/game | 0.21 | – |
 
 Opponent-adjusted run and pass, 2026 (expected = league avg + each opposing offense's adjusted rating from its other games; diff = allowed − expected, or for rates the % change vs expected; adjusted = league avg + diff; rank 1 = best defense; thin = games where that rating rests on under 100 plays; method in README):
 
 | stat | allowed | expected | diff | adjusted | rank | games | thin |
 |---|---|---|---|---|---|---|---|
-| Run YPC | 3.58 | 4.14 | -0.56 | 3.53 | 2/32 | 13 | 0 |
-| Run success rate | 39.8% | 43.4% | −8.3% | 38.9% | 5/32 | 13 | 0 |
-| EPA/rush | -0.095 | -0.022 | -0.073 | -0.106 | 3/32 | 13 | 0 |
-| EPA/dropback | -0.041 | 0.073 | -0.114 | -0.070 | 4/32 | 13 | 0 |
-| YPA | 6.57 | 7.36 | -0.79 | 6.40 | 4/32 | 13 | 0 |
-| Sack rate | 5.0% | 6.4% | −22.2% | 5.1% | 28/32 | 13 | 0 |
+| Run YPC | 3.58 | 4.12 | -0.54 | 3.55 | 5/32 | 14 | 0 |
+| Run success rate | 41.1% | 43.2% | −4.8% | 40.3% | 9/32 | 14 | 0 |
+| EPA/rush | -0.075 | -0.023 | -0.053 | -0.086 | 4/32 | 14 | 0 |
+| EPA/dropback | -0.029 | 0.079 | -0.108 | -0.063 | 5/32 | 14 | 0 |
+| YPA | 6.61 | 7.37 | -0.76 | 6.43 | 5/32 | 14 | 0 |
+| Sack rate | 5.2% | 6.2% | −15.6% | 5.6% | 26/32 | 14 | 0 |
 
-QB rushing allowed (runs + scrambles): 51 car, 280 yds, 2 TD; 21.5 yds/g (rank 28/32; lg 16.8); scramble rate 6% (lg 5%)
+QB rushing allowed (runs + scrambles): 58 car, 328 yds, 5 TD; 23.4 yds/g (rank 30/32; lg 17.0); scramble rate 6% (lg 5%)
 
 Passing allowed by throw (rank by EPA/att among teams with ≥8 att; share = opp. QBs' share of att here, usual = their share in other games):
 
 | cell | att | comp | YPA | TD | INT | EPA | rank | share | usual |
 |---|---|---|---|---|---|---|---|---|---|
-| short left | 105 | 70% | 5.08 | 1 | 1 | -0.11 | 7/32 | 26% | 25% |
-| short middle | 64 | 64% | 6.02 | 2 | 1 | -0.01 | 12/32 | 15% | 13% |
-| short right | 116 | 73% | 5.40 | 4 | 1 | -0.00 | 10/32 | 29% | 28% |
-| int left | 33 | 58% | 10.58 | 2 | 1 | 0.42 | 25/32 | 8% | 8% |
-| int middle | 22 | 59% | 10.55 | 1 | 2 | 0.35 | 12/32 | 5% | 7% |
-| int right | 27 | 41% | 6.96 | 3 | 3 | -0.21 | 4/32 | 7% | 8% |
-| deep left | 13 | 31% | 10.08 | 0 | 0 | -0.11 | 3/32 | 3% | 4% |
+| short left | 113 | 69% | 4.99 | 1 | 1 | -0.11 | 6/32 | 26% | 26% |
+| short middle | 66 | 65% | 6.03 | 2 | 1 | 0.00 | 12/32 | 15% | 12% |
+| short right | 120 | 74% | 5.44 | 4 | 1 | 0.01 | 12/32 | 28% | 29% |
+| int left | 35 | 60% | 10.89 | 2 | 1 | 0.45 | 25/32 | 8% | 7% |
+| int middle | 24 | 58% | 10.17 | 1 | 2 | 0.36 | 10/32 | 6% | 7% |
+| int right | 29 | 41% | 7.34 | 3 | 3 | -0.18 | 4/32 | 7% | 7% |
+| deep left | 18 | 28% | 9.56 | 0 | 0 | -0.07 | 3/32 | 4% | 4% |
 | deep middle | 12 | 25% | 6.75 | 1 | 1 | -0.05 | 4/24 | 3% | 2% |
 | deep right | 16 | 31% | 12.19 | 0 | 3 | -0.41 | 1/32 | 4% | 5% |
 
@@ -85,9 +84,9 @@ Targets allowed by receiver position:
 
 | pos | tgt | catch | YPT | TD | PPR/tgt |
 |---|---|---|---|---|---|
-| RB | 86 | 77% | 6.72 | 2 | 1.58 |
-| WR | 210 | 59% | 7.58 | 10 | 1.63 |
-| TE | 104 | 62% | 5.29 | 2 | 1.26 |
+| RB | 88 | 77% | 6.72 | 2 | 1.58 |
+| WR | 231 | 58% | 7.51 | 10 | 1.59 |
+| TE | 106 | 61% | 5.42 | 2 | 1.27 |
 
 Run defense by bucket (box count from FTN charting):
 
@@ -97,20 +96,20 @@ Run defense by bucket (box count from FTN charting):
 | box | 8+ | 28 | 1.75 | 36% | -0.158 |
 | box | ≤6 | 127 | 3.92 | 43% | -0.072 |
 | direction/gap | left end | 34 | 4.85 | 41% | -0.003 |
-| direction/gap | left guard | 32 | 3.75 | 38% | -0.113 |
-| direction/gap | left tackle | 23 | 2.96 | 26% | -0.183 |
-| direction/gap | middle | 114 | 2.76 | 37% | -0.163 |
-| direction/gap | right end | 29 | 4.00 | 31% | -0.136 |
+| direction/gap | left guard | 34 | 3.71 | 38% | -0.113 |
+| direction/gap | left tackle | 28 | 3.25 | 32% | -0.133 |
+| direction/gap | middle | 126 | 2.83 | 40% | -0.114 |
+| direction/gap | right end | 30 | 3.93 | 30% | -0.142 |
 | direction/gap | right guard | 29 | 4.52 | 48% | 0.010 |
 | direction/gap | right tackle | 28 | 4.29 | 64% | 0.096 |
-| offense formation | shotgun | 113 | 3.37 | 34% | -0.161 |
-| offense formation | under center | 176 | 3.72 | 44% | -0.053 |
+| offense formation | shotgun | 119 | 3.37 | 34% | -0.155 |
+| offense formation | under center | 190 | 3.72 | 46% | -0.026 |
 
 RB targets allowed by route type:
 
 | route | tgt | catch | YPT | PPR/tgt |
 |---|---|---|---|---|
-| (route n/a) | 66 | 71% | 5.76 | 1.47 |
+| (route n/a) | 68 | 72% | 5.78 | 1.47 |
 | screen | 20 | 95% | 9.90 | 1.94 |
 
 Week by week: top scorer at each position vs this defense (RB line = car-yds-TD rush, tgt, rec-yds-TD):
@@ -130,6 +129,7 @@ Week by week: top scorer at each position vs this defense (RB line = car-yds-TD 
 | 12 | RB | GB | Chris Brooks | 1-4-0 rush, 5 tgt 4-22-0 rec | 6.6 | 13.4 |
 | 13 | RB | KC | Kenneth Walker III | 20-60-1 rush, 3 tgt 3-40-0 rec | 19.0 | 25.0 |
 | 14 | RB | SF | Christian McCaffrey | 16-69-0 rush, 4 tgt 3-37-0 rec | 13.6 | 35.7 |
+| 15 | RB | DAL | Javonte Williams | 15-65-0 rush, 2 tgt 2-13-0 rec | 9.8 | 9.8 |
 | 1 | TE | SF | Luke Farrell | 2 tgt, 2-19-0 | 3.9 | 7.1 |
 | 2 | TE | NYG | Isaiah Likely | 10 tgt, 5-33-0 | 8.3 | 8.3 |
 | 3 | TE | DEN | Nate Adkins | 2 tgt, 1-8-1 | 7.8 | 7.8 |
@@ -143,6 +143,7 @@ Week by week: top scorer at each position vs this defense (RB line = car-yds-TD 
 | 12 | TE | GB | Tucker Kraft | 5 tgt, 3-24-0 | 3.4 | 3.4 |
 | 13 | TE | KC | Travis Kelce | 7 tgt, 3-14-0 | 6.4 | 10.5 |
 | 14 | TE | SF | George Kittle | 4 tgt, 3-20-1 | 11.0 | 11.0 |
+| 15 | TE | DAL | Brevyn Spann-Ford | 2 tgt, 1-25-0 | 3.5 | 3.5 |
 | 1 | WR | SF | Deebo Samuel Sr. | 7 tgt, 6-48-1 (+1-12 rush) | 18.0 | 47.9 |
 | 2 | WR | NYG | Darnell Mooney | 3 tgt, 2-48-0 | 6.8 | 12.9 |
 | 3 | WR | DEN | Pat Bryant | 2 tgt, 2-44-1 | 14.4 | 31.5 |
@@ -156,6 +157,7 @@ Week by week: top scorer at each position vs this defense (RB line = car-yds-TD 
 | 12 | WR | GB | Christian Watson | 4 tgt, 4-65-1 | 16.5 | 28.8 |
 | 13 | WR | KC | Josh Downs | 10 tgt, 8-86-0 | 16.6 | 37.8 |
 | 14 | WR | SF | Deebo Samuel Sr. | 8 tgt, 6-80-0 (+1-2 rush) | 14.2 | 25.5 |
+| 15 | WR | DAL | George Pickens | 11 tgt, 5-90-0 | 14.0 | 26.5 |
 
 Week by week: QBs vs this defense (main QB = most attempts + sacks + carries; rush = car-yds-TD; pts = nflverse fantasy points: 4-pt pass TD, −2 INT, −2 fumble lost):
 
@@ -174,42 +176,45 @@ Week by week: QBs vs this defense (main QB = most attempts + sacks + carries; ru
 | 12 | GB | Jordan Love | 17/29 | 198 | 1 | 2 | 1 | 1-7-0 | 0 | 8.6 | – | 8.6 |
 | 13 | KC | Patrick Mahomes | 28/43 | 315 | 0 | 2 | 0 | 5-26-0 | 0 | 13.2 | – | 13.2 |
 | 14 | SF | Brock Purdy | 20/28 | 217 | 2 | 0 | 1 | 8-28-0 | 0 | 19.5 | – | 19.5 |
+| 15 | DAL | Dak Prescott | 15/25 | 181 | 0 | 0 | 3 | 7-48-3 | 1 | 28.0 | – | 28.0 |
 
 Game by game, 2026: allowed (expected vs that offense; * = its rating rests on under 100 plays):
 
 | wk | opp | rush | YPC | success | EPA/rush | db | EPA/db | YPA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | SF | 28 | 5.29 (4.63) | 54% (47%) | 0.11 (0.04) | 36 | 0.21 (0.33) | 6.03 (9.41) |
-| 2 | NYG | 21 | 2.48 (3.82) | 29% (42%) | -0.19 (-0.06) | 34 | -0.37 (0.05) | 4.09 (7.19) |
-| 3 | DEN | 25 | 3.12 (3.72) | 44% (41%) | 0.04 (-0.02) | 37 | -0.01 (0.03) | 5.17 (6.47) |
-| 4 | PHI | 26 | 3.46 (3.60) | 35% (37%) | -0.29 (-0.08) | 32 | -0.17 (-0.15) | 3.44 (5.86) |
-| 5 | BUF | 29 | 4.38 (4.43) | 48% (47%) | -0.01 (0.06) | 29 | 0.57 (0.14) | 10.50 (7.61) |
-| 6 | ARI | 35 | 3.43 (4.41) | 43% (45%) | -0.06 (-0.01) | 35 | 0.00 (-0.04) | 6.23 (6.46) |
-| 7 | LV | 15 | 2.93 (3.38) | 27% (37%) | -0.23 (-0.14) | 51 | -0.06 (0.08) | 6.55 (7.43) |
-| 8 | LAC | 22 | 2.41 (3.99) | 18% (41%) | -0.35 (-0.10) | 36 | -0.33 (-0.11) | 8.29 (6.68) |
-| 9 | WAS | 16 | 2.81 (4.03) | 25% (43%) | -0.23 (-0.02) | 41 | -0.12 (-0.02) | 8.06 (6.60) |
-| 10 | ARI | 10 | 3.30 (4.41) | 40% (45%) | -0.14 (-0.01) | 24 | -0.67 (-0.04) | 6.00 (6.46) |
-| 12 | GB | 13 | 3.69 (3.16) | 54% (39%) | -0.07 (-0.16) | 31 | -0.21 (0.16) | 6.83 (7.96) |
-| 13 | KC | 22 | 3.05 (4.74) | 27% (47%) | -0.13 (0.05) | 45 | 0.22 (0.15) | 7.33 (7.80) |
-| 14 | SF | 27 | 4.81 (4.63) | 59% (47%) | 0.08 (0.04) | 33 | 0.24 (0.33) | 7.75 (9.41) |
+| 1 | SF | 28 | 5.29 (4.53) | 54% (45%) | 0.11 (0.03) | 36 | 0.21 (0.31) | 6.03 (9.31) |
+| 2 | NYG | 21 | 2.48 (3.95) | 29% (42%) | -0.19 (-0.04) | 34 | -0.37 (0.08) | 4.09 (7.25) |
+| 3 | DEN | 25 | 3.12 (3.70) | 44% (42%) | 0.04 (-0.01) | 37 | -0.01 (0.03) | 5.17 (6.47) |
+| 4 | PHI | 26 | 3.46 (3.66) | 35% (38%) | -0.29 (-0.09) | 32 | -0.17 (-0.10) | 3.44 (6.22) |
+| 5 | BUF | 29 | 4.38 (4.45) | 48% (47%) | -0.01 (0.06) | 29 | 0.57 (0.18) | 10.50 (7.89) |
+| 6 | ARI | 35 | 3.43 (4.28) | 43% (44%) | -0.06 (-0.04) | 35 | 0.00 (-0.05) | 6.23 (6.49) |
+| 7 | LV | 15 | 2.93 (3.43) | 27% (37%) | -0.23 (-0.13) | 51 | -0.06 (0.09) | 6.55 (7.53) |
+| 8 | LAC | 22 | 2.41 (4.01) | 18% (41%) | -0.35 (-0.11) | 36 | -0.33 (-0.11) | 8.29 (6.69) |
+| 9 | WAS | 16 | 2.81 (3.96) | 25% (42%) | -0.23 (-0.04) | 41 | -0.12 (-0.01) | 8.06 (6.72) |
+| 10 | ARI | 10 | 3.30 (4.28) | 40% (44%) | -0.14 (-0.04) | 24 | -0.67 (-0.05) | 6.00 (6.49) |
+| 12 | GB | 13 | 3.69 (3.27) | 54% (38%) | -0.07 (-0.14) | 31 | -0.21 (0.17) | 6.83 (7.84) |
+| 13 | KC | 22 | 3.05 (4.74) | 27% (49%) | -0.13 (0.07) | 45 | 0.22 (0.10) | 7.33 (7.41) |
+| 14 | SF | 27 | 4.81 (4.53) | 59% (45%) | 0.08 (0.03) | 33 | 0.24 (0.31) | 7.75 (9.31) |
+| 15 | DAL | 20 | 3.60 (4.12) | 60% (46%) | 0.21 (0.02) | 32 | 0.15 (0.17) | 7.24 (7.45) |
 
 ## 2026 OFFENSE — LA Los Angeles Rams
 
 Usage concentrations (share well above league avg at his position):
 - Davante Adams (WR, 49 tgt): int left 29% (avg 10%)
-- Tyler Higbee (TE, 58 tgt): int right 21% (avg 7%)
-- Colby Parkinson (TE, 37 tgt): short middle 30% (avg 16%)
-- Konata Mumpfield (WR, 43 tgt): int right 23% (avg 9%)
+- Tyler Higbee (TE, 59 tgt): int right 20% (avg 7%)
+- Colby Parkinson (TE, 47 tgt): short middle 28% (avg 17%)
+- Tutu Atwell (WR, 22 tgt): deep middle 14% (avg 4%)
+- Konata Mumpfield (WR, 49 tgt): int right 20% (avg 10%)
 - Ronnie Rivers (RB, 20 car): runs right tackle 35% (avg 12%); vs 8+ box 35% (avg 7%)
-- Kyren Williams (RB, 161 car): runs middle 54% (avg 30%)
-- Blake Corum (RB, 165 car): runs middle 49% (avg 30%)
+- Kyren Williams (RB, 167 car): runs middle 54% (avg 30%)
+- Blake Corum (RB, 192 car): runs middle 48% (avg 30%)
 
 Team passing context:
 
 | stat | value |
 |---|---|
-| Dropbacks | 483 |
-| EPA/dropback | 0.057 |
+| Dropbacks | 511 |
+| EPA/dropback | 0.067 |
 | Sack rate | 5% |
 | Pressure rate faced (NGS) | – |
 | EPA/db clean | – |
@@ -217,45 +222,45 @@ Team passing context:
 | Blitz rate faced (FTN) | 30% |
 | EPA/db vs blitz | -0.022 |
 | EPA/db vs no blitz | 0.092 |
-| Pass rate over expected | −1.9% vs expected |
+| Pass rate over expected | −1.7% vs expected |
 
 Opponent-adjusted run and pass, 2026 (expected = league avg + each opposing defense's adjusted rating from its other games; diff = gained − expected, or for rates the % change vs expected; adjusted = league avg + diff; rank 1 = best offense; thin = games where that rating rests on under 100 plays; method in README):
 
 | stat | gained | expected | diff | adjusted | rank | games | thin |
 |---|---|---|---|---|---|---|---|
-| Run YPC | 4.98 | 4.01 | +0.97 | 5.06 | 1/32 | 13 | 0 |
-| Run success rate | 49.0% | 43.2% | +13.6% | 48.3% | 3/32 | 13 | 0 |
-| EPA/rush | 0.048 | -0.038 | +0.086 | 0.053 | 3/32 | 13 | 0 |
-| EPA/dropback | 0.057 | 0.065 | -0.008 | 0.036 | 15/32 | 13 | 0 |
-| YPA | 6.94 | 7.02 | -0.08 | 7.11 | 17/32 | 13 | 0 |
-| Sack rate | 4.8% | 6.0% | −20.7% | 5.3% | 9/32 | 13 | 0 |
+| Run YPC | 5.02 | 4.08 | +0.94 | 5.03 | 1/32 | 14 | 0 |
+| Run success rate | 50.8% | 42.9% | +18.3% | 50.2% | 1/32 | 14 | 0 |
+| EPA/rush | 0.058 | -0.033 | +0.091 | 0.058 | 2/32 | 14 | 0 |
+| EPA/dropback | 0.067 | 0.080 | -0.013 | 0.032 | 17/32 | 14 | 0 |
+| YPA | 6.91 | 7.21 | -0.30 | 6.89 | 21/32 | 14 | 0 |
+| Sack rate | 4.5% | 6.2% | −26.9% | 4.9% | 6/32 | 14 | 0 |
 
 QB throw map (share of att, EPA/att in parentheses; ≥40 att):
 
 | QB | att | short left | short middle | short right | int left | int middle | int right | deep left | deep middle | deep right |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Matthew Stafford | 447 | 24% (-0.03) | 13% (0.05) | 30% (0.16) | 7% (0.57) | 5% (0.49) | 11% (0.08) | 4% (-0.10) | 2% (-0.32) | 4% (0.25) |
-| league | 13495 | 26% (0.01) | 13% (0.05) | 29% (0.02) | 7% (0.25) | 6% (0.49) | 8% (0.25) | 4% (0.31) | 2% (0.48) | 5% (0.37) |
+| Matthew Stafford | 475 | 24% (-0.03) | 14% (0.05) | 30% (0.16) | 7% (0.59) | 5% (0.52) | 11% (0.11) | 3% (-0.10) | 2% (-0.33) | 4% (0.31) |
+| league | 14514 | 26% (0.02) | 13% (0.06) | 29% (0.02) | 7% (0.26) | 6% (0.48) | 8% (0.24) | 5% (0.33) | 2% (0.47) | 5% (0.38) |
 
 Player usage, season totals (RZ opps = carries + targets inside the 10 / 5):
 
 | player | pos | G | snap% avg | tgt | tgt share | air yds share | aDOT | rec-yds-TD | YAC/rec | MOF tgt% | car | car share | rush yds-TD | RZ10 opps | RZ5 opps | PPR | PPR/g |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Kyren Williams | RB | 13 | 64% | 58 | 13% | 3% | 1.7 | 43-287-1 | 5.4 | 16% | 161 | 42% | 711-7 | 25 | 9 | 186.8 | 14.4 |
-| Matthew Stafford | QB | 13 | 99% | 0 | 0% | 0% | – | 0-0-0 | – | – | 22 | 6% | 25-0 | 2 | 2 | 181.5 | 14.0 |
-| Puka Nacua | WR | 7 | 87% | 93 | 21% | 22% | 8.0 | 70-715-4 | 5.4 | 24% | 7 | 2% | 41-1 | 5 | 3 | 173.6 | 24.8 |
-| Blake Corum | RB | 13 | 40% | 27 | 6% | -1% | -0.7 | 18-160-1 | 10.1 | 26% | 165 | 43% | 931-6 | 13 | 9 | 169.1 | 13.0 |
-| Davante Adams | WR | 6 | 74% | 49 | 11% | 22% | 15.5 | 30-480-4 | 4.1 | 20% | 0 | 0% | 0-0 | 2 | 2 | 102.0 | 17.0 |
-| Tyler Higbee | TE | 12 | 64% | 58 | 13% | 14% | 8.0 | 37-388-2 | 3.4 | 12% | 0 | 0% | 0-0 | 4 | 2 | 83.8 | 7.0 |
-| Konata Mumpfield | WR | 12 | 56% | 43 | 10% | 16% | 13.0 | 26-392-1 | 4.1 | 23% | 0 | 0% | 0-0 | 1 | 0 | 71.2 | 5.9 |
-| Colby Parkinson | TE | 11 | 69% | 37 | 8% | 2% | 2.0 | 30-198-1 | 5.5 | 30% | 0 | 0% | 0-0 | 4 | 1 | 55.8 | 5.1 |
+| Kyren Williams | RB | 14 | 62% | 62 | 13% | 3% | 1.7 | 46-302-2 | 5.4 | 16% | 167 | 40% | 745-7 | 26 | 9 | 200.7 | 14.3 |
+| Matthew Stafford | QB | 14 | 99% | 0 | 0% | 0% | – | 0-0-0 | – | – | 24 | 6% | 23-0 | 2 | 2 | 196.5 | 14.0 |
+| Blake Corum | RB | 14 | 43% | 29 | 6% | -1% | -0.8 | 20-165-1 | 9.6 | 28% | 192 | 46% | 1080-7 | 19 | 13 | 192.5 | 13.8 |
+| Puka Nacua | WR | 7 | 87% | 93 | 20% | 21% | 8.0 | 70-715-4 | 5.4 | 24% | 7 | 2% | 41-1 | 5 | 3 | 173.6 | 24.8 |
+| Davante Adams | WR | 6 | 74% | 49 | 10% | 21% | 15.5 | 30-480-4 | 4.1 | 20% | 0 | 0% | 0-0 | 2 | 2 | 102.0 | 17.0 |
+| Konata Mumpfield | WR | 13 | 58% | 49 | 10% | 16% | 12.1 | 32-437-2 | 3.8 | 27% | 1 | 0% | 4-0 | 3 | 1 | 88.1 | 6.8 |
+| Tyler Higbee | TE | 13 | 65% | 59 | 13% | 13% | 7.9 | 38-392-2 | 3.2 | 12% | 0 | 0% | 0-0 | 4 | 2 | 85.2 | 6.6 |
+| Colby Parkinson | TE | 12 | 70% | 47 | 10% | 3% | 2.6 | 38-269-1 | 5.1 | 28% | 0 | 0% | 0-0 | 5 | 2 | 70.9 | 5.9 |
 | Davis Allen | TE | 10 | 49% | 19 | 4% | 3% | 5.4 | 15-124-3 | 4.2 | 16% | 1 | 0% | 0-0 | 3 | 2 | 45.4 | 4.5 |
-| Tutu Atwell | WR | 8 | 30% | 21 | 5% | 10% | 16.9 | 12-189-0 | 4.8 | 19% | 0 | 0% | 0-0 | 0 | 0 | 30.9 | 3.9 |
+| Tutu Atwell | WR | 9 | 28% | 22 | 5% | 11% | 17.7 | 12-189-0 | 4.8 | 23% | 0 | 0% | 0-0 | 0 | 0 | 30.9 | 3.4 |
+| Xavier Smith | WR | 8 | 30% | 8 | 2% | 0% | 2.0 | 6-59-1 | 7.2 | 12% | 4 | 1% | 19-1 | 3 | 1 | 25.8 | 3.2 |
 | Terrance Ferguson | TE | 3 | 45% | 12 | 3% | 2% | 6.6 | 7-63-1 | 5.4 | 25% | 0 | 0% | 0-0 | 1 | 1 | 19.3 | 6.4 |
-| Xavier Smith | WR | 7 | 33% | 7 | 2% | 1% | 3.1 | 5-56-1 | 6.8 | 14% | 3 | 1% | 14-0 | 2 | 0 | 18.0 | 2.6 |
-| Ronnie Rivers | RB | 5 | 5% | 1 | 0% | 0% | 2.0 | 1-5-0 | 3.0 | 100% | 20 | 5% | 100-0 | 0 | 0 | 11.5 | 2.3 |
-| Max Klare | TE | 2 | 18% | 3 | 1% | 1% | 10.0 | 2-27-1 | 10.0 | 0% | 0 | 0% | 0-0 | 0 | 0 | 10.7 | 5.3 |
-| CJ Daniels | WR | 3 | 20% | 7 | 2% | 2% | 9.4 | 2-42-0 | 9.0 | 29% | 0 | 0% | 0-0 | 3 | 1 | 6.2 | 2.1 |
+| Max Klare | TE | 3 | 23% | 5 | 1% | 2% | 11.0 | 4-52-1 | 5.0 | 0% | 0 | 0% | 0-0 | 0 | 0 | 15.2 | 5.1 |
+| Ronnie Rivers | RB | 6 | 4% | 1 | 0% | 0% | 2.0 | 1-5-0 | 3.0 | 100% | 20 | 5% | 100-0 | 0 | 0 | 11.5 | 1.9 |
+| CJ Daniels | WR | 4 | 22% | 8 | 2% | 2% | 9.8 | 3-54-0 | 6.0 | 25% | 0 | 0% | 0-0 | 3 | 1 | 8.4 | 2.1 |
 | Jordan Whittington | WR | 6 | 22% | 4 | 1% | 1% | 4.5 | 2-12-0 | 0.0 | 25% | 0 | 0% | 0-0 | 0 | 0 | 3.2 | 0.5 |
 | Stetson Bennett | QB | 1 | 8% | 0 | 0% | 0% | – | 0-0-0 | – | – | 1 | 0% | 9-0 | 0 | 0 | 1.4 | 1.4 |
 
@@ -264,46 +269,47 @@ Target depth mix (air yards):
 | player | behind LOS | 0-9 | 10-19 | 20+ |
 |---|---|---|---|---|
 | Davante Adams | 0% | 31% | 45% | 24% |
-| Tyler Higbee | 5% | 60% | 33% | 2% |
-| Colby Parkinson | 30% | 65% | 5% | 0% |
-| Tutu Atwell | 0% | 29% | 38% | 33% |
-| Kyren Williams | 36% | 57% | 7% | 0% |
-| Xavier Smith | 43% | 43% | 14% | 0% |
+| Tyler Higbee | 5% | 61% | 32% | 2% |
+| Colby Parkinson | 30% | 62% | 6% | 2% |
+| Tutu Atwell | 0% | 27% | 36% | 36% |
+| Kyren Williams | 37% | 56% | 6% | 0% |
+| Xavier Smith | 50% | 38% | 12% | 0% |
 | Davis Allen | 5% | 74% | 16% | 5% |
 | Puka Nacua | 22% | 44% | 23% | 12% |
 | Blake Corum | 48% | 52% | 0% | 0% |
-| Konata Mumpfield | 5% | 30% | 47% | 19% |
+| Konata Mumpfield | 6% | 35% | 43% | 16% |
 | Terrance Ferguson | 8% | 67% | 17% | 8% |
-| CJ Daniels | 0% | 57% | 43% | 0% |
+| CJ Daniels | 0% | 50% | 50% | 0% |
+| Max Klare | 0% | 40% | 40% | 20% |
 
 RB rushing by bucket (≥8 carries):
 
 | RB | type | bucket | car | YPC | success | EPA/rush |
 |---|---|---|---|---|---|---|
-| Blake Corum | formation | shotgun | 28 | 6.64 | 54% | 0.114 |
-| Blake Corum | formation | under center | 137 | 5.44 | 53% | 0.147 |
+| Blake Corum | formation | shotgun | 31 | 6.48 | 55% | 0.122 |
+| Blake Corum | formation | under center | 161 | 5.46 | 56% | 0.135 |
 | Blake Corum | box | 7 | 114 | 5.58 | 57% | 0.143 |
 | Blake Corum | box | 8+ | 14 | 5.36 | 50% | 0.147 |
 | Blake Corum | box | ≤6 | 37 | 5.95 | 43% | 0.133 |
-| Blake Corum | direction/gap | left end | 11 | 8.09 | 45% | 0.128 |
-| Blake Corum | direction/gap | left guard | 16 | 4.19 | 50% | 0.012 |
-| Blake Corum | direction/gap | left tackle | 17 | 4.18 | 47% | -0.043 |
-| Blake Corum | direction/gap | middle | 81 | 6.27 | 60% | 0.222 |
-| Blake Corum | direction/gap | right end | 7 | 8.14 | 43% | 0.221 |
-| Blake Corum | direction/gap | right guard | 18 | 4.56 | 44% | 0.059 |
-| Blake Corum | direction/gap | right tackle | 15 | 3.80 | 47% | 0.122 |
-| Kyren Williams | formation | shotgun | 29 | 4.97 | 38% | -0.002 |
-| Kyren Williams | formation | under center | 132 | 4.30 | 45% | -0.019 |
+| Blake Corum | direction/gap | left end | 13 | 8.00 | 46% | 0.139 |
+| Blake Corum | direction/gap | left guard | 19 | 4.95 | 58% | 0.090 |
+| Blake Corum | direction/gap | left tackle | 19 | 4.26 | 53% | -0.028 |
+| Blake Corum | direction/gap | middle | 93 | 6.00 | 60% | 0.177 |
+| Blake Corum | direction/gap | right end | 8 | 8.00 | 50% | 0.228 |
+| Blake Corum | direction/gap | right guard | 22 | 4.23 | 50% | 0.079 |
+| Blake Corum | direction/gap | right tackle | 18 | 4.78 | 50% | 0.133 |
+| Kyren Williams | formation | shotgun | 31 | 4.90 | 39% | 0.020 |
+| Kyren Williams | formation | under center | 136 | 4.36 | 46% | -0.007 |
 | Kyren Williams | box | 7 | 91 | 4.01 | 45% | -0.047 |
 | Kyren Williams | box | 8+ | 24 | 4.12 | 42% | -0.065 |
 | Kyren Williams | box | ≤6 | 46 | 5.37 | 43% | 0.072 |
-| Kyren Williams | direction/gap | left end | 12 | 5.25 | 42% | 0.281 |
+| Kyren Williams | direction/gap | left end | 13 | 5.15 | 38% | 0.254 |
 | Kyren Williams | direction/gap | left guard | 19 | 3.16 | 47% | 0.127 |
 | Kyren Williams | direction/gap | left tackle | 9 | 5.44 | 44% | 0.066 |
-| Kyren Williams | direction/gap | middle | 87 | 4.23 | 39% | -0.111 |
+| Kyren Williams | direction/gap | middle | 91 | 4.29 | 40% | -0.088 |
 | Kyren Williams | direction/gap | right end | 9 | 5.78 | 67% | 0.042 |
 | Kyren Williams | direction/gap | right guard | 16 | 4.50 | 44% | -0.144 |
-| Kyren Williams | direction/gap | right tackle | 9 | 5.22 | 67% | 0.300 |
+| Kyren Williams | direction/gap | right tackle | 10 | 5.50 | 70% | 0.323 |
 | Ronnie Rivers | formation | shotgun | 2 | 4.00 | 50% | -0.198 |
 | Ronnie Rivers | formation | under center | 18 | 5.11 | 56% | 0.119 |
 | Ronnie Rivers | box | 7 | 10 | 5.90 | 60% | 0.190 |
@@ -332,9 +338,11 @@ Week by week usage:
 | Blake Corum | RB | 12 | GB | 74% | 3 | 14% | 2-21-0 | -5.3 | 32 | 68% | 184-1 | 28.5 |
 | Blake Corum | RB | 13 | KC | 83% | 2 | 10% | 2-3-0 | -3.0 | 19 | 70% | 107-0 | 13.0 |
 | Blake Corum | RB | 14 | SF | 32% | 1 | 3% | 1-18-0 | -6.0 | 11 | 61% | 93-0 | 12.1 |
+| Blake Corum | RB | 15 | DAL | 81% | 2 | 7% | 2-5-0 | -2.0 | 27 | 73% | 149-1 | 23.4 |
 | CJ Daniels | WR | 10 | ARI | 61% | 2 | 8% | 1-22-0 | 10.0 | 0 | 0% | 0-0 | 3.2 |
 | CJ Daniels | WR | 13 | KC | 19% | 2 | 10% | 0-0-0 | 6.5 | 0 | 0% | 0-0 | 0.0 |
 | CJ Daniels | WR | 14 | SF | 32% | 3 | 9% | 1-20-0 | 11.0 | 0 | 0% | 0-0 | 3.0 |
+| CJ Daniels | WR | 15 | DAL | 33% | 1 | 4% | 1-12-0 | 12.0 | 0 | 0% | 0-0 | 2.2 |
 | Colby Parkinson | TE | 1 | SF | 77% | 2 | 7% | 1-6-0 | 4.5 | 0 | 0% | 0-0 | 1.6 |
 | Colby Parkinson | TE | 2 | NYG | 71% | 2 | 7% | 2-15-0 | -1.5 | 0 | 0% | 0-0 | 3.5 |
 | Colby Parkinson | TE | 3 | DEN | 43% | 1 | 2% | 0-0-0 | 3.0 | 0 | 0% | 0-0 | 0.0 |
@@ -346,6 +354,7 @@ Week by week usage:
 | Colby Parkinson | TE | 12 | GB | 83% | 2 | 10% | 2-(-1)-0 | -5.0 | 0 | 0% | 0-0 | 1.9 |
 | Colby Parkinson | TE | 13 | KC | 83% | 4 | 19% | 4-29-0 | 4.0 | 0 | 0% | 0-0 | 6.9 |
 | Colby Parkinson | TE | 14 | SF | 59% | 6 | 18% | 4-43-0 | 4.0 | 0 | 0% | 0-0 | 8.3 |
+| Colby Parkinson | TE | 15 | DAL | 87% | 10 | 36% | 8-71-0 | 4.9 | 0 | 0% | 0-0 | 15.1 |
 | Davante Adams | WR | 1 | SF | 54% | 6 | 22% | 3-26-0 | 12.2 | 0 | 0% | 0-0 | 5.6 |
 | Davante Adams | WR | 2 | NYG | 65% | 10 | 33% | 8-195-2 | 19.8 | 0 | 0% | 0-0 | 39.5 |
 | Davante Adams | WR | 3 | DEN | 83% | 13 | 27% | 7-137-0 | 17.5 | 0 | 0% | 0-0 | 20.7 |
@@ -380,6 +389,7 @@ Week by week usage:
 | Konata Mumpfield | WR | 12 | GB | 90% | 5 | 24% | 4-69-0 | 14.8 | 0 | 0% | 0-0 | 10.9 |
 | Konata Mumpfield | WR | 13 | KC | 92% | 4 | 19% | 3-33-0 | 11.5 | 0 | 0% | 0-0 | 6.3 |
 | Konata Mumpfield | WR | 14 | SF | 97% | 7 | 21% | 5-47-0 | 10.9 | 0 | 0% | 0-0 | 9.7 |
+| Konata Mumpfield | WR | 15 | DAL | 85% | 6 | 21% | 6-45-1 | 5.2 | 1 | 3% | 4-0 | 16.9 |
 | Kyren Williams | RB | 1 | SF | 64% | 3 | 11% | 3-24-0 | 2.3 | 11 | 38% | 41-1 | 15.5 |
 | Kyren Williams | RB | 2 | NYG | 55% | 2 | 7% | 2-12-1 | 2.5 | 12 | 43% | 85-0 | 15.7 |
 | Kyren Williams | RB | 3 | DEN | 71% | 7 | 14% | 6-70-0 | 6.3 | 15 | 65% | 88-0 | 21.8 |
@@ -393,6 +403,7 @@ Week by week usage:
 | Kyren Williams | RB | 12 | GB | 49% | 5 | 24% | 4-19-0 | -1.2 | 12 | 26% | 46-1 | 16.5 |
 | Kyren Williams | RB | 13 | KC | 57% | 2 | 10% | 1-1-0 | -2.0 | 4 | 15% | 14-0 | 2.5 |
 | Kyren Williams | RB | 14 | SF | 71% | 0 | 0% | 0-0-0 | – | 6 | 33% | 35-0 | 3.5 |
+| Kyren Williams | RB | 15 | DAL | 42% | 4 | 14% | 3-15-1 | 1.5 | 6 | 16% | 34-0 | 13.9 |
 | Matthew Stafford | QB | 1 | SF | 84% | 0 | 0% | 0-0-0 | – | 2 | 7% | -1-0 | 4.1 |
 | Matthew Stafford | QB | 2 | NYG | 100% | 0 | 0% | 0-0-0 | – | 4 | 14% | -1-0 | 27.0 |
 | Matthew Stafford | QB | 3 | DEN | 100% | 0 | 0% | 0-0-0 | – | 2 | 9% | 13-0 | 20.9 |
@@ -406,8 +417,10 @@ Week by week usage:
 | Matthew Stafford | QB | 12 | GB | 100% | 0 | 0% | 0-0-0 | – | 1 | 2% | 0-0 | 3.6 |
 | Matthew Stafford | QB | 13 | KC | 100% | 0 | 0% | 0-0-0 | – | 3 | 11% | 12-0 | 10.2 |
 | Matthew Stafford | QB | 14 | SF | 100% | 0 | 0% | 0-0-0 | – | 1 | 6% | -4-0 | 5.0 |
+| Matthew Stafford | QB | 15 | DAL | 100% | 0 | 0% | 0-0-0 | – | 2 | 5% | -2-0 | 15.0 |
 | Max Klare | TE | 13 | KC | 55% | 2 | 10% | 1-16-1 | 13.0 | 0 | 0% | 0-0 | 8.6 |
 | Max Klare | TE | 14 | SF | 22% | 1 | 3% | 1-11-0 | 4.0 | 0 | 0% | 0-0 | 2.1 |
+| Max Klare | TE | 15 | DAL | 67% | 2 | 7% | 2-25-0 | 12.5 | 0 | 0% | 0-0 | 4.5 |
 | Puka Nacua | WR | 1 | SF | 70% | 9 | 33% | 5-74-0 | 12.8 | 0 | 0% | 0-0 | 12.4 |
 | Puka Nacua | WR | 4 | PHI | 90% | 12 | 24% | 9-125-0 | 11.3 | 1 | 4% | 2-1 | 27.7 |
 | Puka Nacua | WR | 5 | BUF | 85% | 24 | 44% | 17-138-1 | 7.7 | 2 | 9% | 9-0 | 37.7 |
@@ -420,6 +433,7 @@ Week by week usage:
 | Ronnie Rivers | RB | 10 | ARI | 22% | 0 | 0% | 0-0-0 | – | 15 | 33% | 81-0 | 8.1 |
 | Ronnie Rivers | RB | 12 | GB | 0% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Ronnie Rivers | RB | 14 | SF | 0% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
+| Ronnie Rivers | RB | 15 | DAL | 0% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Stetson Bennett | QB | 1 | SF | 16% | 0 | 0% | 0-0-0 | – | 1 | 3% | 9-0 | 1.4 |
 | Terrance Ferguson | TE | 1 | SF | 51% | 1 | 4% | 0-0-0 | 24.0 | 0 | 0% | 0-0 | 0.0 |
 | Terrance Ferguson | TE | 2 | NYG | 58% | 9 | 30% | 6-54-1 | 6.0 | 0 | 0% | 0-0 | 17.4 |
@@ -432,6 +446,7 @@ Week by week usage:
 | Tutu Atwell | WR | 10 | ARI | 21% | 2 | 8% | 1-31-0 | 24.5 | 0 | 0% | 0-0 | 4.1 |
 | Tutu Atwell | WR | 13 | KC | 9% | 1 | 5% | 1-11-0 | 11.0 | 0 | 0% | 0-0 | 2.1 |
 | Tutu Atwell | WR | 14 | SF | 56% | 5 | 15% | 3-48-0 | 22.6 | 0 | 0% | 0-0 | 7.8 |
+| Tutu Atwell | WR | 15 | DAL | 15% | 1 | 4% | 0-0-0 | 34.0 | 0 | 0% | 0-0 | 0.0 |
 | Tyler Higbee | TE | 1 | SF | 20% | 2 | 7% | 2-12-0 | 4.5 | 0 | 0% | 0-0 | 1.2 |
 | Tyler Higbee | TE | 3 | DEN | 71% | 11 | 22% | 8-62-1 | 7.1 | 0 | 0% | 0-0 | 20.2 |
 | Tyler Higbee | TE | 4 | PHI | 65% | 6 | 12% | 5-67-0 | 10.7 | 0 | 0% | 0-0 | 11.7 |
@@ -444,6 +459,7 @@ Week by week usage:
 | Tyler Higbee | TE | 12 | GB | 51% | 3 | 14% | 1-14-0 | 13.0 | 0 | 0% | 0-0 | 2.4 |
 | Tyler Higbee | TE | 13 | KC | 85% | 3 | 14% | 2-33-0 | 12.7 | 0 | 0% | 0-0 | 5.3 |
 | Tyler Higbee | TE | 14 | SF | 63% | 9 | 26% | 3-37-0 | 4.9 | 0 | 0% | 0-0 | 6.7 |
+| Tyler Higbee | TE | 15 | DAL | 79% | 1 | 4% | 1-4-0 | 5.0 | 0 | 0% | 0-0 | 1.4 |
 | Xavier Smith | WR | 1 | SF | 26% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
 | Xavier Smith | WR | 2 | NYG | 42% | 1 | 3% | 0-0-0 | 0.0 | 0 | 0% | 0-0 | 0.0 |
 | Xavier Smith | WR | 3 | DEN | 44% | 0 | 0% | 0-0-0 | – | 0 | 0% | 0-0 | 0.0 |
@@ -451,21 +467,23 @@ Week by week usage:
 | Xavier Smith | WR | 12 | GB | 23% | 1 | 5% | 1-4-0 | 4.0 | 2 | 4% | 11-0 | 2.5 |
 | Xavier Smith | WR | 13 | KC | 15% | 1 | 5% | 0-0-0 | 0.0 | 1 | 4% | 3-0 | 0.3 |
 | Xavier Smith | WR | 14 | SF | 68% | 2 | 6% | 2-12-0 | 2.0 | 0 | 0% | 0-0 | 3.2 |
+| Xavier Smith | WR | 15 | DAL | 10% | 1 | 4% | 1-3-0 | -6.0 | 1 | 3% | 5-1 | 7.8 |
 
 Game by game, 2026: gained (expected vs that defense; * = its rating rests on under 100 plays):
 
 | wk | opp | rush | YPC | success | EPA/rush | db | EPA/db | YPA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | SF | 27 | 4.22 (3.47) | 56% (44%) | -0.10 (-0.06) | 29 | -0.22 (0.04) | 6.00 (6.80) |
-| 2 | NYG | 24 | 6.83 (4.34) | 58% (40%) | -0.04 (-0.03) | 32 | 0.49 (0.04) | 10.90 (6.60) |
-| 3 | DEN | 22 | 4.82 (4.15) | 50% (37%) | 0.02 (-0.05) | 58 | 0.02 (-0.05) | 7.36 (6.16) |
-| 4 | PHI | 22 | 4.36 (3.95) | 55% (42%) | 0.17 (-0.01) | 54 | 0.01 (0.15) | 6.22 (7.77) |
-| 5 | BUF | 23 | 3.35 (4.33) | 35% (51%) | 0.03 (0.03) | 56 | 0.28 (-0.03) | 6.96 (6.38) |
-| 6 | ARI | 20 | 4.60 (3.84) | 50% (42%) | -0.08 (-0.06) | 37 | -0.10 (0.20) | 6.53 (7.53) |
-| 7 | LV | 35 | 5.77 (4.76) | 63% (47%) | 0.23 (-0.00) | 30 | 0.19 (0.19) | 6.72 (8.32) |
-| 8 | LAC | 27 | 4.78 (4.09) | 41% (40%) | 0.08 (-0.01) | 26 | -0.09 (0.10) | 6.28 (7.81) |
-| 9 | WAS | 28 | 4.39 (3.58) | 54% (42%) | 0.05 (-0.07) | 44 | -0.01 (0.08) | 5.43 (7.32) |
-| 10 | ARI | 44 | 4.64 (3.84) | 55% (42%) | 0.10 (-0.06) | 28 | 0.49 (0.20) | 9.58 (7.53) |
-| 12 | GB | 47 | 5.13 (4.20) | 45% (46%) | 0.05 (-0.05) | 24 | -0.08 (-0.01) | 6.09 (6.12) |
-| 13 | KC | 24 | 5.17 (3.64) | 33% (40%) | -0.03 (-0.06) | 27 | -0.17 (-0.04) | 5.73 (6.47) |
-| 14 | SF | 18 | 6.89 (3.47) | 33% (44%) | 0.01 (-0.06) | 38 | -0.14 (0.04) | 6.94 (6.80) |
+| 1 | SF | 27 | 4.22 (3.48) | 56% (44%) | -0.10 (-0.07) | 29 | -0.22 (0.03) | 6.00 (6.75) |
+| 2 | NYG | 24 | 6.83 (4.29) | 58% (41%) | -0.04 (-0.02) | 32 | 0.49 (0.03) | 10.90 (6.68) |
+| 3 | DEN | 22 | 4.82 (4.25) | 50% (37%) | 0.02 (-0.03) | 58 | 0.02 (-0.03) | 7.36 (6.34) |
+| 4 | PHI | 22 | 4.36 (4.02) | 55% (42%) | 0.17 (0.00) | 54 | 0.01 (0.15) | 6.22 (7.69) |
+| 5 | BUF | 23 | 3.35 (4.28) | 35% (50%) | 0.03 (0.04) | 56 | 0.28 (0.00) | 6.96 (6.76) |
+| 6 | ARI | 20 | 4.60 (3.75) | 50% (41%) | -0.08 (-0.08) | 37 | -0.10 (0.22) | 6.53 (7.84) |
+| 7 | LV | 35 | 5.77 (4.75) | 63% (48%) | 0.23 (0.00) | 30 | 0.19 (0.19) | 6.72 (8.33) |
+| 8 | LAC | 27 | 4.78 (3.99) | 41% (38%) | 0.08 (-0.01) | 26 | -0.09 (0.09) | 6.28 (7.87) |
+| 9 | WAS | 28 | 4.39 (3.43) | 54% (41%) | 0.05 (-0.07) | 44 | -0.01 (0.09) | 5.43 (7.42) |
+| 10 | ARI | 44 | 4.64 (3.75) | 55% (41%) | 0.10 (-0.08) | 28 | 0.49 (0.22) | 9.58 (7.84) |
+| 12 | GB | 47 | 5.13 (4.15) | 45% (45%) | 0.05 (-0.06) | 24 | -0.08 (-0.01) | 6.09 (6.13) |
+| 13 | KC | 24 | 5.17 (3.63) | 33% (40%) | -0.03 (-0.07) | 27 | -0.17 (-0.03) | 5.73 (6.40) |
+| 14 | SF | 18 | 6.89 (3.48) | 33% (44%) | 0.01 (-0.07) | 38 | -0.14 (0.03) | 6.94 (6.75) |
+| 15 | DAL | 35 | 5.49 (5.21) | 69% (46%) | 0.16 (0.06) | 28 | 0.23 (0.22) | 6.43 (8.58) |
